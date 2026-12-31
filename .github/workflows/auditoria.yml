@@ -24,7 +24,7 @@ jobs:
               except Exception as e:
                   return str(e),''
           st,txt=get('indice.json?aud=2')
-          items=json.loads(txt)
+          bruto=json.loads(txt); out.append('indice chaves='+repr(list(bruto)[:20]) if isinstance(bruto,dict) else 'lista'); items=bruto if isinstance(bruto,list) else max([v for v in bruto.values() if isinstance(v,list)],key=len,default=[])
           out.append(f'indice {st} itens={len(items)}')
           out.append('secoes='+repr(collections.Counter(i.get('section') for i in items)))
           out.append('tipos='+repr(collections.Counter(i.get('type') for i in items)))
