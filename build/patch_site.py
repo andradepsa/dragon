@@ -28,7 +28,7 @@ gerar_contador(site, {"files": len(files) + 2,
                       "words": man.get("words", 15053327),
                       "image_refs": man.get("image_refs", 30382),
                       "unique_images": man.get("unique_image_files", 16464)})
-for nome in ("index.html","biographies.html","biography.html","topics.html","curves.html","search.html","central.html"):
+for nome in ("index.html","biographies.html","biography.html","topics.html","curves.html","search.html","central.html","sitemap.html"):
     f = site / nome; t = f.read_text(encoding="utf-8")
     if "contador.html" not in t:
         f.write_text(t.replace("</footer>", ' <a href="contador.html">Upload counter</a></footer>', 1)
@@ -76,5 +76,12 @@ for _f in sorted(site.glob("*.html")):
         assert _bad not in _t, (_f.name,_bad)
     assert _t.count("<nav")<=1, (_f.name,"nav duplicada")
 assert "Search Dragon History" in central and "let view=PARAMS.get('section')||''" in central
+# menu topo exato (Paulo): Home Biographies History Topics Curves Search Upload counter Site Map
+for _f in sorted(site.glob("*.html")):
+    _t=_f.read_text(encoding="utf-8")
+    for _l in ("Home","Biographies","History Topics","Curves","Search","Upload counter","Site Map"):
+        assert f">{_l}</a>" in _t, (_f.name,_l)
+_sm=(site/"sitemap.html").read_text(encoding="utf-8")
+assert _sm.count("central.html?section=")==37 and "DH-SITEMAP" in _sm
 assert "text-align:justify" in central and "const linkify=" in central
 print(json.dumps({"audit_asserts": True}))

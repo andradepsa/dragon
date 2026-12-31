@@ -77,7 +77,7 @@ def gerar(site_dir, dados):
 a{{color:#c47b12}}table{{border-collapse:collapse;background:#fff}}td,th{{border:1px solid #e8e6df;padding:8px 12px;text-align:left}}
 .bar{{background:#e8e6df;height:18px;border-radius:9px;overflow:hidden;max-width:640px}}
 .bar i{{display:block;height:100%;background:#c47b12;width:{c['percent']['files']}%}}</style></head>
-<body data-dragon-history-id="DH-CONTADOR"><p><a href="index.html">Dragon History</a> · <a href="central.html">Central</a></p>
+<body data-dragon-history-id="DH-CONTADOR"><p><a href="index.html">Home</a> · <a href="biographies.html">Biographies</a> · <a href="topics.html">History Topics</a> · <a href="curves.html">Curves</a> · <a href="search.html">Search</a> · <a href="contador.html">Upload counter</a> · <a href="sitemap.html">Site Map</a></p>
 <h1>Upload counter</h1><p>Dragon History ID: <code>DH-CONTADOR</code></p>
 <p><strong>{fmt(files)} files uploaded</strong> ({fmt(c['uploaded']['bytes'])} bytes) ·
 <strong>{fmt(items)}/{fmt(TOTAL_ITEMS)} pages</strong> ({c['percent']['pages']}%) ·
