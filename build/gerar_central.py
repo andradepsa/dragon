@@ -17,6 +17,7 @@ let INDEX=[];const cache={};
 const PARAMS=new URLSearchParams(location.search);
 let view=PARAMS.get('section')||'Biographies';
 let letter=(PARAMS.get('letter')||'').toUpperCase();
+const Q0=PARAMS.get('q')||'';
 async function chunkItems(file){
  if(!cache[file]){const r=await fetch(file);if(!r.ok)throw new Error(file);cache[file]=(await r.json()).items;}
  return cache[file];
@@ -52,6 +53,7 @@ async function load(){
  document.getElementById('status').textContent=
   `${INDEX.length.toLocaleString()} pages, ${INDEX.reduce((a,i)=>a+(i.words||0),0).toLocaleString()} words, full text with photos and identifier on every page.`;
  if(!INDEX.some(i=>i.section===view))view='Biographies';
+ if(Q0)document.getElementById('q').value=Q0;
  tabs();show();
  const h=decodeURIComponent(location.hash.slice(1));
  if(h)openItem(h.toUpperCase());
