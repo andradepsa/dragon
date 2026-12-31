@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Contador Dragon History: etapas, quanto subiu, quanto falta.
+
+Uso no workflow (cada etapa imprime 1 linha + tabela no Step Summary):
+  python3 build/contador.py etapa <n> <total_etapas> "<nome>" <feito> <total> <unidade>
+Ex.: python3 build/contador.py etapa 2 7 "Download ZIP" 1224395985 1224395985 bytes
+
+Uso no site (chamado por montar_site.py): gerar(site_dir, dados) grava
+contador.json + contador.html dentro do _site, com totais, % e o que falta.
+Site estatico nao ve o upload ao vivo: durante a subida quem mostra e o
+log/Summary do Actions; depois de publicado, contador.html mostra o final.
+"""
+import html, json, os, pathlib, sys, datetime
+
+TOTAL_ZIP_BYTES = 1224395985
+TOTAL_ITEMS = 22216
+
+def pct(feito, total):
+    return round(100.0 * feito / total, 2) if total else 100.0
+
+def fmt(n):
+    return f"{int(n):,}".replace(",", ".")
+
+def etapa(n, total_etapas, nome, feito, total, unidade):
+    falta = max(total - feito, 0)
+    linha = (f"[contador] etapa {n}/{total_etapas} {nome}: "
+             f"{fmt(feito)}/{fmt(total)} {unidade} ({pct(feito,total)}%) | falta {fmt(falta)} {unidade}")
+    print(linha, flush=True)
+    resumo = os.environ.get("GITHUB_STEP_SUMMARY")
+    if resumo:
+        with open(resumo, "a", encoding="utf-8") as f:
+            f.write(f"| {n}/{total_etapas} | {nome} | {fmt(feito)}/{fmt(total)} {unidade} "
+                    f"| {pct(feito,total)}% | falta {fmt(falta)} |\n")
+    return linha
+
+def gerar(site_dir, dados):
+    """dados: files, bytes, pdfs_missing, pdf_bytes_missing, items, words,
+    image_refs, unique_images (o que houver; resto usa o total conhecido)."""
+    site = pathlib.Path(site_dir)
+    files = int(dados.get("files", 0)); pdfs = int(dados.get("pdfs_missing", 0))
+    items = int(dados.get("items", TOTAL_ITEMS))
+    c = {
+        "project": "Dragon History", "id": "DH-CONTADOR",
+        "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "stages": [
+            {"n": 1, "name": "Checkout", "status": "done"},
+            {"n": 2, "name": "Download ZIP (Archive.org)", "status": "done",
+             "done": TOTAL_ZIP_BYTES, "total": TOTAL_ZIP_BYTES, "unit": "bytes"},
+            {"n": 3, "name": "Extract full text to JSON", "status": "done",
+             "done": items, "total": TOTAL_ITEMS, "unit": "pages"},
+            {"n": 4, "name": "Build site + counter", "status": "done",
+             "done": files, "total": files + pdfs, "unit": "files"},
+            {"n": 5, "name": "Configure Pages", "status": "in workflow log"},
+            {"n": 6, "name": "Upload Pages artifact", "status": "in workflow log"},
+            {"n": 7, "name": "Deploy Pages", "status": "in workflow log"},
+        ],
+        "uploaded": {"files": files, "bytes": int(dados.get("bytes", 0)),
+                     "pages": items, "words": int(dados.get("words", 0)),
+                     "image_refs": int(dados.get("image_refs", 0)),
+                     "unique_images": int(dados.get("unique_images", 0))},
+        "missing": {"pdf_files": pdfs, "pdf_bytes": int(dados.get("pdf_bytes_missing", 0)),
+                    "pages": max(TOTAL_ITEMS - items, 0),
+                    "note": "PDFs deferred to next volume (Pages 1 GB limit)"},
+        "percent": {"pages": pct(items, TOTAL_ITEMS),
+                    "files": pct(files, files + pdfs)},
+    }
+    (site / "contador.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
+    linhas = "".join(
+        f"<tr><td>{s['n']}/7</td><td>{html.escape(s['name'])}</td><td>{html.escape(str(s['status']))}</td>"
+        f"<td>{fmt(s['done']) + '/' + fmt(s['total']) + ' ' + s['unit'] if 'done' in s else '-'}</td></tr>"
+        for s in c["stages"])
+    pagina = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upload counter — Dragon History</title>
+<meta name="dragon-history-id" content="DH-CONTADOR">
+<style>body{{font-family:Arial,sans-serif;background:#fbfbf9;color:#16233f;margin:0;padding:28px 5vw}}
+a{{color:#c47b12}}table{{border-collapse:collapse;background:#fff}}td,th{{border:1px solid #e8e6df;padding:8px 12px;text-align:left}}
+.bar{{background:#e8e6df;height:18px;border-radius:9px;overflow:hidden;max-width:640px}}
+.bar i{{display:block;height:100%;background:#c47b12;width:{c['percent']['files']}%}}</style></head>
+<body data-dragon-history-id="DH-CONTADOR"><p><a href="index.html">Dragon History</a> · <a href="central.html">Central</a></p>
+<h1>Upload counter</h1><p>Dragon History ID: <code>DH-CONTADOR</code></p>
+<p><strong>{fmt(files)} files uploaded</strong> ({fmt(c['uploaded']['bytes'])} bytes) ·
+<strong>{fmt(items)}/{fmt(TOTAL_ITEMS)} pages</strong> ({c['percent']['pages']}%) ·
+{fmt(c['uploaded']['words'])} words · {fmt(c['uploaded']['unique_images'])} images</p>
+<div class="bar"><i></i></div><p>{c['percent']['files']}% of files</p>
+<p><strong>Still missing:</strong> {fmt(pdfs)} PDF files ({fmt(c['missing']['pdf_bytes'])} bytes),
+deferred to the next volume (Pages 1 GB limit). Missing pages: {fmt(c['missing']['pages'])}.</p>
+<table><tr><th>Stage</th><th>Name</th><th>Status</th><th>Done / total</th></tr>{linhas}</table>
+<p>During an upload, live progress is in the GitHub Actions log and step summary;
+this page shows the final count of the published site. Data: <a href="contador.json">contador.json</a></p>
+</body></html>"""
+    (site / "contador.html").write_text(pagina, encoding="utf-8")
+    print(f"[contador] site: {fmt(files)} arquivos, {fmt(items)}/{fmt(TOTAL_ITEMS)} paginas "
+          f"({c['percent']['pages']}%), falta {fmt(pdfs)} PDFs", flush=True)
+    return c
+
+if __name__ == "__main__":
+    if len(sys.argv) == 8 and sys.argv[1] == "etapa":
+        etapa(int(sys.argv[2]), int(sys.argv[3]), sys.argv[4],
+              int(sys.argv[5]), int(sys.argv[6]), sys.argv[7])
+    else:
+        print(__doc__); sys.exit(2)

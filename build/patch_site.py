@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Atualizacao rapida: aplica paginas alteradas sobre _site ja publicado
+(artefato da rodada anterior), sem rebaixar o ZIP inteiro.
+Copia modelo/*.html, regenera central.html (letras/secao) e contador."""
+import json, pathlib, shutil, subprocess, sys
+BASE = pathlib.Path.cwd()
+site = BASE / "_site"
+assert (site / "index.html").exists(), "_site nao encontrado"
+for f in sorted((BASE / "modelo").glob("*.html")):
+    if f.name == "central.html":
+        continue
+    shutil.copy2(f, site / f.name)
+(BASE / "producao/volumes/vol-01").mkdir(parents=True, exist_ok=True)
+subprocess.run([sys.executable, "build/gerar_central.py"], check=True)
+shutil.copy2(BASE / "producao/central.html", site / "central.html")
+sys.path.insert(0, str(BASE / "build"))
+from contador import gerar as gerar_contador
+files = [p for p in site.rglob("*") if p.is_file()]
+man = {}
+try:
+    man = json.loads((site / "manifesto.json").read_text(encoding="utf-8")).get("totals", {})
+except Exception:
+    pass
+gerar_contador(site, {"files": len(files) + 2,
+                      "bytes": sum(p.stat().st_size for p in files),
+                      "pdfs_missing": 574, "pdf_bytes_missing": 672195488,
+                      "items": man.get("items", 22216),
+                      "words": man.get("words", 15053327),
+                      "image_refs": man.get("image_refs", 30382),
+                      "unique_images": man.get("unique_image_files", 16464)})
+for nome in ("index.html", "central.html"):
+    f = site / nome; t = f.read_text(encoding="utf-8")
+    if "contador.html" not in t:
+        f.write_text(t.replace("</footer>", ' <a href="contador.html">Upload counter</a></footer>', 1)
+                     if "</footer>" in t else
+                     t.replace("</body>", '<p><a href="contador.html">Upload counter</a></p></body>', 1),
+                     encoding="utf-8")
+# prova minima: letras linkadas + central le letra
+for nome in ("index.html", "biographies.html"):
+    t = (site / nome).read_text(encoding="utf-8")
+    assert t.count("data-letter=") == 26 and 'id="letter-list"' in t, nome
+assert "URLSearchParams" in (site / "central.html").read_text(encoding="utf-8")
+assert (site / "contador.html").exists()
+print(json.dumps({"patched": True, "files": len(files) + 2}))

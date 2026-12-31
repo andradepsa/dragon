@@ -27,12 +27,46 @@ article p{font-size:18px;line-height:1.75}article h3{color:var(--navy);font-size
 <nav><a class="" href="index.html">Home</a><a class="on" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="search.html">Search</a><a href="https://andradepsa.github.io/fly/stats.html">Dragonfly</a></nav></header><main>
 <div class="crumb"><a href="index.html">Home</a> › Biographies</div>
 <section class="hero"><span class="badge">DRAGON HISTORY · MODEL</span><p class="page-id" style="margin:10px 0 6px;font-size:14px;font-weight:700;letter-spacing:.04em;color:#c47b12">Dragon History ID: <code style="color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:6px;padding:2px 8px">DH-BIOGRAPHIES</code></p><h2>Biographies of mathematicians</h2><p>More than 3,000 lives, from antiquity to today — browse by name, period, birth country or category.</p></section>
-<h2 class="sec">Alphabetical index</h2><div class="alpha"><a href="biographies.html">A</a> <a href="biographies.html">B</a> <a href="biographies.html">C</a> <a href="biographies.html">D</a> <a href="biographies.html">E</a> <a href="biographies.html">F</a> <a href="biographies.html">G</a> <a href="biographies.html">H</a> <a href="biographies.html">I</a> <a href="biographies.html">J</a> <a href="biographies.html">K</a> <a href="biographies.html">L</a> <a href="biographies.html">M</a> <a href="biographies.html">N</a> <a href="biographies.html">O</a> <a href="biographies.html">P</a> <a href="biographies.html">Q</a> <a href="biographies.html">R</a> <a href="biographies.html">S</a> <a href="biographies.html">T</a> <a href="biographies.html">U</a> <a href="biographies.html">V</a> <a href="biographies.html">W</a> <a href="biographies.html">X</a> <a href="biographies.html">Y</a> <a href="biographies.html">Z</a></div>
+<h2 class="sec">Alphabetical index</h2><div class="alpha"><a href="#letter-A" data-letter="A">A</a> <a href="#letter-B" data-letter="B">B</a> <a href="#letter-C" data-letter="C">C</a> <a href="#letter-D" data-letter="D">D</a> <a href="#letter-E" data-letter="E">E</a> <a href="#letter-F" data-letter="F">F</a> <a href="#letter-G" data-letter="G">G</a> <a href="#letter-H" data-letter="H">H</a> <a href="#letter-I" data-letter="I">I</a> <a href="#letter-J" data-letter="J">J</a> <a href="#letter-K" data-letter="K">K</a> <a href="#letter-L" data-letter="L">L</a> <a href="#letter-M" data-letter="M">M</a> <a href="#letter-N" data-letter="N">N</a> <a href="#letter-O" data-letter="O">O</a> <a href="#letter-P" data-letter="P">P</a> <a href="#letter-Q" data-letter="Q">Q</a> <a href="#letter-R" data-letter="R">R</a> <a href="#letter-S" data-letter="S">S</a> <a href="#letter-T" data-letter="T">T</a> <a href="#letter-U" data-letter="U">U</a> <a href="#letter-V" data-letter="V">V</a> <a href="#letter-W" data-letter="W">W</a> <a href="#letter-X" data-letter="X">X</a> <a href="#letter-Y" data-letter="Y">Y</a> <a href="#letter-Z" data-letter="Z">Z</a></div>
 <h2 class="sec">Featured biography</h2><div class="grid">
 <div class="card"><h3>Leonhard Euler</h3><p>1707–1783 · Basel, Switzerland. Enormous contributions to analysis, geometry, calculus and number theory.</p><a href="biography.html">Read biography →</a></div>
 <div class="card"><h3>Chronological index</h3><p>Mathematicians ordered by birth, century by century.</p><a href="search.html">Search by period →</a></div>
 <div class="card"><h3>Birth countries</h3><p>Where mathematicians were born, country by country.</p><a href="search.html">Search by place →</a></div></div>
-<h2 class="sec">Other indexes</h2><ul class="cols"><li>Female mathematicians</li><li>African mathematicians</li><li>Ancient Greek mathematics</li><li>Ancient Islamic mathematics</li><li>Ancient Indian mathematics</li><li>Group theorists</li><li>Topologists</li><li>Mathematical astronomy</li><li>Pictures</li><li>Recent changes</li></ul></main>
+<h2 class="sec">Other indexes</h2><ul class="cols"><li>Female mathematicians</li><li>African mathematicians</li><li>Ancient Greek mathematics</li><li>Ancient Islamic mathematics</li><li>Ancient Indian mathematics</li><li>Group theorists</li><li>Topologists</li><li>Mathematical astronomy</li><li>Pictures</li><li>Recent changes</li></ul><div id="letter-list" aria-live="polite"></div>
+<script>
+(function(){
+var box=document.getElementById('letter-list'),cache=null;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function persons(items){
+ var suf=['-PICTDISPLAY','-POSTER-BORN','-POSTER-DIED','-POSTER-LIVED','-QUOTATIONS','-REFERENCES','-HONOURS'],best={};
+ items.forEach(function(it){
+  if(it.section!=='Biographies'||!it.title)return;
+  if(suf.some(function(s){return it.id.endsWith(s)}))return;
+  if(!best[it.title]||it.words>best[it.title].words)best[it.title]=it;
+ });
+ return Object.values(best);
+}
+function show(L){
+ box.innerHTML='<p>Loading biographies — '+L+'…</p>';
+ var done=function(items){
+  var list=persons(items).filter(function(it){return it.id.replace(/^DH-[A-Z]+-/,'').startsWith(L)})
+   .sort(function(a,b){return a.id<b.id?-1:1});
+  box.innerHTML='<h2 class="sec">Biographies — '+L+' ('+list.length+')</h2><ul class="cols">'
+   +list.map(function(it){return '<li><a href="central.html#'+it.id+'">'+esc(it.title)+'</a></li>'}).join('')+'</ul>';
+  box.scrollIntoView({behavior:'smooth',block:'start'});
+ };
+ if(cache)done(cache);
+ else fetch('indice.json').then(function(r){return r.json()}).then(function(d){cache=d.items;done(cache)})
+  .catch(function(){box.innerHTML='<p>Could not load the index.</p>'});
+}
+document.querySelectorAll('a[data-letter]').forEach(function(a){
+ a.addEventListener('click',function(ev){ev.preventDefault();history.replaceState(null,'','#letter-'+a.dataset.letter);show(a.dataset.letter)});
+});
+var m=location.hash.match(/letter-([A-Z])/i)||location.search.match(/letter=([A-Z])/i);
+if(m)show(m[1].toUpperCase());
+})();
+</script>
+</main>
 <footer><strong style="color:#fff">Dragon History</strong> — History of Mathematics, part of the Dragonfly project<br>
 ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · <a href="https://andradepsa.github.io/MATEMATICO10/">Matematico 10</a> · <a href="https://andradepsa.github.io/fly/stats.html">Dragonfly Statistics</a> · <a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Lattes</a><br>
 <span style="opacity:.75">Source text adapted from the MacTutor History of Mathematics Archive (J. J. O'Connor &amp; E. F. Robertson), licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images and Extras pages may carry separate rights.</span></footer></body></html>
