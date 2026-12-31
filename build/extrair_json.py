@@ -140,6 +140,10 @@ def full_body(s, title):
                 continue
             elif c.tag in BLOCK or c.tag in ("ol", "ul", "dl", "table", "hr"):
                 flush(); visit(c)
+            elif has_block_child(c):
+                # ex. Glossary: <a name="termo"><h3>termo</h3></a> — sem isto
+                # o titulo do verbete virava paragrafo comum (sem '## ')
+                flush(); visit(c)
             else:
                 buf.append(node_text(c))
         flush()

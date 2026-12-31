@@ -25,6 +25,8 @@ function isolate(on){ // autor limpo: sem titulo/busca/lista antes, so o autor
  if(!on)document.title='Dragon History — History of Mathematics | Dragonfly';}
 async function openItem(id){
  if(id==='DH-OFTHEDAY-TODAY'){const n=new Date();id=ofdId(n.getMonth()+1,n.getDate());}
+ let glossAnchor='';
+ if(id.startsWith('DH-GLOSSARY-')&&!INDEX.some(x=>x.id===id)){glossAnchor=id.slice(12);id='DH-GLOSSARY';}
  isolate(true);
  const d=document.getElementById('detail');
  const ix=INDEX.find(x=>x.id===id);
@@ -35,8 +37,8 @@ async function openItem(id){
   const it=items.find(x=>x.identifier===id||x.id===id);
   d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';if(it)document.title=displayTitle(it)+' — Dragon History';
  }catch(e){d.innerHTML='<p>Could not load '+esc(ix.chunk)+' — <a href="#" onclick="location.reload();return false">retry</a></p>';return;}
- history.replaceState(null,'','#'+encodeURIComponent(id));
- window.scrollTo({top:0});
+ history.replaceState(null,'','#'+encodeURIComponent(glossAnchor?'DH-GLOSSARY-'+glossAnchor:id));
+ if(id==='DH-GLOSSARY')initGlossary(glossAnchor);else window.scrollTo({top:0});
 }
 function show(){
  isolate(false);
@@ -83,6 +85,9 @@ for _bad in ('id="tabs"','function tabs','class="badge"','One central page','id=
 assert 'id="sectitle"' in s and "Search Dragon History" in s
 # OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido
 for _must in ("const ofdBody=it=>","Mathematicians of the Day","class=\"daylist\"","posterlink","DH-OFTHEDAY-TODAY"):
+    assert _must in s, _must
+# Glossary leve: por letra, busca, link direto ao termo (Paulo: travou)
+for _must in ("function glossaryBody(it)","function initGlossary(anchor)","class=\"glossnav\"","DH-GLOSSARY-'","content-visibility:auto"):
     assert _must in s, _must
 out=BASE/"producao/central.html"; out.write_text(s,encoding="utf-8")
 shutil.copy2(out,BASE/"producao/volumes/vol-01/central.html")

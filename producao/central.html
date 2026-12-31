@@ -61,6 +61,14 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 .yeargrid section{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
 .yeargrid h3{margin-top:0}.yeargrid p{line-height:2;text-align:left!important}
 .yeargrid a{display:inline-block;min-width:30px;text-align:center}
+.glossnav{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0;font:600 15px Arial}
+.glossnav button{border:1px solid var(--goldline);background:var(--soft);color:var(--navy);border-radius:8px;padding:7px 12px;cursor:pointer;font:inherit}
+.glossnav button.on{background:var(--navy);color:#fff}
+#glossq{width:100%;padding:12px 15px;border:1px solid var(--goldline);border-radius:10px;font:16px Arial;background:#fff;margin:4px 0 8px}
+.glossentry{border-bottom:1px solid var(--line);padding:6px 0 14px;content-visibility:auto;contain-intrinsic-size:auto 120px}
+.glossentry h3{margin:18px 0 6px;border-bottom:0;padding-bottom:0}
+.glossentry.hl{background:var(--soft);border-radius:10px;padding-left:12px;padding-right:12px}
+.glossletter>h3{font-size:26px}
 </style></head><body data-dragon-history-id="DH-CENTRAL">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
@@ -82,6 +90,10 @@ ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> ·
 
 <script>
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const linkFirst=(h,e,u)=>{let i=h.indexOf(e);const word=/[A-Za-zÀ-ÖØ-öø-ÿ]/;
+ while(i>=0){const b=i>0?h[i-1]:'',a=h[i+e.length]||'';
+  if(!word.test(b)&&!word.test(a))return h.slice(0,i)+`<a href="${esc(u)}">${e}</a>`+h.slice(i+e.length);
+  i=h.indexOf(e,i+1);}return null;}; // sem quebrar palavra (hyper|elliptic)
 let DATA=null;
 const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k])=>!['Summary','Born','Died'].includes(k));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false;
@@ -92,7 +104,7 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   seen.add(t);links.push([t,u]);}
  links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
  const linkify=txt=>{let h=esc(txt);for(const [t,u] of links){if(used.has(t))continue;const e=esc(t);
-   if(h.includes(e)){h=h.replace(e,`<a href="${esc(u)}">${e}</a>`);used.add(t);}}return h;};
+   const r=linkFirst(h,e,u);if(r){h=r;used.add(t);}}return h;};
  const paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
  let sec='',out='',inRefs=false;
  for(const p of paras){
@@ -106,11 +118,13 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
  return out}; // texto COMPLETO justificado, referencias em lista, links internos no texto
 let IDSET=new Set();
 const idOfPath=p=>'DH-'+p.replace(/\/index\.html?$/,'').replace(/\.html?$/,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
-function linkHref(it,l){let lh=(l.href||'').split('#')[0];if(!lh)return '';if(lh.includes('@../'))lh='/'+lh.split('@../').pop();
+function linkHref(it,l){const frag=(l.href||'').split('#')[1]||'';let lh=(l.href||'').split('#')[0];if(!lh)return '';if(lh.includes('@../'))lh='/'+lh.split('@../').pop();
  if(/^https?:\/\//.test(lh))return lh;
  let p=lh.startsWith('/')?lh.slice(1):((it.source_path||'').split('/').slice(0,-1).join('/')+'/'+lh);
  const out=[];p.split('/').forEach(s=>{if(s==='..')out.pop();else if(s&&s!=='.')out.push(s)});
- const id=idOfPath(out.join('/'));return IDSET.has(id)?'central.html#'+id:'';}
+ const id=idOfPath(out.join('/'));if(!IDSET.has(id))return '';
+ if(id==='DH-GLOSSARY'&&frag)return 'central.html#DH-GLOSSARY-'+frag.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
+ return 'central.html#'+id;}
 const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),ls=[];
  for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||u.startsWith('http'))continue;
   let t=(l.title||'').replace(/\s+/g,' ').trim().replace(/^(History Topics|Other|Biographies):\s*/,'');
@@ -164,7 +178,7 @@ const ofdBody=it=>{
   return out.join('/');};
  const linkify=txt=>{let ofdH=esc(txt);
   for(const [t,u] of cleanLinks){if(used.has(t))continue;const e=esc(t);
-   if(ofdH.includes(e)){ofdH=ofdH.replace(e,`<a href="${esc(u)}">${e}</a>`);used.add(t);}}
+   const r=linkFirst(ofdH,e,u);if(r){ofdH=r;used.add(t);}}
   while(ofdH.includes('THIS LINK')&&ofdTi<thisLinks.length){ofdH=ofdH.replace('THIS LINK',`<a href="${esc(thisUrl(thisLinks[ofdTi++]))}">this link</a>`);}
   return ofdH.replaceAll('THIS LINK','this link');};
  let ofdOut=ofdNav(it),ofdSec='',quoteFrom='';
@@ -196,6 +210,66 @@ const ofdBody=it=>{
   ofdOut+=`<p>${linkify(p)}</p>`;}
  if(ofdSec&&ofdSec!=='quote')ofdOut+='</ul>';
  return ofdOut+ofdNav(it);};
+
+// Glossary leve/limpo 2026-12-31 (Paulo: abriu e travou): pagina unica com
+// 458 verbetes/19.856 palavras renderizava inteira de uma vez (1.217
+// paragrafos + 40 diagramas soltos + foto-formula flutuando), termos sem
+// titulo (extrator perdia <a name><h3>) e links p/ termo caiam no topo.
+// Agora: verbetes agrupados A-Z, so uma letra visivel por vez (resto
+// hidden, sem layout), busca filtra verbetes, link direto abre o termo
+// (#DH-GLOSSARY-PRIME-NUMBER), sem galeria/foto/Related poluindo.
+const glossSlug=t=>String(t).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const glossIsTerm=p=>{p=p.trim();if(p.startsWith('## '))return p.length>3;
+ return p.length>0&&p.length<=70&&p.split(/\s+/).length<=8&&!/[.:;?!,]$/.test(p)
+  &&!/^(See|For example|\(|\d)/.test(p)&&!p.includes('$')&&!/\d{3,}/.test(p);};
+function glossaryBody(it){
+ const entries=[];let cur=null;
+ for(const raw of (it.body||[])){const p=raw.trim();if(!p)continue;
+  if(glossIsTerm(p)){cur={term:p.replace(/^## /,''),paras:[]};entries.push(cur);}
+  else{if(!cur){cur={term:it.title||'Glossary',paras:[]};entries.push(cur);}cur.paras.push(p);}}
+ const seen=new Set(),links=[];
+ for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||!u.includes('#DH-GLOSSARY-'))continue;
+  const t=(l.title||'').replace(/\s+/g,' ').trim();
+  if(t.length<4||seen.has(t))continue;seen.add(t);links.push([t,u]);}
+ links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
+ const linkify=txt=>{let gh=esc(txt);for(const [t,u] of links){if(used.has(t))continue;const e=esc(t);
+   const r=linkFirst(gh,e,u);if(r){gh=r;used.add(t);}}return gh;};
+ const byLetter={};
+ for(const e of entries){const L=/[A-Za-z]/.test(e.term[0])?e.term[0].toUpperCase():'#';
+  (byLetter[L]=byLetter[L]||[]).push(e);}
+ const letters=Object.keys(byLetter).sort();
+ const slugCount={};
+ const entryHtml=e=>{let sl=glossSlug(e.term)||'entry';
+  slugCount[sl]=(slugCount[sl]||0)+1;const uid=slugCount[sl]>1?sl+'-'+slugCount[sl]:sl;
+  return `<article class="glossentry" id="g-${esc(uid)}" data-gloss="${esc(sl)}" data-term="${esc(e.term.toLowerCase())}"><h3>${esc(e.term)}</h3>${e.paras.map(p=>`<p>${linkify(p)}</p>`).join('')}</article>`;};
+ return `<p class="lead">Mathematical terms from A to Z. Choose a letter, or search for a term.</p>`
+  +`<input id="glossq" type="search" placeholder="Search glossary terms…" aria-label="Search glossary terms">`
+  +`<div class="glossnav" role="navigation" aria-label="Glossary letters">${letters.map((L,i)=>`<button type="button" data-letter="${L}"${i===0?' class="on"':''}>${L}</button>`).join('')}</div>`
+  +`<p id="glossmsg" class="crumb"></p>`
+  +letters.map((L,i)=>`<section class="glossletter" data-letter="${L}"${i===0?'':' hidden'}><h3>${L}</h3>${byLetter[L].map(entryHtml).join('')}</section>`).join('');
+}
+function initGlossary(anchor){
+ const secs=[...document.querySelectorAll('.glossletter')];
+ const btns=[...document.querySelectorAll('.glossnav button')];
+ const msg=document.getElementById('glossmsg');
+ const activate=L=>{secs.forEach(x=>x.hidden=x.dataset.letter!==L);
+  btns.forEach(b=>b.classList.toggle('on',b.dataset.letter===L));
+  document.querySelectorAll('.glossentry').forEach(e=>e.hidden=false);
+  if(msg)msg.textContent='';};
+ btns.forEach(b=>b.onclick=()=>{const q=document.getElementById('glossq');if(q)q.value='';activate(b.dataset.letter);});
+ const q=document.getElementById('glossq');
+ if(q)q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();
+  if(!v){activate((btns.find(b=>b.classList.contains('on'))||btns[0]).dataset.letter);return;}
+  let n=0;secs.forEach(x=>{let any=false;
+   x.querySelectorAll('.glossentry').forEach(e=>{const hit=e.dataset.term.includes(v);e.hidden=!hit;if(hit){any=true;n++;}});
+   x.hidden=!any;});
+  if(msg)msg.textContent=n?n+' term(s) found.':'No term found.';});
+ if(anchor){const sl=glossSlug(anchor);
+  const el=document.querySelector(`.glossentry[data-gloss="${sl}"]`);
+  if(el){activate(el.closest('.glossletter').dataset.letter);el.classList.add('hl');
+   el.scrollIntoView({block:'start'});return;}}
+ window.scrollTo({top:0});
+}
 // Renderers per type; unknown types fall back to generic, so one page supports every section.
 const RENDER={
  biography:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
@@ -205,7 +279,9 @@ const RENDER={
  obituary:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
  generic:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
 };
-const renderItem=it=>(RENDER[it.type]||RENDER.generic)(it);
+const renderItem=it=>it.section==='Glossary'
+ ?`<p class="crumb"><a href="index.html">Home</a> / <a href="sitemap.html">Site Map</a> / Glossary</p><h2>Glossary</h2>`+glossaryBody(it)+idFoot(it)
+ :(RENDER[it.type]||RENDER.generic)(it);
 function card(it){return `<article class="card" data-id="${esc(it.id)}"><h3>${esc(displayTitle(it))}</h3><p>${esc(secName(it.section))}</p></article>`}
 
 let INDEX=[];const cache={};
@@ -224,6 +300,8 @@ function isolate(on){ // autor limpo: sem titulo/busca/lista antes, so o autor
  if(!on)document.title='Dragon History — History of Mathematics | Dragonfly';}
 async function openItem(id){
  if(id==='DH-OFTHEDAY-TODAY'){const n=new Date();id=ofdId(n.getMonth()+1,n.getDate());}
+ let glossAnchor='';
+ if(id.startsWith('DH-GLOSSARY-')&&!INDEX.some(x=>x.id===id)){glossAnchor=id.slice(12);id='DH-GLOSSARY';}
  isolate(true);
  const d=document.getElementById('detail');
  const ix=INDEX.find(x=>x.id===id);
@@ -234,8 +312,8 @@ async function openItem(id){
   const it=items.find(x=>x.identifier===id||x.id===id);
   d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';if(it)document.title=displayTitle(it)+' — Dragon History';
  }catch(e){d.innerHTML='<p>Could not load '+esc(ix.chunk)+' — <a href="#" onclick="location.reload();return false">retry</a></p>';return;}
- history.replaceState(null,'','#'+encodeURIComponent(id));
- window.scrollTo({top:0});
+ history.replaceState(null,'','#'+encodeURIComponent(glossAnchor?'DH-GLOSSARY-'+glossAnchor:id));
+ if(id==='DH-GLOSSARY')initGlossary(glossAnchor);else window.scrollTo({top:0});
 }
 function show(){
  isolate(false);

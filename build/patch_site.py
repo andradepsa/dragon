@@ -105,9 +105,21 @@ _home=(site/"index.html").read_text(encoding="utf-8")
 assert 'class="hero"' in _home and "built mathematics" in _home and _home.count("central.html#DH-BIOGRAPHIES-")>=6
 for _n in _main[1:]:
     assert 'class="hero"' not in (site/_n).read_text(encoding="utf-8"), (_n,"hero fora da home")
+# home retangulo fechado 2026-12-31: grade completa sem buraco ultima linha
+for _must in (".grid.doors{grid-template-columns:repeat(4,1fr)}",
+              ".people{grid-template-columns:repeat(6,1fr)}",
+              "@media(max-width:1020px){.grid.doors{grid-template-columns:repeat(2,1fr)}.people{grid-template-columns:repeat(3,1fr)}"):
+    assert _must in _home, ("home grade",_must)
+assert _home.count('class="card"')==4 and _home.count('class="person"')==6
 print(json.dumps({"audit_asserts": True}))
 # OfTheDay limpo 2026-12-31: sem slug, sem 'Ⓟ' solto, Born/Died em lista,
 # poster linkado, navegacao dia anterior/seguinte, sem Related deslocado
 for _must in ("const ofdBody=it=>","Mathematicians of the Day",'class="daylist"',"posterlink","Whole year","Quotation of the day"):
     assert _must in central, ("OfTheDay",_must)
 assert "t.startsWith('Ⓟ')" in central and "it.section==='OfTheDay')return ''" in central
+
+# Glossary leve 2026-12-31 (Paulo: abriu e travou): por letra, busca de
+# verbete, link direto ao termo, sem renderizar 458 verbetes de uma vez
+for _must in ("function glossaryBody(it)","function initGlossary(anchor)",'class="glossnav"','id="glossq"',"DH-GLOSSARY-'","content-visibility:auto"):
+    assert _must in central, ("Glossary",_must)
+assert "it.section==='Glossary'" in central
