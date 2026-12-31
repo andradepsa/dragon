@@ -80,6 +80,9 @@ for _f in sorted(site.glob("*.html")):
         assert ">Search</a>" not in _nav and ">Upload counter</a>" not in _nav, (_f.name,"Search/Upload counter no menu")
 _sm=(site/"sitemap.html").read_text(encoding="utf-8")
 assert _sm.count("central.html?section=")==37 and "DH-SITEMAP" in _sm
+# Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so endereco facil
+for _f in sorted(site.glob("*.html")):
+    assert "https://andradepsa.github.io/dragon/" in _f.read_text(encoding="utf-8") and "https://fly10.pages.dev/" in _f.read_text(encoding="utf-8"), (_f.name,"Dragon History oficial/facil fora do rodape")
 assert "text-align:justify" in central and "const linkify=" in central
 # formatacao paginas principais 2026-12-31: CSS unico, menu em abas igual,
 # contador no mesmo padrao (header/nav/main/footer), responsivo, foco visivel
