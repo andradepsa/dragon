@@ -118,6 +118,10 @@ def _limpar_texto(s, correcoes):
     if s != antes: correcoes.append("residuo da fonte limpo")
     return s
 
+def id_derivado(src):
+    slug = re.sub(r"/index\.html?$", "", src); slug = re.sub(r"\.html?$", "", slug)
+    return "DH-" + re.sub(r"[^A-Za-z0-9]+", "-", slug).strip("-").upper()
+
 def autocorrigir(it, correcoes):
     """Corrige o proprio erro: deriva o que falta, limpa residuo, realinha
     THIS LINK corpo x links, dedup. Nao inventa conteudo: sem titulo E sem
@@ -132,8 +136,7 @@ def autocorrigir(it, correcoes):
         it["type"] = TYPE.get(it["section"], "generic"); correcoes.append("type derivado")
     ident = str(it.get("identifier") or it.get("id") or "")
     if not re.fullmatch(r"DH-[A-Z0-9-]+", ident) and src:
-        slug = re.sub(r"/index\.html?$", "", src); slug = re.sub(r"\.html?$", "", slug)
-        ident = "DH-" + re.sub(r"[^A-Za-z0-9]+", "-", slug).strip("-").upper()
+        ident = id_derivado(src)
         correcoes.append("identifier derivado do caminho")
     if ident: it["id"] = it["identifier"] = ident
     if not str(it.get("title", "")).strip() and src:
@@ -330,6 +333,11 @@ def fetch_retry(url, tentativas=3, espera=1.0, historico=None):
             req = urllib.request.Request(url, headers={"User-Agent": "DragonHistory-Vigia/1.0"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 return r.read(), dict(r.headers)
+        except urllib.error.HTTPError as e:
+            if e.code == 404: raise  # secao sem index: nao repetir
+            ultimo = e
+            if historico: registrar(historico, {"evento": "fetch_retry", "url": url, "tentativa": t, "erro": repr(e)[:200]})
+            if t < tentativas: time.sleep(espera * t)
         except Exception as e:
             ultimo = e
             if historico: registrar(historico, {"evento": "fetch_retry", "url": url, "tentativa": t, "erro": repr(e)[:200]})
@@ -378,8 +386,10 @@ def scan_crawl(url_base, indice, max_fetch=200, historico=None):
     e baixa so pagina NOVA. Snapshot ZIP continua sendo a varredura total."""
     import posixpath, urllib.parse
     srcs={i.get("src") for i in indice if i.get("src")}
-    sementes=sorted({s.split("/")[0]+"/index.html" for s in srcs if "/" in s})
-    fila=list(sementes); vistos=set(fila); candidatos=[]
+    ids={i.get("id") for i in indice if i.get("id")}
+    secoes=set(SECOES)|{i.get("section") for i in indice if i.get("section")}
+    sementes=sorted({s+"/index.html" for s in secoes if s and s!="Home"}|{"index.html"})
+    fila=list(sementes); vistos=set(fila); candidatos=[]; conhecidos=0
     while fila and len(candidatos)<max_fetch:
         path=fila.pop(0)
         try: corpo,_=fetch_retry(url_base.rstrip("/")+"/"+path,historico=historico)
@@ -395,14 +405,16 @@ def scan_crawl(url_base, indice, max_fetch=200, historico=None):
             if alvo.endswith("/"): alvo+="index.html"
             if not alvo.lower().endswith((".html",".htm")) or alvo in vistos: continue
             vistos.add(alvo)
-            if alvo not in srcs: fila.append(alvo)
+            if alvo in srcs or id_derivado(alvo) in ids: conhecidos+=1; continue
+            fila.append(alvo)
         if path not in srcs and path not in sementes:
             try: candidatos.append(extrair_html(texto,path))
             except Exception as e:
                 if historico: registrar(historico,{"evento":"extracao_falhou","path":path,"erro":repr(e)[:200]})
         time.sleep(0.2)
     if historico: registrar(historico,{"evento":"crawl","sementes":len(sementes),
-                                       "vistos":len(vistos),"novos":len(candidatos)})
+                                       "vistos":len(vistos),"conhecidos_pulados":conhecidos,
+                                       "novos":len(candidatos)})
     return candidatos,[]
 
 # ---------------- health / auditoria (Vigia Central verifica) ----------------
@@ -465,7 +477,7 @@ def auditoria(indice_path, historico=None):
     categorias = len(set(re.findall(r"DH-(?:HISTTOPICS|BIOGRAPHIES)-CATEGORY-[A-Z-]+",
                                     gc.read_text(encoding="utf-8")))) if gc.exists() else 0
     if categorias < 27: problemas.append(f"categorias na central: {categorias} (<27)")
-    saude = health(historico)
+    saude = health(None)  # teste nao grava no historico real
     if not saude["ok"]: problemas.append(f"health falhou: {saude['testes']}")
     return {"ok": not problemas, "itens": len(indice), "secoes": dict(sorted(secoes.items())),
             "categorias_central": categorias, "health": saude,

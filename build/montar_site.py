@@ -8,6 +8,15 @@ for _d in (pathlib.Path(__file__).parent, pathlib.Path.cwd()/"build", pathlib.Pa
     if str(_d) not in sys.path: sys.path.insert(0, str(_d))
 from contador import gerar as gerar_contador, etapa
 BASE = pathlib.Path.cwd()
+# aprovados do vigia (novos/*.json) entram no site: cadastro no indice/chunk
+# do volume ANTES da copia (barrado nao entra e nao bloqueia o resto)
+import subprocess as _sp0
+_ind_vol = BASE / "producao/volumes/vol-01/indice.json"
+if _ind_vol.exists() and (BASE / "build/adicionar_novos.py").exists():
+    _r = _sp0.run([sys.executable, "build/adicionar_novos.py",
+                   "--indice", str(_ind_vol)], capture_output=True, text=True)
+    print("adicionar_novos(montar):", _r.stdout.strip()[:500], _r.stderr.strip()[:300])
+    assert _r.returncode in (0, 1), _r.returncode
 site = BASE / "_site"
 if site.exists():
     shutil.rmtree(site)
@@ -49,7 +58,7 @@ etapa(4,7,"Build site + counter",n,n+pdfs,"files")
 print(json.dumps({"files": n, "bytes": total, "pdfs_deferred": pdfs, "pdf_bytes_deferred": pdf_bytes}))
 assert (site / "index.html").exists() and (site / "central.html").exists()
 from identificador import annotate_indice as _ann
-assert _ann(site / "indice.json") == 22216
+assert _ann(site / "indice.json") >= 22216
 assert "Dragonfly-yNVBB9TYVoQF" in (site / "index.html").read_text(encoding="utf-8")
 
 # verificacao pre-publicacao no build completo tambem (Paulo: so sobe aprovado):

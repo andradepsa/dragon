@@ -18,12 +18,21 @@ shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
 _cad = BASE / "cadastro/index.html"
 if _cad.exists():
     (site / "cadastro").mkdir(exist_ok=True); shutil.copy2(_cad, site / "cadastro/index.html")
+# aprovados do vigia (novos/*.json) entram tambem no quick patch:
+# cadastro direto no indice/chunk do _site publicado (dedup por id/src)
+import subprocess as _spn
+if (site / "indice.json").exists() and (BASE / "build/adicionar_novos.py").exists():
+    _r = _spn.run([sys.executable, "build/adicionar_novos.py",
+                   "--indice", str(site / "indice.json")],
+                  capture_output=True, text=True)
+    print("adicionar_novos(patch):", _r.stdout.strip()[:500], _r.stderr.strip()[:300])
+    assert _r.returncode in (0, 1), _r.returncode
 # identificador correto padrao dgfly em TODAS as 22.216 (Paulo 2026-12-31):
 # Dragonfly-<12> no indice; DH-... fica so apelido interno/busca
 sys.path.insert(0, str(BASE / "build"))
 from identificador import annotate_indice as _annotate
 _n_id = _annotate(site / "indice.json")
-assert _n_id == 22216, _n_id
+assert _n_id >= 22216, _n_id
 
 sys.path.insert(0, str(BASE / "build"))
 from contador import gerar as gerar_contador
@@ -162,7 +171,7 @@ assert "permanent identifier" in _home and "shown at the top" in _home
 assert central.count('class="idline">Identifier:')>=2  # abaixo do titulo do item + fim
 assert "x.code==='Dragonfly-'" in central and "it._code=ix.code" in central
 _ind=json.loads((site/"indice.json").read_text(encoding="utf-8"))["items"]
-assert len(_ind)==22216 and len({i["code"] for i in _ind})==22216
+assert len(_ind)>=22216 and len({i["code"] for i in _ind})==len(_ind)
 _by={i["id"]:i["code"] for i in _ind}
 assert _by["DH-BIOGRAPHIES-EULER"]=="Dragonfly-vs2s5VJ4qnmq"
 assert _by["DH-BIOGRAPHIES-ABELLANAS"].startswith("Dragonfly-")
