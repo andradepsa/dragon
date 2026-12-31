@@ -36,7 +36,7 @@ for nome in ("index.html","biographies.html","biography.html","topics.html","cur
                      t.replace("</body>", '<p><a href="contador.html">Upload counter</a></p></body>', 1),
                      encoding="utf-8")
 # prova minima: letras linkadas + central le letra
-for nome in ("index.html", "biographies.html"):
+for nome in ("biographies.html",):
     t = (site / nome).read_text(encoding="utf-8")
     assert t.count("data-letter=") == 26 and 'id="letter-list"' in t, nome
 central = (site / "central.html").read_text(encoding="utf-8")
@@ -76,11 +76,15 @@ for _f in sorted(site.glob("*.html")):
         assert _bad not in _t, (_f.name,_bad)
     assert _t.count("<nav")<=1, (_f.name,"nav duplicada")
 assert "Search Dragon History" in central and "let view=PARAMS.get('section')||''" in central
-# menu topo exato (Paulo): Home Biographies History Topics Curves Search Upload counter Site Map
+# menu topo exato (Paulo): Home Biographies History Topics Curves Upload counter Site Map (sem Search)
 for _f in sorted(site.glob("*.html")):
     _t=_f.read_text(encoding="utf-8")
-    for _l in ("Home","Biographies","History Topics","Curves","Search","Upload counter","Site Map"):
+    for _l in ("Home","Biographies","History Topics","Curves","Upload counter","Site Map"):
         assert f">{_l}</a>" in _t, (_f.name,_l)
+# menu superior sem Search (Paulo 2026-12-31)
+for _f in sorted(site.glob("*.html")):
+    for _nav in _re.findall(r"<nav[^>]*>.*?</nav>",_f.read_text(encoding="utf-8"),_re.S):
+        assert ">Search</a>" not in _nav, (_f.name,"Search no menu")
 _sm=(site/"sitemap.html").read_text(encoding="utf-8")
 assert _sm.count("central.html?section=")==37 and "DH-SITEMAP" in _sm
 assert "text-align:justify" in central and "const linkify=" in central
@@ -91,7 +95,7 @@ _css={_re.search(r"<style>(.*?)</style>",(site/_n).read_text(encoding="utf-8"),_
 assert len(_css)==1, "CSS das paginas principais divergiu"
 for _n in _main+("contador.html",):
     _t=(site/_n).read_text(encoding="utf-8")
-    assert _t.count('aria-current="page"')==1, (_n,"aria-current")
+    assert _t.count('aria-current="page"')==(0 if _n=="search.html" else 1), (_n,"aria-current")
     assert "<header>" in _t and "<main>" in _t and "<footer>" in _t, (_n,"estrutura")
     assert "@media(max-width:760px)" in _t and "a:focus-visible" in _t, (_n,"responsivo/foco")
 _cont=(site/"contador.html").read_text(encoding="utf-8")
@@ -100,9 +104,9 @@ assert "nav a{color:#fff;padding:11px 16px" in central and "ul.cols{columns:2" i
 assert 'class="portrait-img"' in (site/"biography.html").read_text(encoding="utf-8")
 assert "on african mathematics" not in (site/"topics.html").read_text(encoding="utf-8")
 assert "on astroid" not in (site/"curves.html").read_text(encoding="utf-8")
-# home nova aprovada Paulo 2026-12-31: hero so na home, busca grande, destaques
+# home Paulo 2026-12-31: sem hero grande, so titulo+menu, destaques aleatorios
 _home=(site/"index.html").read_text(encoding="utf-8")
-assert 'class="hero"' in _home and "built mathematics" in _home and _home.count("central.html#DH-BIOGRAPHIES-")>=6
+assert 'class="hero"' not in _home and "built mathematics" not in _home and _home.count("central.html#DH-BIOGRAPHIES-")>=6
 for _n in _main[1:]:
     assert 'class="hero"' not in (site/_n).read_text(encoding="utf-8"), (_n,"hero fora da home")
 # home retangulo fechado 2026-12-31: grade completa sem buraco ultima linha
@@ -111,6 +115,10 @@ for _must in (".grid.doors{grid-template-columns:repeat(4,1fr)}",
               "@media(max-width:1020px){.grid.doors{grid-template-columns:repeat(2,1fr)}.people{grid-template-columns:repeat(3,1fr)}"):
     assert _must in _home, ("home grade",_must)
 assert _home.count('class="card"')==4 and _home.count('class="person"')==6
+# home sem A-Z repetido + destaques aleatorios diferentes a cada abertura
+assert "data-letter=" not in _home and "Biographies A–Z" not in _home
+for _must in ("PEOPLE_POOL","dh-people-last","Math.random()",'id="people"'):
+    assert _must in _home, ("home aleatorio",_must)
 print(json.dumps({"audit_asserts": True}))
 # OfTheDay limpo 2026-12-31: sem slug, sem 'Ⓟ' solto, Born/Died em lista,
 # poster linkado, navegacao dia anterior/seguinte, sem Related deslocado
