@@ -69,6 +69,18 @@ h2.sec{font-size:27px;padding-bottom:8px;border-bottom:2px solid var(--goldline)
 .indexlinks a{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:17px;color:var(--navy)}
 .indexlinks a:hover{border-color:var(--goldline);background:var(--soft);text-decoration:none}
 @media(max-width:760px){.hero{padding:38px 22px}.herosearch{flex-direction:column}.people{grid-template-columns:repeat(2,1fr)}.person img{height:150px}}
+
+/* home retangulo fechado 2026-12-31 (Paulo): grade completa, sem buraco
+   na ultima linha em nenhuma largura (4 portas, 6 pessoas, 12 indices) */
+.numbers{grid-template-columns:repeat(4,1fr)}
+.grid.doors{grid-template-columns:repeat(4,1fr)}
+.people{grid-template-columns:repeat(6,1fr)}
+.indexlinks{grid-template-columns:repeat(4,1fr)}
+.numbers>div,.grid.doors>.card,.people>.person,.indexlinks>a{height:100%}
+.person{display:flex}.person>a{display:flex;flex-direction:column;width:100%}.person .who{flex:1}
+@media(max-width:1020px){.grid.doors{grid-template-columns:repeat(2,1fr)}.people{grid-template-columns:repeat(3,1fr)}.indexlinks{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.numbers{grid-template-columns:repeat(2,1fr)}.people{grid-template-columns:repeat(2,1fr)}.indexlinks{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid.doors{grid-template-columns:1fr}}
 </style></head><body data-dragon-history-id="DH-SITEMAP">
 <header><div class="top"><div class="logo">DH</div><div class="brand"><h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
 <nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="search.html">Search</a><a class="" href="contador.html">Upload counter</a><a class="on" aria-current="page" href="sitemap.html">Site Map</a></nav></header><main><div class="crumb"><a href="index.html">Home</a> › Site Map</div>
