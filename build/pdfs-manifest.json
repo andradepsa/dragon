@@ -1,0 +1,4025 @@
+{
+ "tag": "pdfs-historicos-v1",
+ "total": 574,
+ "bytes": 672195488,
+ "pdfs": [
+  {
+   "path": "Biographies/Dezin/dezin_moscow.pdf",
+   "asset": "Biographies__Dezin__dezin_moscow.pdf",
+   "bytes": 193432,
+   "sha256": "c426c7118c6b6ebcc04691733bddea00789a4009511fbbd52f0c21725e3e8e50",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Biographies__Dezin__dezin_moscow.pdf"
+  },
+  {
+   "path": "BSHM/Amson_Gregory.pdf",
+   "asset": "BSHM__Amson_Gregory.pdf",
+   "bytes": 4361801,
+   "sha256": "10ae0a0bda73bc5b48e22d009c82895a8faaa4a7008cc40bc52dfabc7835bea8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/BSHM__Amson_Gregory.pdf"
+  },
+  {
+   "path": "BSHM/Hollings_Lovelace.pdf",
+   "asset": "BSHM__Hollings_Lovelace.pdf",
+   "bytes": 445486,
+   "sha256": "bbd41b89fcfd88a10c1137912f25e45985ab2e294ef50517138de1d8db341794",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/BSHM__Hollings_Lovelace.pdf"
+  },
+  {
+   "path": "BSHM/Maidment_Whitaker.pdf",
+   "asset": "BSHM__Maidment_Whitaker.pdf",
+   "bytes": 856565,
+   "sha256": "a924c4c804890865f93ebfcd39fb78ed369af6ad60eec83b36623492e1404178",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/BSHM__Maidment_Whitaker.pdf"
+  },
+  {
+   "path": "BSHM/Rekvenyi_Erdos.pdf",
+   "asset": "BSHM__Rekvenyi_Erdos.pdf",
+   "bytes": 1212564,
+   "sha256": "990e1222b682731b887d372ca7723bd5002c40af28128b75ade5a7e112bc8973",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/BSHM__Rekvenyi_Erdos.pdf"
+  },
+  {
+   "path": "Darcy/marshall/ms45792_Marshall.pdf",
+   "asset": "Darcy__marshall__ms45792_Marshall.pdf",
+   "bytes": 4544461,
+   "sha256": "5684c4167478238bced627e5a6ea7b5437130dded8e009d43329f9c09e8a15f5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Darcy__marshall__ms45792_Marshall.pdf"
+  },
+  {
+   "path": "Diagrams/fidler_notes.pdf",
+   "asset": "Diagrams__fidler_notes.pdf",
+   "bytes": 1252281,
+   "sha256": "d4979b82019d6b10bf4e2d50ba1f545e0e5eac2407622eece2b50dad83067098",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Diagrams__fidler_notes.pdf"
+  },
+  {
+   "path": "Diagrams/Manin_interview.pdf",
+   "asset": "Diagrams__Manin_interview.pdf",
+   "bytes": 59496,
+   "sha256": "a574973dacbeba2d1cc27500771b9d7f2e76113f8c46bbdb1711e1df8d2fb8b7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Diagrams__Manin_interview.pdf"
+  },
+  {
+   "path": "DSB/wilson_alexander.pdf",
+   "asset": "DSB__wilson_alexander.pdf",
+   "bytes": 80287,
+   "sha256": "5cfa2bc737b0f56d03f0cc8d18a85e2129944a48437cf5db35b1641f39d50a19",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/DSB__wilson_alexander.pdf"
+  },
+  {
+   "path": "EMS/booklet.pdf",
+   "asset": "EMS__booklet.pdf",
+   "bytes": 2552981,
+   "sha256": "f93d7c3f9d9cf3e73941d6770b7901b18cc6a69d9def1a7e0e4dae489e54dac9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__booklet.pdf"
+  },
+  {
+   "path": "EMS/minutes/1883.pdf",
+   "asset": "EMS__minutes__1883.pdf",
+   "bytes": 2430346,
+   "sha256": "b5a72af2dd1ab68908473a3de58046def7de14b7107a8b2170dbe08c43000677",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1883.pdf"
+  },
+  {
+   "path": "EMS/minutes/1883-84.pdf",
+   "asset": "EMS__minutes__1883-84.pdf",
+   "bytes": 2029716,
+   "sha256": "252d3c8a3e199b2dad0e31d3b141bcbfa44bb0f09d36debd22ec2664e1fe6e30",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1883-84.pdf"
+  },
+  {
+   "path": "EMS/minutes/1884-85.pdf",
+   "asset": "EMS__minutes__1884-85.pdf",
+   "bytes": 2427001,
+   "sha256": "865c297452f0aeb3bd03fbdebe036e26672aa26c21de6ca6a2db9e522c75e25d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1884-85.pdf"
+  },
+  {
+   "path": "EMS/minutes/1885-86.pdf",
+   "asset": "EMS__minutes__1885-86.pdf",
+   "bytes": 1071294,
+   "sha256": "c1da45c78c4e6376c90d2849981cee755b381d56652f64107501cbea35600b33",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1885-86.pdf"
+  },
+  {
+   "path": "EMS/minutes/1886-87.pdf",
+   "asset": "EMS__minutes__1886-87.pdf",
+   "bytes": 1322057,
+   "sha256": "049105b41a9028e5213908963cb98265243f3b8af790eb7d030c1484c0765c44",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1886-87.pdf"
+  },
+  {
+   "path": "EMS/minutes/1887-88.pdf",
+   "asset": "EMS__minutes__1887-88.pdf",
+   "bytes": 1385393,
+   "sha256": "c0a1be5a8760ad8f0fe6017b49e43c5fa34e881587f3d3fcb883dc53ba72feee",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1887-88.pdf"
+  },
+  {
+   "path": "EMS/minutes/1888-89.pdf",
+   "asset": "EMS__minutes__1888-89.pdf",
+   "bytes": 1196593,
+   "sha256": "03866f227cac55ad021748c9d8e92f18e92006577c302defbf92936e5c0511c8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1888-89.pdf"
+  },
+  {
+   "path": "EMS/minutes/1889-90.pdf",
+   "asset": "EMS__minutes__1889-90.pdf",
+   "bytes": 873481,
+   "sha256": "d73999c3d4a1000acf9868cc00aa0be41eae95e0ae82e51c9314333829947cb7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1889-90.pdf"
+  },
+  {
+   "path": "EMS/minutes/1890-91.pdf",
+   "asset": "EMS__minutes__1890-91.pdf",
+   "bytes": 918432,
+   "sha256": "87d145cd9503db0b733422ab5ac70a502f86f31b2525aaab996ca5995ed9d745",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1890-91.pdf"
+  },
+  {
+   "path": "EMS/minutes/1891-92.pdf",
+   "asset": "EMS__minutes__1891-92.pdf",
+   "bytes": 1031920,
+   "sha256": "bc06abb7a1fc191632aabff8fad7f0204babde073cd3c138afe9d4461046d7aa",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1891-92.pdf"
+  },
+  {
+   "path": "EMS/minutes/1892-93.pdf",
+   "asset": "EMS__minutes__1892-93.pdf",
+   "bytes": 1065511,
+   "sha256": "f686c2a6ee253de479971283608333ead504fcce7c3485d6f747ea05de6490e4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1892-93.pdf"
+  },
+  {
+   "path": "EMS/minutes/1893-94.pdf",
+   "asset": "EMS__minutes__1893-94.pdf",
+   "bytes": 1445246,
+   "sha256": "19bec11b259c99579667dc959cc29ab608199f9502c0913f6713edc0e1d121f9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1893-94.pdf"
+  },
+  {
+   "path": "EMS/minutes/1894-95.pdf",
+   "asset": "EMS__minutes__1894-95.pdf",
+   "bytes": 1411203,
+   "sha256": "5abad0ae187e662fcf530edaef91fdc181e41178e260d9c9c27916ba6144f3cd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1894-95.pdf"
+  },
+  {
+   "path": "EMS/minutes/1895-96.pdf",
+   "asset": "EMS__minutes__1895-96.pdf",
+   "bytes": 1245953,
+   "sha256": "011fa2606a1773457e483cb19864b912f3add19300b6c327d473b2f0c4d0a21f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1895-96.pdf"
+  },
+  {
+   "path": "EMS/minutes/1896-97.pdf",
+   "asset": "EMS__minutes__1896-97.pdf",
+   "bytes": 1183119,
+   "sha256": "551de6938b91b84f38ef0412732863bc51c99c9d612a9a09bb996c0b0ef5e243",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1896-97.pdf"
+  },
+  {
+   "path": "EMS/minutes/1897-98.pdf",
+   "asset": "EMS__minutes__1897-98.pdf",
+   "bytes": 1002876,
+   "sha256": "5c319d7aa2ca8a8f385852203f61b2509d6ad027f34cba0a95c57b739614c0a8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1897-98.pdf"
+  },
+  {
+   "path": "EMS/minutes/1898-99.pdf",
+   "asset": "EMS__minutes__1898-99.pdf",
+   "bytes": 928872,
+   "sha256": "9d843a84adb70c6397e3f8a8459aa8c9752021404f56be1336ad86e61c0224af",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1898-99.pdf"
+  },
+  {
+   "path": "EMS/minutes/1899-00.pdf",
+   "asset": "EMS__minutes__1899-00.pdf",
+   "bytes": 1110001,
+   "sha256": "7b28de6097422ba0091cba69ea4f964ba62089931d59c125f8ecf38f3ce66699",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1899-00.pdf"
+  },
+  {
+   "path": "EMS/minutes/1900-01.pdf",
+   "asset": "EMS__minutes__1900-01.pdf",
+   "bytes": 1415365,
+   "sha256": "aab202934456a554e941ce4333349b05cd72872460ebe5c2dad1fb1fe2c184a4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1900-01.pdf"
+  },
+  {
+   "path": "EMS/minutes/1901-02.pdf",
+   "asset": "EMS__minutes__1901-02.pdf",
+   "bytes": 2163842,
+   "sha256": "709f28135f90d436600ec4160662260718a89b18b8cb7b34f273828f3f1969ea",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1901-02.pdf"
+  },
+  {
+   "path": "EMS/minutes/1903-04.pdf",
+   "asset": "EMS__minutes__1903-04.pdf",
+   "bytes": 1594848,
+   "sha256": "8ff02063382a4a00d2a36c1a8a627e20c01ab96a43c4d854fc27722b42bef297",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1903-04.pdf"
+  },
+  {
+   "path": "EMS/minutes/1904-05.pdf",
+   "asset": "EMS__minutes__1904-05.pdf",
+   "bytes": 1098679,
+   "sha256": "9b0aee1bd38229296890fd5bc403d0102544009cc753c833a126fd73eb12a32b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1904-05.pdf"
+  },
+  {
+   "path": "EMS/minutes/1905-06.pdf",
+   "asset": "EMS__minutes__1905-06.pdf",
+   "bytes": 740893,
+   "sha256": "39bd87e56b05359f7ed0a6e566488aa27944aaa631a3c5581cab311aa70e53d7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1905-06.pdf"
+  },
+  {
+   "path": "EMS/minutes/1906-07.pdf",
+   "asset": "EMS__minutes__1906-07.pdf",
+   "bytes": 946431,
+   "sha256": "d59e90830e7e4e61e195b70ecf1d5bc6aa64ca56bcdbe650ad82409416b5ae73",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1906-07.pdf"
+  },
+  {
+   "path": "EMS/minutes/1907-08.pdf",
+   "asset": "EMS__minutes__1907-08.pdf",
+   "bytes": 913911,
+   "sha256": "ce710d85c611f73a523091b5a018f21d6c16cb5b620d35e4aad4b49e44d5ab5a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1907-08.pdf"
+  },
+  {
+   "path": "EMS/minutes/1908-09.pdf",
+   "asset": "EMS__minutes__1908-09.pdf",
+   "bytes": 1237761,
+   "sha256": "7e6d4e8ab24297d8ec3ef35d667b62c083eaab661e497160b4cd69673461e00d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1908-09.pdf"
+  },
+  {
+   "path": "EMS/minutes/1909-10.pdf",
+   "asset": "EMS__minutes__1909-10.pdf",
+   "bytes": 962475,
+   "sha256": "e514abc866a44a81d9edfc4a218b569e07c9d5fe5782e9de969ca6c2403f2fd0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1909-10.pdf"
+  },
+  {
+   "path": "EMS/minutes/1910-11.pdf",
+   "asset": "EMS__minutes__1910-11.pdf",
+   "bytes": 1203206,
+   "sha256": "940142b819cb8a9a1a7565408622576a65099d367af28db51e7e291c2cc7b1ef",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1910-11.pdf"
+  },
+  {
+   "path": "EMS/minutes/1911-12.pdf",
+   "asset": "EMS__minutes__1911-12.pdf",
+   "bytes": 1498023,
+   "sha256": "556a9ce323927152cbb625d3ea1ee5488ab561f5778d4c2b0f75f909270a65e6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1911-12.pdf"
+  },
+  {
+   "path": "EMS/minutes/1912-13.pdf",
+   "asset": "EMS__minutes__1912-13.pdf",
+   "bytes": 1798804,
+   "sha256": "dc7ee52a3ddd8d93d69896799d07d1032562222ff9f12ab017172458393438fb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1912-13.pdf"
+  },
+  {
+   "path": "EMS/minutes/1913-14.pdf",
+   "asset": "EMS__minutes__1913-14.pdf",
+   "bytes": 1527500,
+   "sha256": "ca92d1f58f569c4b84564467c65c813799eb37b0be5696a526515fcb003c905f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1913-14.pdf"
+  },
+  {
+   "path": "EMS/minutes/1914-15.pdf",
+   "asset": "EMS__minutes__1914-15.pdf",
+   "bytes": 1295090,
+   "sha256": "f54833b14b4f45c48415110b1596b17e5ec775aba21fbff5296d5890d25d2bee",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1914-15.pdf"
+  },
+  {
+   "path": "EMS/minutes/1915-16.pdf",
+   "asset": "EMS__minutes__1915-16.pdf",
+   "bytes": 1279151,
+   "sha256": "c9358a2e8041ce18d8f4ff892886aa51bee51659698339e00408bc5c0f122d4e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1915-16.pdf"
+  },
+  {
+   "path": "EMS/minutes/1916-17.pdf",
+   "asset": "EMS__minutes__1916-17.pdf",
+   "bytes": 953144,
+   "sha256": "8459ddc21c39696354f07effa9c8303d8e3f225d38cc49059ce2d65a6a1fa2b6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1916-17.pdf"
+  },
+  {
+   "path": "EMS/minutes/1917-18.pdf",
+   "asset": "EMS__minutes__1917-18.pdf",
+   "bytes": 876351,
+   "sha256": "8504d3f4bb4a8f327e10b76041370a85f37bbc39c69cfcad8df893efbd0d25e9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1917-18.pdf"
+  },
+  {
+   "path": "EMS/minutes/1918-19.pdf",
+   "asset": "EMS__minutes__1918-19.pdf",
+   "bytes": 1277701,
+   "sha256": "ff38331ad213eabce56a85b5f1295cc14e66728edc670ec2fc826744f6d7a0e3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1918-19.pdf"
+  },
+  {
+   "path": "EMS/minutes/1919-20.pdf",
+   "asset": "EMS__minutes__1919-20.pdf",
+   "bytes": 1161513,
+   "sha256": "b6adf8f95a047def33a1e01a75aa8b9fc24d272e1033a7475a0d7cb7499624ed",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1919-20.pdf"
+  },
+  {
+   "path": "EMS/minutes/1920-21.pdf",
+   "asset": "EMS__minutes__1920-21.pdf",
+   "bytes": 1041719,
+   "sha256": "376b94c5007af32ef05ce41deb6db7eefef3fca6cea55080f33d15f77da4b2f5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1920-21.pdf"
+  },
+  {
+   "path": "EMS/minutes/1921-22.pdf",
+   "asset": "EMS__minutes__1921-22.pdf",
+   "bytes": 1169995,
+   "sha256": "fed0132308bbeff309b372b98991656f155bc12439039bae400f444b57a96b12",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1921-22.pdf"
+  },
+  {
+   "path": "EMS/minutes/1923-24.pdf",
+   "asset": "EMS__minutes__1923-24.pdf",
+   "bytes": 1292499,
+   "sha256": "eb7edcfac349c8602054b31e362248b627f9e5990c06ac897b61e5fb973700b9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1923-24.pdf"
+  },
+  {
+   "path": "EMS/minutes/1924-25.pdf",
+   "asset": "EMS__minutes__1924-25.pdf",
+   "bytes": 1737396,
+   "sha256": "4e2e74ba99b0c379f9dc1b0ae0d9c4f3ad8bbab13c635343aa8a1c81abae3f74",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1924-25.pdf"
+  },
+  {
+   "path": "EMS/minutes/1925-26.pdf",
+   "asset": "EMS__minutes__1925-26.pdf",
+   "bytes": 1353033,
+   "sha256": "6756bf1e6bc5dc6e7202d04c8aaa86e6b660fb9c56b2367b24a1e201a408de08",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1925-26.pdf"
+  },
+  {
+   "path": "EMS/minutes/1926-27.pdf",
+   "asset": "EMS__minutes__1926-27.pdf",
+   "bytes": 1937553,
+   "sha256": "5341b7c3df754586cc9a0551b6a161d202290cebd643bbfd0cae79a02803b7c3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/EMS__minutes__1926-27.pdf"
+  },
+  {
+   "path": "Extras/Chebyshev_nets/chebyshevnets.pdf",
+   "asset": "Extras__Chebyshev_nets__chebyshevnets.pdf",
+   "bytes": 999274,
+   "sha256": "48ab7a9dc4a753ab2addab39419e163f3ab1642cedb22634b3f2332fce9db228",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Extras__Chebyshev_nets__chebyshevnets.pdf"
+  },
+  {
+   "path": "Extras/hardy_smithies.pdf",
+   "asset": "Extras__hardy_smithies.pdf",
+   "bytes": 170089,
+   "sha256": "8048642dbf38b136f847cf36dc54db2d7e588b675cc441a20ad61cffc5982e46",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Extras__hardy_smithies.pdf"
+  },
+  {
+   "path": "Groups/1997/no1.pdf",
+   "asset": "Groups__1997__no1.pdf",
+   "bytes": 200039,
+   "sha256": "9700db2be99d70de8209285dc74cadae8f7728fa4c38eddb7b652b0a4d15eb01",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no1.pdf"
+  },
+  {
+   "path": "Groups/1997/no10.pdf",
+   "asset": "Groups__1997__no10.pdf",
+   "bytes": 169675,
+   "sha256": "1789da315bce395efb387358b5904b58a0278f3db45324ed2c20baf4e3a58e2e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no10.pdf"
+  },
+  {
+   "path": "Groups/1997/no11.pdf",
+   "asset": "Groups__1997__no11.pdf",
+   "bytes": 175346,
+   "sha256": "eedb6775ded37a9fcf27f01a1fa4b4f7c1e0368ff1b7975debc9538e8636fc82",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no11.pdf"
+  },
+  {
+   "path": "Groups/1997/no12.pdf",
+   "asset": "Groups__1997__no12.pdf",
+   "bytes": 193604,
+   "sha256": "7ac523ac0c524100bcbc29f253805491d22fa386b790253a86a899b6910eeb92",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no12.pdf"
+  },
+  {
+   "path": "Groups/1997/no2.pdf",
+   "asset": "Groups__1997__no2.pdf",
+   "bytes": 158507,
+   "sha256": "4cabd3e5ef09baee7d8f7f87f650a1c564e15094a2aa6f10fa89cb0194a0b0aa",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no2.pdf"
+  },
+  {
+   "path": "Groups/1997/no3.pdf",
+   "asset": "Groups__1997__no3.pdf",
+   "bytes": 160729,
+   "sha256": "fbe9f6af29c18e1a08cf9fa776f64c945e47e5b835d8138de86f9f19782db695",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no3.pdf"
+  },
+  {
+   "path": "Groups/1997/no4.pdf",
+   "asset": "Groups__1997__no4.pdf",
+   "bytes": 189823,
+   "sha256": "f2fd18708714d4beae854f97b19b7ef8f3f64783f6dfde9aa9891e2d075384c2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no4.pdf"
+  },
+  {
+   "path": "Groups/1997/no5.pdf",
+   "asset": "Groups__1997__no5.pdf",
+   "bytes": 197456,
+   "sha256": "fc126c9be6a1a2f996260fdfa6f986ea42e72352c1be66a7691e4d7ececf325c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no5.pdf"
+  },
+  {
+   "path": "Groups/1997/no6.pdf",
+   "asset": "Groups__1997__no6.pdf",
+   "bytes": 201056,
+   "sha256": "23d38b098a81de9429e880a906f7feb531de0cc8c67fb21e1ef6a4684fd492c3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no6.pdf"
+  },
+  {
+   "path": "Groups/1997/no7.pdf",
+   "asset": "Groups__1997__no7.pdf",
+   "bytes": 175834,
+   "sha256": "ac4be8142d1a20135457e9bf603aa3b4cc87276c498e93580de9183ee5469fcd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no7.pdf"
+  },
+  {
+   "path": "Groups/1997/no8.pdf",
+   "asset": "Groups__1997__no8.pdf",
+   "bytes": 161782,
+   "sha256": "5682fd32ceee5b89e91df9693ff94134878a3f963ca8a9619a9e3a67b231a9cd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no8.pdf"
+  },
+  {
+   "path": "Groups/1997/no9.pdf",
+   "asset": "Groups__1997__no9.pdf",
+   "bytes": 178291,
+   "sha256": "0edfc97811a9c8cce15e347784ba286bce36056530f10e2953934d20562a2d30",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__1997__no9.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/abdollahi.pdf",
+   "asset": "Groups__2009__slides__abdollahi.pdf",
+   "bytes": 389274,
+   "sha256": "50f5b519bb8b50c6b5796f70158a468ee3f795e0b3fadd0b0ab84b1e0a8d1f77",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__abdollahi.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/acciarri.pdf",
+   "asset": "Groups__2009__slides__acciarri.pdf",
+   "bytes": 215246,
+   "sha256": "6d0df00d4b3becbae800af823f0289c6b8465ceb3cea014d9eb88220cba66956",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__acciarri.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/basheer.pdf",
+   "asset": "Groups__2009__slides__basheer.pdf",
+   "bytes": 267433,
+   "sha256": "1b76b655f3e8f2b0cbd6e957a923c352b0597714bc18a67fbc8d97a24ed25cfc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__basheer.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/blackburn.pdf",
+   "asset": "Groups__2009__slides__blackburn.pdf",
+   "bytes": 483774,
+   "sha256": "25cd4cb1a28387ace9f577acdf1611fb1b5a35be456b80f9be26a77a65a8fd60",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__blackburn.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/blyth.pdf",
+   "asset": "Groups__2009__slides__blyth.pdf",
+   "bytes": 356784,
+   "sha256": "709bf7ba06063aaf0ed2135c556653c69406648b7684f795438d186b3e04c768",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__blyth.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/bush.pdf",
+   "asset": "Groups__2009__slides__bush.pdf",
+   "bytes": 372244,
+   "sha256": "a2a8377aeefa3f672e428d3622f98c7d571b668cad22ad6ac78ef2012882c3d0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__bush.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/conder.pdf",
+   "asset": "Groups__2009__slides__conder.pdf",
+   "bytes": 317668,
+   "sha256": "45f146d1c4578b836307c41e5a87eef853bba02863f21c45a1959174f17b0669",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__conder.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/fairbairn.pdf",
+   "asset": "Groups__2009__slides__fairbairn.pdf",
+   "bytes": 1518014,
+   "sha256": "7f09a984c2ec8896765406f84bcbb635b869635466e9c22eb0b6cb3e0806e05f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__fairbairn.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/fernandez-alcober.pdf",
+   "asset": "Groups__2009__slides__fernandez-alcober.pdf",
+   "bytes": 139232,
+   "sha256": "23a29709b1351ac01b1858c3ffc055eb71ce19a39cf609fb19e334c69c1e788b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__fernandez-alcober.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/grechkoseeva.pdf",
+   "asset": "Groups__2009__slides__grechkoseeva.pdf",
+   "bytes": 254882,
+   "sha256": "7bc5ff438b95d25ac7667dcfdc617fd73155d13a266c3f16c871c8b2cc337a69",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__grechkoseeva.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/havas.pdf",
+   "asset": "Groups__2009__slides__havas.pdf",
+   "bytes": 99830,
+   "sha256": "dec6c2a64620ee0107a00bf7b97b6dd845125034abbbc469f512c5b15ee2555d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__havas.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/herzog.pdf",
+   "asset": "Groups__2009__slides__herzog.pdf",
+   "bytes": 61826,
+   "sha256": "58c1ff4d0550f9d77fd03479bc5a56a816d4ab5de96977d750b2c3afd9fdcd7f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__herzog.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/khukhro.pdf",
+   "asset": "Groups__2009__slides__khukhro.pdf",
+   "bytes": 298280,
+   "sha256": "3b5d730e4688f07e0c7e3c3296c5d138161e80a66ec7f4fe26d731f4c44e0903",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__khukhro.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/kohl.pdf",
+   "asset": "Groups__2009__slides__kohl.pdf",
+   "bytes": 102799,
+   "sha256": "0e7ce9d13f07d5ca21cc7f166ad0a54cc76839e46166894a9ab005afed6cae77",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__kohl.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/konovalov.pdf",
+   "asset": "Groups__2009__slides__konovalov.pdf",
+   "bytes": 140820,
+   "sha256": "7faedcc6185f827cdb1ba303b94929e510ffd6d6f2aa0f6b002b5b9552e0270f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__konovalov.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/kumar.pdf",
+   "asset": "Groups__2009__slides__kumar.pdf",
+   "bytes": 727839,
+   "sha256": "2415cb51350901a040834587513a2fa3001bf2eee2a4af50fa2281c84970a8d2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__kumar.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/longobardi-maj.pdf",
+   "asset": "Groups__2009__slides__longobardi-maj.pdf",
+   "bytes": 1238336,
+   "sha256": "3c4ffffaac21f8f292c009b2a4c935dd4be07d03f82a213a1dcfc80266163ea3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__longobardi-maj.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/macedonska.pdf",
+   "asset": "Groups__2009__slides__macedonska.pdf",
+   "bytes": 2967893,
+   "sha256": "4410462a081b60e3f0998a5cf8e8fba942c8c0e2ea5f101e6130955e1ba456fe",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__macedonska.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/maroti.pdf",
+   "asset": "Groups__2009__slides__maroti.pdf",
+   "bytes": 74463,
+   "sha256": "26d67f2737de895c6dbe44d900d1f75acbcd98bd58a51a1c01192fa749e45464",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__maroti.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/martinezpastor.pdf",
+   "asset": "Groups__2009__slides__martinezpastor.pdf",
+   "bytes": 398410,
+   "sha256": "73519732578f426aa5687c2c216c31f5640fd4f914941b01c74030259f5d6370",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__martinezpastor.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/mcdougall-bagnall.pdf",
+   "asset": "Groups__2009__slides__mcdougall-bagnall.pdf",
+   "bytes": 409002,
+   "sha256": "2fc1cfef926093e84f123ae64aa35727a34f20d40f0bd21bde79fb2312f5d37d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__mcdougall-bagnall.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/monks.pdf",
+   "asset": "Groups__2009__slides__monks.pdf",
+   "bytes": 181980,
+   "sha256": "b6bf633ae18d583ea5e4c5a3ddbd6d8718c71b7fc4fa0d17a0e50909e7df5bcf",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__monks.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/moravec.pdf",
+   "asset": "Groups__2009__slides__moravec.pdf",
+   "bytes": 136675,
+   "sha256": "71f62da177c62d6129c0d4626d508951b66c9666de2b7edbfde5cc543e85ac2b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__moravec.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/morse.pdf",
+   "asset": "Groups__2009__slides__morse.pdf",
+   "bytes": 467834,
+   "sha256": "0c597f5775d995eae9bf56cda6110200e9c5c378a7aa534bed1eac385a14c2ba",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__morse.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/murray.pdf",
+   "asset": "Groups__2009__slides__murray.pdf",
+   "bytes": 272059,
+   "sha256": "4111b2b354b43032602355f84097ce70295a2323843193ccc5b4a03e838bc3f7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__murray.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/niemenmaa.pdf",
+   "asset": "Groups__2009__slides__niemenmaa.pdf",
+   "bytes": 145474,
+   "sha256": "20ca56571677c628ab7ac75dfd4f9bf82f0f5443337cfc312b381d24c458c5e2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__niemenmaa.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/quick.pdf",
+   "asset": "Groups__2009__slides__quick.pdf",
+   "bytes": 306255,
+   "sha256": "8075a558ac4b711f387a0359658b88a8d8bc17319f6e52fb2a3f55e5049c02f2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__quick.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/ramo.pdf",
+   "asset": "Groups__2009__slides__ramo.pdf",
+   "bytes": 107212,
+   "sha256": "63369e245ce3a81194af944f7ebd5040bde762d4e929abb20aa18e7970bebe7b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__ramo.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/revin.pdf",
+   "asset": "Groups__2009__slides__revin.pdf",
+   "bytes": 341434,
+   "sha256": "7fb1aa1462b4176ed7e2ee43e0649bff797fc43e325a73d94a9ece47b6439aa8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__revin.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/roever.pdf",
+   "asset": "Groups__2009__slides__roever.pdf",
+   "bytes": 766812,
+   "sha256": "4e3f5888c0645c864a7d40604f9eff2b81e1155da61840e6a92d1655539e4c70",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__roever.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/roney-dougal.pdf",
+   "asset": "Groups__2009__slides__roney-dougal.pdf",
+   "bytes": 205289,
+   "sha256": "8feac99eee301d9b3e7f460a32f51813fd963d79f0a29c9dd99ab526282cff7a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__roney-dougal.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/seretlo.pdf",
+   "asset": "Groups__2009__slides__seretlo.pdf",
+   "bytes": 169131,
+   "sha256": "5a73786059e4c586a087c57f3bc249703dde5c27f508b8f7abc73403b894ad27",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__seretlo.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/traustason.pdf",
+   "asset": "Groups__2009__slides__traustason.pdf",
+   "bytes": 108037,
+   "sha256": "73e0fa4eaa7fbac76ef9ba44146dcbc1dbdb67f0991f621b20abee803d61a786",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__traustason.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/varsos.pdf",
+   "asset": "Groups__2009__slides__varsos.pdf",
+   "bytes": 103331,
+   "sha256": "bba6e0a1ef79558ef80d52e0f928f0528e6bec2626455a195e9215dadab49b0a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__varsos.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/vdovin.pdf",
+   "asset": "Groups__2009__slides__vdovin.pdf",
+   "bytes": 668142,
+   "sha256": "364dd0a4f134b71b85dd1b1d3807ca2d853e706872cd649e63c30dd000302b18",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__vdovin.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/zavarnitsine.pdf",
+   "asset": "Groups__2009__slides__zavarnitsine.pdf",
+   "bytes": 94480,
+   "sha256": "a47674921770ca26480f4cce913e1dfbf36884187060da4e0d96ae388746434f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__zavarnitsine.pdf"
+  },
+  {
+   "path": "Groups/2009/slides/zugadi-reizabal.pdf",
+   "asset": "Groups__2009__slides__zugadi-reizabal.pdf",
+   "bytes": 156510,
+   "sha256": "af4c6dd719b334c98fc4765b482663c932665136ee2ea03bb849ab7644db7f84",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2009__slides__zugadi-reizabal.pdf"
+  },
+  {
+   "path": "Groups/2013/abstracts.pdf",
+   "asset": "Groups__2013__abstracts.pdf",
+   "bytes": 321821,
+   "sha256": "869d3033d37f1a5d73b4ac2795a9a56665fca4e69a4372b079763497b05f6ccd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__abstracts.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt0.pdf",
+   "asset": "Groups__2013__dgt__dgt0.pdf",
+   "bytes": 144186,
+   "sha256": "ad812e4a585df6f05fbaccf9d67d8cddcb7eb02333e9c272fed72305a9d021d7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt0.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt1.pdf",
+   "asset": "Groups__2013__dgt__dgt1.pdf",
+   "bytes": 236770,
+   "sha256": "304e7c0d3817fdf097140a4400368fb9d8cc5fe4761c12fd30e2f8446519475c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt1.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt2.pdf",
+   "asset": "Groups__2013__dgt__dgt2.pdf",
+   "bytes": 233338,
+   "sha256": "470998db7a099d188c6fe13dafe9e762e1dd00a05c3dbda9136a98c44080173b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt2.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt3.pdf",
+   "asset": "Groups__2013__dgt__dgt3.pdf",
+   "bytes": 206395,
+   "sha256": "06cfc514dcbadd7f6b68fe04987ed3294449cb013040b67fe709052b49e25e0f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt3.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt4.pdf",
+   "asset": "Groups__2013__dgt__dgt4.pdf",
+   "bytes": 239880,
+   "sha256": "4341f4f1a674f2259fc6a9a0e00746a0579c9f6f353357350c15b4ff07738374",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt4.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt5.pdf",
+   "asset": "Groups__2013__dgt__dgt5.pdf",
+   "bytes": 162882,
+   "sha256": "84db441e141c66609de86436fa23fd171d9e6282a049211afbc31a52078540e7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt5.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt6.pdf",
+   "asset": "Groups__2013__dgt__dgt6.pdf",
+   "bytes": 159524,
+   "sha256": "e317a9581080db6bc1c907079810f5054e59889646915a85cc0adfb38b71fa11",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt6.pdf"
+  },
+  {
+   "path": "Groups/2013/dgt/dgt7.pdf",
+   "asset": "Groups__2013__dgt__dgt7.pdf",
+   "bytes": 939169,
+   "sha256": "59114353093aa2cac8cbd7ec413e08f2370e0c3f3c87b9b99d0bd036f0217bea",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__dgt__dgt7.pdf"
+  },
+  {
+   "path": "Groups/2013/programme/fulltalkschedule.pdf",
+   "asset": "Groups__2013__programme__fulltalkschedule.pdf",
+   "bytes": 127650,
+   "sha256": "a98fc33bf6a10d23ab113f539a39c5491ea3e1ae844cc18d292e51fb998c2193",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__programme__fulltalkschedule.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/aladova.pdf",
+   "asset": "Groups__2013__slides__aladova.pdf",
+   "bytes": 310693,
+   "sha256": "aa01348b72bb4909a3a432486760e4b106be92b573071f1410b1e0a80f03d723",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__aladova.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/arroyo-jorda.pdf",
+   "asset": "Groups__2013__slides__arroyo-jorda.pdf",
+   "bytes": 456272,
+   "sha256": "d96a63c05e9f7314860479648796dce536f7d3fe20a9fbc24f7f873a21f8d875",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__arroyo-jorda.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/baechle.pdf",
+   "asset": "Groups__2013__slides__baechle.pdf",
+   "bytes": 314932,
+   "sha256": "7448f94006133a5d17d16c5e6c56ca971a548de039294fd471fac1719f39f61f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__baechle.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/basheer.pdf",
+   "asset": "Groups__2013__slides__basheer.pdf",
+   "bytes": 324950,
+   "sha256": "b2e488cc37317e988f27a3ce392f86e0620f2164b443da0591256a7c3b9a829f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__basheer.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/belkjim.pdf",
+   "asset": "Groups__2013__slides__belkjim.pdf",
+   "bytes": 5348717,
+   "sha256": "7816e6cdf5d780c42ee16fc1470bf2c1cf158ddb5bff0d6c39123bff6f71c9ef",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__belkjim.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/beltran.pdf",
+   "asset": "Groups__2013__slides__beltran.pdf",
+   "bytes": 544927,
+   "sha256": "38a14e5f2dc994d414b14df2667f2461b3bef99a1d697b7cb757381c195f5450",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__beltran.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/bogley.pdf",
+   "asset": "Groups__2013__slides__bogley.pdf",
+   "bytes": 655421,
+   "sha256": "ee5c1b22f6162ae1f1be6785f5226e70df3d932ce5578d9e8cf2c12d782bd3d6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__bogley.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/breuillard1.pdf",
+   "asset": "Groups__2013__slides__breuillard1.pdf",
+   "bytes": 397966,
+   "sha256": "7a659b2a96f38bbd06bc7ab6bfaa76df57a6df21537cbb7cc71d982e5b572e79",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__breuillard1.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/breuillard2.pdf",
+   "asset": "Groups__2013__slides__breuillard2.pdf",
+   "bytes": 431564,
+   "sha256": "bd9b826bffd8758c1307c01bec33fb7c0e3153d661497a238401dffaff8d834b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__breuillard2.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/breuillard3.pdf",
+   "asset": "Groups__2013__slides__breuillard3.pdf",
+   "bytes": 392164,
+   "sha256": "5e587a915be5bf86edbe128e8a15ba0bba1b5e55ec95233642d5e0b576797bdd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__breuillard3.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/breuillard4.pdf",
+   "asset": "Groups__2013__slides__breuillard4.pdf",
+   "bytes": 379386,
+   "sha256": "fd62dfc0ba25114f96876815e302c284f04c85c6851a9956d07c06ff53cf24b1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__breuillard4.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/britnell.pdf",
+   "asset": "Groups__2013__slides__britnell.pdf",
+   "bytes": 321283,
+   "sha256": "4c853420e2ec57f3aa3b6e46323d6749f8c464c9446e6272e8d4f0009595e78b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__britnell.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/brough.pdf",
+   "asset": "Groups__2013__slides__brough.pdf",
+   "bytes": 428199,
+   "sha256": "dd0ceb59cbccfd80ad2441bbd7a400dbaebf15a099c993213f729ad4e458d463",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__brough.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/bush.pdf",
+   "asset": "Groups__2013__slides__bush.pdf",
+   "bytes": 169568,
+   "sha256": "65a928ed28e02aea0e1006d3bb38b70dfc7a04b67b1ac00efbb4546ad34d3bb4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__bush.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/cameron.pdf",
+   "asset": "Groups__2013__slides__cameron.pdf",
+   "bytes": 413765,
+   "sha256": "5f15e01435df0356dd03387177bebdacd5f884f0425fdc740af8875129e58371",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__cameron.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/corwin.pdf",
+   "asset": "Groups__2013__slides__corwin.pdf",
+   "bytes": 1068645,
+   "sha256": "418085f64fb2ec5430fac4ead9be6730af4b7c4643e59bcbcd1e8ef23b8fed9b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__corwin.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/decelle_sophie.pdf",
+   "asset": "Groups__2013__slides__decelle_sophie.pdf",
+   "bytes": 787008,
+   "sha256": "ce1c95ab3860deb3a9942d71915ffaee6d628a66923f9c751f6b8024adb74b5a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__decelle_sophie.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/detinko.pdf",
+   "asset": "Groups__2013__slides__detinko.pdf",
+   "bytes": 408871,
+   "sha256": "a1135c2b19d5dd70db7abcdff77e6cd1186065fea9b0c78d10e858293ee5d158",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__detinko.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/detomi.pdf",
+   "asset": "Groups__2013__slides__detomi.pdf",
+   "bytes": 209996,
+   "sha256": "3423d8376dedcd681416498e5864c0d2e5b5a96e574df5a4dd6ee2403efcd353",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__detomi.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/distlerhandout.pdf",
+   "asset": "Groups__2013__slides__distlerhandout.pdf",
+   "bytes": 781884,
+   "sha256": "f5a721fa1e9dab9da01ca5193f61f95b04152029d8c1881d18ef5ef3d8fdffc2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__distlerhandout.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/douglas.pdf",
+   "asset": "Groups__2013__slides__douglas.pdf",
+   "bytes": 539491,
+   "sha256": "fc57c93ef47c69d559c0907691408a6700b5526bf333c796bd38846ff8bd6a15",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__douglas.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/fairbairn.pdf",
+   "asset": "Groups__2013__slides__fairbairn.pdf",
+   "bytes": 4728252,
+   "sha256": "723be43e8a3e0140db456fde442d7ce1a0004d7d578ff4d2010a2c7627876cee",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__fairbairn.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/felipe.pdf",
+   "asset": "Groups__2013__slides__felipe.pdf",
+   "bytes": 515406,
+   "sha256": "7b565da40fd003c1e34604e04b26d9b9b84b04c6d9ffd70073961777f34139de",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__felipe.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/flannery.pdf",
+   "asset": "Groups__2013__slides__flannery.pdf",
+   "bytes": 128290,
+   "sha256": "0eeefec3facbc1f0e095d6c4192171dfe14bf0098732760d0cd655c7fb4a9fc9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__flannery.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/freden.pdf",
+   "asset": "Groups__2013__slides__freden.pdf",
+   "bytes": 811296,
+   "sha256": "c64773a5eb430193f932c45f1db5a32434ad9e37e0c6c4e91e0960cc55a504c6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__freden.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/gaglione.pdf",
+   "asset": "Groups__2013__slides__gaglione.pdf",
+   "bytes": 259836,
+   "sha256": "9183ef2c69ecb69254a1909d1c7668728951fc45c8097952fcc8937d46d85bea",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__gaglione.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/garonzi.pdf",
+   "asset": "Groups__2013__slides__garonzi.pdf",
+   "bytes": 250415,
+   "sha256": "34acdc4f77390ac3a4358f5a37bbb51c9412c817a6aac7924c25021ec8b36d3e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__garonzi.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/garrido.pdf",
+   "asset": "Groups__2013__slides__garrido.pdf",
+   "bytes": 497655,
+   "sha256": "6e2a72a2ba749f6af130512fd914ebe8821abfc481527504539fa73be0f6c8de",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__garrido.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/grueninger.pdf",
+   "asset": "Groups__2013__slides__grueninger.pdf",
+   "bytes": 826402,
+   "sha256": "86b2b7a686d87f630c262668f935887bb6ba9e64b58806f3d504a5b799916301",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__grueninger.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/harlander.pdf",
+   "asset": "Groups__2013__slides__harlander.pdf",
+   "bytes": 177228,
+   "sha256": "e85c6b1b923a8c2cdd21e693fa6dcf2ba529148d57d38e0544411d90d6b24ecc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__harlander.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/hart.pdf",
+   "asset": "Groups__2013__slides__hart.pdf",
+   "bytes": 982311,
+   "sha256": "17d64805a450c236b4d783bcedfdf5f9d716ab549659105a722b3477ff56885d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__hart.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/herman.pdf",
+   "asset": "Groups__2013__slides__herman.pdf",
+   "bytes": 589899,
+   "sha256": "146ae707f4f89605afc91d4f5bf6938f2f4ab6987b64df5bfeef46fa8bbb4002",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__herman.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/hughes.pdf",
+   "asset": "Groups__2013__slides__hughes.pdf",
+   "bytes": 488807,
+   "sha256": "2f11ca292262d21ae727e119eaafb54e9790e349f6a8ee2aa8d7fd2ec36a582c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__hughes.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/hulpke.pdf",
+   "asset": "Groups__2013__slides__hulpke.pdf",
+   "bytes": 568509,
+   "sha256": "721551cbf6fff09b51380d67ee370fa0fdbfc9089115668fd823418cbccc0d6c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__hulpke.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/humphries.pdf",
+   "asset": "Groups__2013__slides__humphries.pdf",
+   "bytes": 159870,
+   "sha256": "61cddcaea707374d9bfffd19c5acf9b0fa06ab37508751cf93e2e74f64f614ce",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__humphries.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/ioppolo.pdf",
+   "asset": "Groups__2013__slides__ioppolo.pdf",
+   "bytes": 473761,
+   "sha256": "b72ad7da5bcc734cf9ec6f2faa89932c5085c0d0ebe2563964829b29891d573f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__ioppolo.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/jezernik.pdf",
+   "asset": "Groups__2013__slides__jezernik.pdf",
+   "bytes": 329937,
+   "sha256": "e2d85851e82a9e2e06fb3ba8a6578084b4be8e6f5b24cc46f8e48b5b4a8e12e9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__jezernik.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/johnson.pdf",
+   "asset": "Groups__2013__slides__johnson.pdf",
+   "bytes": 290261,
+   "sha256": "178a663b7bf10172b2bdddb0517c8dbe2257661d68ad5f2e2c3af0fb75cfa5b9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__johnson.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/jones.pdf",
+   "asset": "Groups__2013__slides__jones.pdf",
+   "bytes": 124366,
+   "sha256": "82694cf95dfc074a9e939b0ad13f618924eddb660a29c62c234152c79f89467d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__jones.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/kappe.pdf",
+   "asset": "Groups__2013__slides__kappe.pdf",
+   "bytes": 63584,
+   "sha256": "df382ed799cde97ade573b232d76433315d18779275958a36c8ea7a343c1b24e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__kappe.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/khramtsov.pdf",
+   "asset": "Groups__2013__slides__khramtsov.pdf",
+   "bytes": 240000,
+   "sha256": "589ec0bdd385534c7f2e98b360323545e275619eab39cd01ec8343909aaacf16",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__khramtsov.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/kiefer.pdf",
+   "asset": "Groups__2013__slides__kiefer.pdf",
+   "bytes": 520711,
+   "sha256": "450a26260dd7454ac4a2b50a8001bd571da70e4d0e7f73f175a3b26a26e7883f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__kiefer.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/konovalov.pdf",
+   "asset": "Groups__2013__slides__konovalov.pdf",
+   "bytes": 81067,
+   "sha256": "d1964b4e51b2bced5952cbb578b5547127337afed4d02243443dcc7d67e3da30",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__konovalov.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/krempa.pdf",
+   "asset": "Groups__2013__slides__krempa.pdf",
+   "bytes": 157410,
+   "sha256": "88c9d19722e0578c9137fc4afbd9ac6377837c6bdf539fea3d22d813728fdab1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__krempa.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/leppala.pdf",
+   "asset": "Groups__2013__slides__leppala.pdf",
+   "bytes": 221563,
+   "sha256": "c43234447586e5b5c03d0fa6b82c2824be0aa9d894c9a59007624df506b613a6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__leppala.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/levydan.pdf",
+   "asset": "Groups__2013__slides__levydan.pdf",
+   "bytes": 358989,
+   "sha256": "0876a7f4925159ca1bbcd0445972fc4204e542d9de4eb7f6e6ff0feedb05e5bd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__levydan.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/levymatthew.pdf",
+   "asset": "Groups__2013__slides__levymatthew.pdf",
+   "bytes": 140938,
+   "sha256": "04cab9dacf8f26be096b37f687ef088d747ad50a130f96183a1a26f4d8d33c31",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__levymatthew.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/lohrey.pdf",
+   "asset": "Groups__2013__slides__lohrey.pdf",
+   "bytes": 1795797,
+   "sha256": "dd93aa55e05b4607908d39f2cb9554355a9d4b7c564618e7a9ecc52b589d6868",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__lohrey.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/longobardis.pdf",
+   "asset": "Groups__2013__slides__longobardis.pdf",
+   "bytes": 1358771,
+   "sha256": "17d70196483ca963f211597cbb6b152818ce0a6bd6f1683579f52b09c277f10f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__longobardis.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/lorensen.pdf",
+   "asset": "Groups__2013__slides__lorensen.pdf",
+   "bytes": 209002,
+   "sha256": "e55e22f98289876382f926f4d5467bab6e126d68a09221af4062695a95a76a29",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__lorensen.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/lytkin.pdf",
+   "asset": "Groups__2013__slides__lytkin.pdf",
+   "bytes": 295183,
+   "sha256": "7904a8cd33a4c33f5a35e029937c62ccc602c9097b08de3f2d96e13dc1df9a48",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__lytkin.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/lytkina.pdf",
+   "asset": "Groups__2013__slides__lytkina.pdf",
+   "bytes": 720265,
+   "sha256": "80d0c5b8b35db8d5501dd9b2480a11c182684e0e021a623974f0531489f513cf",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__lytkina.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/macedonska.pdf",
+   "asset": "Groups__2013__slides__macedonska.pdf",
+   "bytes": 739535,
+   "sha256": "4ea8dba4a2d2570e69d3b3bafd27c1313863f0a49d753f8aace003957a94ec32",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__macedonska.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/magidin.pdf",
+   "asset": "Groups__2013__slides__magidin.pdf",
+   "bytes": 1217969,
+   "sha256": "b20f0c9dfbb2eb45680d1af40cc2b37718f1d091caf026da2ed11a4547427cb1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__magidin.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/makarenko.pdf",
+   "asset": "Groups__2013__slides__makarenko.pdf",
+   "bytes": 309054,
+   "sha256": "bde71332b29aa953322337ec79fe683e0a73caa8ba2bfd7ad5dc1e550f5cf1be",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__makarenko.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/malinowska.pdf",
+   "asset": "Groups__2013__slides__malinowska.pdf",
+   "bytes": 655851,
+   "sha256": "f06231e889df2ead298b3f6cb55236994804790fbf95a481a9cffa0c6b115f4e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__malinowska.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/mamontov.pdf",
+   "asset": "Groups__2013__slides__mamontov.pdf",
+   "bytes": 296394,
+   "sha256": "ee7576c5c61c96c6371bf5c69a3dab6cba4e7f5c71c4a56b45bfae769174924a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__mamontov.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/margolis.pdf",
+   "asset": "Groups__2013__slides__margolis.pdf",
+   "bytes": 721803,
+   "sha256": "7c8bf411fedccbb014ab370720d125dfb7c56eb00acdd7b13fa0e68630c63b7f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__margolis.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/martin_ben_printed.pdf",
+   "asset": "Groups__2013__slides__martin_ben_printed.pdf",
+   "bytes": 86428,
+   "sha256": "594818d328790c76744eae4deab3faa16c63d9f11ed4436d891ceba3e7bb3b6a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__martin_ben_printed.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/maslova.pdf",
+   "asset": "Groups__2013__slides__maslova.pdf",
+   "bytes": 431314,
+   "sha256": "b70e5dd1f04888c4602296ae2d63768856803bdf4774fb15756bb1d69f7efe7c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__maslova.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/matucci.pdf",
+   "asset": "Groups__2013__slides__matucci.pdf",
+   "bytes": 611282,
+   "sha256": "6d2d4f3e0507e4168a0ee9351e29a200bc0b33db2898bc83743254dcfec7c8e9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__matucci.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/mayer.pdf",
+   "asset": "Groups__2013__slides__mayer.pdf",
+   "bytes": 248207,
+   "sha256": "5a57fe5fd64ffff5d330f760a3de5ebab1b4b70ef111df399ab0194c81cc878a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__mayer.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/mcinroy.pdf",
+   "asset": "Groups__2013__slides__mcinroy.pdf",
+   "bytes": 804490,
+   "sha256": "70375df086aab948067ad27ae704000b322ffa3a1cb74ccf8a2a4173f92fafe6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__mcinroy.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/meriano.pdf",
+   "asset": "Groups__2013__slides__meriano.pdf",
+   "bytes": 427320,
+   "sha256": "d8a39687cc5c1a07734a9c289e24f02144ea6eeca15c4f923f5478016a31db88",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__meriano.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/moller.pdf",
+   "asset": "Groups__2013__slides__moller.pdf",
+   "bytes": 150926,
+   "sha256": "54f302c5773cbd4908598d4d28d2c0ab93430b3f36a4a306953942095e436649",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__moller.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/nectoux.pdf",
+   "asset": "Groups__2013__slides__nectoux.pdf",
+   "bytes": 450774,
+   "sha256": "9da7e620df9d0565475fa3891285a74bed2ba08741c94796d7d6d013a174d917",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__nectoux.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/neumann-brosig.pdf",
+   "asset": "Groups__2013__slides__neumann-brosig.pdf",
+   "bytes": 342804,
+   "sha256": "0314725ec8b178126c50c7e5c99ab629bcb0960cf191fd8787d105875155c6f8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__neumann-brosig.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/nikolovapopova.pdf",
+   "asset": "Groups__2013__slides__nikolovapopova.pdf",
+   "bytes": 1096117,
+   "sha256": "b5666198f6985cd30f406c0adf9884ebf1980f0bdebf10dc99e130135d29263c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__nikolovapopova.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/ocathain.pdf",
+   "asset": "Groups__2013__slides__ocathain.pdf",
+   "bytes": 144909,
+   "sha256": "5c44e15529ad39e79955fae0750cc9eb13bf65d4d3d3801f7f8e0831dc126529",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__ocathain.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/palfy.pdf",
+   "asset": "Groups__2013__slides__palfy.pdf",
+   "bytes": 367056,
+   "sha256": "b33e2950160a0186fd8423a125914613326e2891dcc50f006c987aacea9a5bed",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__palfy.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/pierro.pdf",
+   "asset": "Groups__2013__slides__pierro.pdf",
+   "bytes": 199511,
+   "sha256": "8c1bc3b0eaafa73bf5022a24c428623fcb038706f07e3d2ed785348ff4d407cd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__pierro.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/rainone.pdf",
+   "asset": "Groups__2013__slides__rainone.pdf",
+   "bytes": 226587,
+   "sha256": "2ea648b6e0e39e608b5b0bdee68f6cae49d5b9cf196ed541dde2de1fd615c5ae",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__rainone.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/robinson_derek.pdf",
+   "asset": "Groups__2013__slides__robinson_derek.pdf",
+   "bytes": 113089,
+   "sha256": "36577ebbb83fd6b8e9ca7e33fe3465c462a402e4fe50c25454b438cc367288a2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__robinson_derek.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/rodrigues.pdf",
+   "asset": "Groups__2013__slides__rodrigues.pdf",
+   "bytes": 393232,
+   "sha256": "8a94c2fde8c30630d89dd8fe536ff83133d1f6d50c399e78531c443c0bcdaa4d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__rodrigues.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/rosebrock.pdf",
+   "asset": "Groups__2013__slides__rosebrock.pdf",
+   "bytes": 752445,
+   "sha256": "90d3e5aa670d38c25f5f90c4880f80906b116b7838e80876c08f466706701cbd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__rosebrock.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/sambonet.pdf",
+   "asset": "Groups__2013__slides__sambonet.pdf",
+   "bytes": 831846,
+   "sha256": "127e6638ca6b8c05964661244e6819fdac7095c68d82fa20b18200cd67d49376",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__sambonet.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/sanus.pdf",
+   "asset": "Groups__2013__slides__sanus.pdf",
+   "bytes": 207136,
+   "sha256": "ad4c31522d028ef28fa76a9e894f342e15ff790d2caf340c160635da772b7b2f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__sanus.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/savchuk.pdf",
+   "asset": "Groups__2013__slides__savchuk.pdf",
+   "bytes": 169467,
+   "sha256": "e417a2970d0cbc697665652a424c64bfff313040471a28630bd9d2b3a5168ccf",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__savchuk.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/seretlo.pdf",
+   "asset": "Groups__2013__slides__seretlo.pdf",
+   "bytes": 216642,
+   "sha256": "858761abeb60923b89a2617a40f9e3ecd75cd434bf1c52cf3340703d708322d2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__seretlo.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/shwartz.pdf",
+   "asset": "Groups__2013__slides__shwartz.pdf",
+   "bytes": 87266,
+   "sha256": "ddd657042820626c1c187377d687d97747a8ef05f27a0c0952e4a8b87eb25924",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__shwartz.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/smithsimon.pdf",
+   "asset": "Groups__2013__slides__smithsimon.pdf",
+   "bytes": 636328,
+   "sha256": "fee6f33f1f6679ac8322b012ce79743d5b59f22e337e97350ae41b65f5e40ca8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__smithsimon.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/spellman.pdf",
+   "asset": "Groups__2013__slides__spellman.pdf",
+   "bytes": 161179,
+   "sha256": "01fa3427ad18bbd85fe48e69e37a2af277042aee0cba15b82edba32727e1f126",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__spellman.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/swartz.pdf",
+   "asset": "Groups__2013__slides__swartz.pdf",
+   "bytes": 223788,
+   "sha256": "edaa83bf845d9ee29a255cbd4809d8868510bc02654841e2ce0e45d689ba405f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__swartz.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/thomas-r.pdf",
+   "asset": "Groups__2013__slides__thomas-r.pdf",
+   "bytes": 167343,
+   "sha256": "e981e22b0cd0b3323818e0aaf184d6be6aee52173bd92a3c5b5e0b91fc227d56",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__thomas-r.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/tomaszewski.pdf",
+   "asset": "Groups__2013__slides__tomaszewski.pdf",
+   "bytes": 987589,
+   "sha256": "a453929b1d64e8817dc6c1d19ed90a9af47dd75def172549aea652cef3e52e53",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__tomaszewski.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/tongviet.pdf",
+   "asset": "Groups__2013__slides__tongviet.pdf",
+   "bytes": 248307,
+   "sha256": "4ae938077c8e3a3c769a0becd6e25540eb7897fa8d2088cd81619a708d738863",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__tongviet.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/tortora.pdf",
+   "asset": "Groups__2013__slides__tortora.pdf",
+   "bytes": 536305,
+   "sha256": "dc2c682e333830e318371ab029b8b9edbfb810257fa891f1172f5f6b95c3e019",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__tortora.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/traustason.pdf",
+   "asset": "Groups__2013__slides__traustason.pdf",
+   "bytes": 126520,
+   "sha256": "cffc6f1f834cda384af0fe88372d4c4d4fa70906ae700ddc5df53c3d42f27cab",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__traustason.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/vallejo.pdf",
+   "asset": "Groups__2013__slides__vallejo.pdf",
+   "bytes": 176731,
+   "sha256": "0a45282281001912e1e8544f18196911d772579551d4d522ec6ae10296ff3d93",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__vallejo.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/vasilev.pdf",
+   "asset": "Groups__2013__slides__vasilev.pdf",
+   "bytes": 130492,
+   "sha256": "13395bc335bd7cedd7d7d2a40bc36457956b2779dceab858138ba5983a34525b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__vasilev.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/vdovin.pdf",
+   "asset": "Groups__2013__slides__vdovin.pdf",
+   "bytes": 343783,
+   "sha256": "1948e2a638024e42096524f7ad15605c19e0c94481d2c93b733d3538805f0675",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__vdovin.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/zakharov.pdf",
+   "asset": "Groups__2013__slides__zakharov.pdf",
+   "bytes": 374001,
+   "sha256": "c5bb1e68a1ce331a122c3f4d4bd25ac384dec62c81d1aa2fb930f97d973f07b9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__zakharov.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/zavarnitsine.pdf",
+   "asset": "Groups__2013__slides__zavarnitsine.pdf",
+   "bytes": 364608,
+   "sha256": "8fb50faf97d3aa2300f60582e9f2e165e947f745f2125ce8a3df086e8e5e1910",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__zavarnitsine.pdf"
+  },
+  {
+   "path": "Groups/2013/slides/zugadi-reizabal.pdf",
+   "asset": "Groups__2013__slides__zugadi-reizabal.pdf",
+   "bytes": 159160,
+   "sha256": "f75b6a8245a93496a8318f2c9e39c7f45c193e2a22c19cda91e882b5999f7e66",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2013__slides__zugadi-reizabal.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/acciarri_c.pdf",
+   "asset": "Groups__2017__slides__acciarri_c.pdf",
+   "bytes": 372521,
+   "sha256": "220a9fc31a0e0cefa076a43ac76f924e8442a8e2988f6e97f0106dc095d8569d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__acciarri_c.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/ali-f.pdf",
+   "asset": "Groups__2017__slides__ali-f.pdf",
+   "bytes": 232058,
+   "sha256": "d1ddbfc341d8e987058f1bbd1cb2a8890e167d1a6ba01de4e7936b1e012baf25",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__ali-f.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/amato-da.pdf",
+   "asset": "Groups__2017__slides__amato-da.pdf",
+   "bytes": 287657,
+   "sha256": "5840b340778c616dedd13f010d494489a9f776c7155246dccc61ab85530cac29",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__amato-da.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/bachle-a.pdf",
+   "asset": "Groups__2017__slides__bachle-a.pdf",
+   "bytes": 363874,
+   "sha256": "ece94f22d9d689b5766d8cd12b4bbfc96f2b36eb1cecdf25f6a8099c9845132c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__bachle-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/basheer-a.pdf",
+   "asset": "Groups__2017__slides__basheer-a.pdf",
+   "bytes": 554306,
+   "sha256": "d5d20d6a8a42bfb4a56aca4b985fd7e1fb646a59b8c2f3d5d310d72058faabd9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__basheer-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/bastos-r.pdf",
+   "asset": "Groups__2017__slides__bastos-r.pdf",
+   "bytes": 224727,
+   "sha256": "13887bb609cd0775fbec9da67fb198a04ccc95af6ab22f1e312ec1da9a3b2522",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__bastos-r.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/baykalov-aa.pdf",
+   "asset": "Groups__2017__slides__baykalov-aa.pdf",
+   "bytes": 214773,
+   "sha256": "f590c552ccc31e30cd7f99d1302637cf5c62884fd97edf1f190d0f80d3f799d0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__baykalov-aa.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/bors-a.pdf",
+   "asset": "Groups__2017__slides__bors-a.pdf",
+   "bytes": 227178,
+   "sha256": "120ac30d15a5d0db2786158aeb2a6693fa4054ad2b9ec9f1b60ab3eafed8f1c1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__bors-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/breuer-t.pdf",
+   "asset": "Groups__2017__slides__breuer-t.pdf",
+   "bytes": 198003,
+   "sha256": "137f2127cf7ae135b8abc2bd3a844b5cd7057ad1ab2df9ab47f0e8fa3bd61b7b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__breuer-t.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/burness_t.pdf",
+   "asset": "Groups__2017__slides__burness_t.pdf",
+   "bytes": 375509,
+   "sha256": "6cc4767b44cc21ecddb2f6470c77e4ead4339480f15214f14a165807b23b0183",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__burness_t.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/chang-msc.pdf",
+   "asset": "Groups__2017__slides__chang-msc.pdf",
+   "bytes": 790652,
+   "sha256": "c9b686f66aab741c0f7b3e04b2a7e2c0e0ea854e9bce1d0ef67ae3322a1a316e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__chang-msc.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/cohen-b.pdf",
+   "asset": "Groups__2017__slides__cohen-b.pdf",
+   "bytes": 537383,
+   "sha256": "bec611d3238b37514729dea27e786a39f062a7260695fb4db1ef5db363678673",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__cohen-b.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/conder-mde.pdf",
+   "asset": "Groups__2017__slides__conder-mde.pdf",
+   "bytes": 105775,
+   "sha256": "623069717fee969d5bf06f33e72564a3497282995a1b4fb14e390593c73292f7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__conder-mde.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/creedon-l.pdf",
+   "asset": "Groups__2017__slides__creedon-l.pdf",
+   "bytes": 528962,
+   "sha256": "e7ff4ba8a07e42032f6686a06eb914f7c713574dd1c4ec5d530b9752df9a2ab7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__creedon-l.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/darafsheh-mr.pdf",
+   "asset": "Groups__2017__slides__darafsheh-mr.pdf",
+   "bytes": 665990,
+   "sha256": "7c22d0c450943eb07e1636d36e41b5c3b9915411e2e25717543614a894db7179",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__darafsheh-mr.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/davies-r.pdf",
+   "asset": "Groups__2017__slides__davies-r.pdf",
+   "bytes": 559951,
+   "sha256": "a5e8714b857f59e390ba5dbf7206a329aec4e7103832a94b7e1d68dcb3582255",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__davies-r.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/demelo-ef.pdf",
+   "asset": "Groups__2017__slides__demelo-ef.pdf",
+   "bytes": 339186,
+   "sha256": "8fd9741436e077c140463666b9d01475b3f716581b0bbaf5c074081b4c97914d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__demelo-ef.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/detinko-a.pdf",
+   "asset": "Groups__2017__slides__detinko-a.pdf",
+   "bytes": 314049,
+   "sha256": "685093debe7676375464d6a2ee53ba2e799cb97e6ca40b7cf80fb19676442554",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__detinko-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/eisele-f.pdf",
+   "asset": "Groups__2017__slides__eisele-f.pdf",
+   "bytes": 348162,
+   "sha256": "44147916a576fb65992e9f7cd744eb180c058cf0176bdf81aa3aab170ea8544a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__eisele-f.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/ercan-g.pdf",
+   "asset": "Groups__2017__slides__ercan-g.pdf",
+   "bytes": 342104,
+   "sha256": "d963063324cf513baeb44e555d7e8ae65f299c68c534af9ef7573c33a29c105c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__ercan-g.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/fairbairn-bt.pdf",
+   "asset": "Groups__2017__slides__fairbairn-bt.pdf",
+   "bytes": 926185,
+   "sha256": "030dc053d7d8a4481eac91b9b96e03612efbd50263dba9d522cd41ef4b0c1028",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__fairbairn-bt.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/fawcett-jb.pdf",
+   "asset": "Groups__2017__slides__fawcett-jb.pdf",
+   "bytes": 155779,
+   "sha256": "79238fa33ef59074ab529187a4a1567ef86e96caf6b3f36c839047e6b25c0549",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__fawcett-jb.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/fine-b.pdf",
+   "asset": "Groups__2017__slides__fine-b.pdf",
+   "bytes": 268413,
+   "sha256": "96ab82741973383afb7aa218bb65fff878dbb764653f00ab9816387d44d36339",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__fine-b.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/freden_em.pdf",
+   "asset": "Groups__2017__slides__freden_em.pdf",
+   "bytes": 398065,
+   "sha256": "bca5cf81465002b14b888ad8268a53de6c1b61cb6c0ec5ae1f81aa8bf8c7acac",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__freden_em.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/galt-a.pdf",
+   "asset": "Groups__2017__slides__galt-a.pdf",
+   "bytes": 232396,
+   "sha256": "760a58f94975ef601f25eea331899f4371f30357098dbfa8a04c7f498ae5a53c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__galt-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/garaialde-o.pdf",
+   "asset": "Groups__2017__slides__garaialde-o.pdf",
+   "bytes": 389640,
+   "sha256": "8632f0eb8bb00b1c95c3a39fe2ac2e8debd1b9d0615f571f0ea0c26a065cece5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__garaialde-o.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/garonzi-m.pdf",
+   "asset": "Groups__2017__slides__garonzi-m.pdf",
+   "bytes": 232286,
+   "sha256": "60d66f866ed32225abe3e3f74348ba111ee2e18f30b0f90647171b8bddaae27a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__garonzi-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/garrido-a.pdf",
+   "asset": "Groups__2017__slides__garrido-a.pdf",
+   "bytes": 281515,
+   "sha256": "14ac768b0c280817f46103d2c8bd2b64e5deb1cc0fba5c8a96e0c39288143ecc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__garrido-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/giudici-m.pdf",
+   "asset": "Groups__2017__slides__giudici-m.pdf",
+   "bytes": 1021083,
+   "sha256": "f3adf611613e0f9602825c79054f7200f45ce05aa6da2f7305a615c4df2536fd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__giudici-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/glasby-s.pdf",
+   "asset": "Groups__2017__slides__glasby-s.pdf",
+   "bytes": 341215,
+   "sha256": "9048f8b1b968be527ed6ee6eefbba9fc3d24a03f29dea721e4996154a7c060b6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__glasby-s.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/grazian-v.pdf",
+   "asset": "Groups__2017__slides__grazian-v.pdf",
+   "bytes": 518581,
+   "sha256": "45324a72de5fde740e14ee827a63f3fe838114ceff80f145d171c7e105be68ae",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__grazian-v.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/harper-s.pdf",
+   "asset": "Groups__2017__slides__harper-s.pdf",
+   "bytes": 717962,
+   "sha256": "46c86f2bac899061eac24fea6fe8c32f80fc262854c65cc9f1cd80a31eac5a74",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__harper-s.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/hatui-s.pdf",
+   "asset": "Groups__2017__slides__hatui-s.pdf",
+   "bytes": 522877,
+   "sha256": "3cad451142f4afaeefa61cdbb299076125f88e92a72212af36a9b95da8585c6b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__hatui-s.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/herzog_m.pdf",
+   "asset": "Groups__2017__slides__herzog_m.pdf",
+   "bytes": 485234,
+   "sha256": "2b9eef3e85abbb75a674c8fde7df4bbb1ee28e7281459c985f6f80979e46adc1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__herzog_m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/horvath-e.pdf",
+   "asset": "Groups__2017__slides__horvath-e.pdf",
+   "bytes": 117356,
+   "sha256": "a88efb49c9e03b1deebe6df0f46c2256c4757d66c1d299b41a4a764046f7aea8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__horvath-e.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/hulpke-a.pdf",
+   "asset": "Groups__2017__slides__hulpke-a.pdf",
+   "bytes": 2453939,
+   "sha256": "96c41a0aeda2fdf154a2419ecc93ae29a7bbca7d0dbe10fd9ba6ad661df0edd8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__hulpke-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/humphries-s.pdf",
+   "asset": "Groups__2017__slides__humphries-s.pdf",
+   "bytes": 195770,
+   "sha256": "74630796a29d9d1af9185075981fd92a1a79fb224f1729cef42fe90a8e4fa096",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__humphries-s.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/jackson-m.pdf",
+   "asset": "Groups__2017__slides__jackson-m.pdf",
+   "bytes": 273445,
+   "sha256": "2a248b07a823b8c35aeb77cd9b8002eb67f4fcb513b42a9d0eb4b88d498bb69a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__jackson-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/jaikin-zapirain-a.pdf",
+   "asset": "Groups__2017__slides__jaikin-zapirain-a.pdf",
+   "bytes": 467246,
+   "sha256": "58446fb6a0650ffadd346da29836cd1057c4186a32e849db4422ab431510ff7f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__jaikin-zapirain-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/kappe-lc.pdf",
+   "asset": "Groups__2017__slides__kappe-lc.pdf",
+   "bytes": 184347,
+   "sha256": "9748867b204c9f2d6bf53bfb8e8e204e61513e5bb8547394e585b3b3ae7e9af2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__kappe-lc.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/khalid-n.pdf",
+   "asset": "Groups__2017__slides__khalid-n.pdf",
+   "bytes": 458673,
+   "sha256": "5ff739838aca633101a1618969e08e763acf7d6ee31586690cf835cad8bc0720",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__khalid-n.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/kiefer-a.pdf",
+   "asset": "Groups__2017__slides__kiefer-a.pdf",
+   "bytes": 958678,
+   "sha256": "aba06e298baf543780c02ba4bd1e75fdbb57a09c9b210d6c96ab1c45b61b8010",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__kiefer-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/kwashira-rk.pdf",
+   "asset": "Groups__2017__slides__kwashira-rk.pdf",
+   "bytes": 445225,
+   "sha256": "32a0525dad82a4d0036d942610f06fba581597fa3c995303e27d9bc0d9e19c6f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__kwashira-rk.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/lee-m.pdf",
+   "asset": "Groups__2017__slides__lee-m.pdf",
+   "bytes": 231045,
+   "sha256": "aa4bd7a7be2009719d2271fcb0dc971953ffa0b0fe31a82001d295086cc70e08",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__lee-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/lins-pm.pdf",
+   "asset": "Groups__2017__slides__lins-pm.pdf",
+   "bytes": 188670,
+   "sha256": "06679b9643dc7cb9ab828527d93ac1ebc2b8016a6d9ac534542b932801d380fb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__lins-pm.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/li-x.pdf",
+   "asset": "Groups__2017__slides__li-x.pdf",
+   "bytes": 346107,
+   "sha256": "06c2c6a25a092f513eb90c1f3eeb70dccaf0e6c2264f64851cb660f89f59b922",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__li-x.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/longobardi-p.pdf",
+   "asset": "Groups__2017__slides__longobardi-p.pdf",
+   "bytes": 1382048,
+   "sha256": "85b52b815712eccadf641254d8ab39355dcca6765f12cdee24b2addbed9cb784",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__longobardi-p.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/magidin-a.pdf",
+   "asset": "Groups__2017__slides__magidin-a.pdf",
+   "bytes": 1270089,
+   "sha256": "97b4e18bc2983aee6930d074844df048705deff2a8161ddd82168c84d5d30f03",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__magidin-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/maj-m.pdf",
+   "asset": "Groups__2017__slides__maj-m.pdf",
+   "bytes": 475569,
+   "sha256": "ccb40703c74a455b3aed21a81f889cf2e2c71a6a13731aea4d75eda4c0cac0e8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__maj-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/mamontov-a.pdf",
+   "asset": "Groups__2017__slides__mamontov-a.pdf",
+   "bytes": 397365,
+   "sha256": "d2270011bc6c512f9bc575ddeabcd180b9e2b6ebd0b26429301d22dcf94474ec",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__mamontov-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/margolis-lm.pdf",
+   "asset": "Groups__2017__slides__margolis-lm.pdf",
+   "bytes": 214553,
+   "sha256": "937b8a2b00104782153d06b3c48564c6fe79fb8ea65cc2c46fd00e3f88cad6dc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__margolis-lm.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/maslova-n.pdf",
+   "asset": "Groups__2017__slides__maslova-n.pdf",
+   "bytes": 585485,
+   "sha256": "2bd34a5e5693011ad4c0698f0b4ff36e9d323016470569217cbe827cd29973a0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__maslova-n.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/mba-jc.pdf",
+   "asset": "Groups__2017__slides__mba-jc.pdf",
+   "bytes": 223307,
+   "sha256": "4e788c572c4ae067091d8a6ad6608dacc1eb6d4748a8028c15c288676fab1d62",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__mba-jc.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/mcinroy-jf.pdf",
+   "asset": "Groups__2017__slides__mcinroy-jf.pdf",
+   "bytes": 286982,
+   "sha256": "6abd255f7fb7a3dce8e8c538fb3af15e8e581f700fdadff993927cbea1bc48ec",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__mcinroy-jf.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/melchor-c.pdf",
+   "asset": "Groups__2017__slides__melchor-c.pdf",
+   "bytes": 507606,
+   "sha256": "8fddc7c2d36b0da473eefd56974766b0957d6a4f80dd769e2f55f009244d1e98",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__melchor-c.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/melekoglu-a.pdf",
+   "asset": "Groups__2017__slides__melekoglu-a.pdf",
+   "bytes": 720954,
+   "sha256": "8d1ae7c524171b9a30839fe3254843e6d5b3368c78fc678297a9259ec85d9e46",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__melekoglu-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/moghaddam.pdf",
+   "asset": "Groups__2017__slides__moghaddam.pdf",
+   "bytes": 243240,
+   "sha256": "c1518956d0ce21a0a5c47733dceb7864d2452c9f8bdbd309743a8fe98143e6f3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__moghaddam.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/moller-rg.pdf",
+   "asset": "Groups__2017__slides__moller-rg.pdf",
+   "bytes": 370034,
+   "sha256": "61d631c1f2968432fcba5aad05786b511a9677ad54b51121616892bdd524fc49",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__moller-rg.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/monetta-c.pdf",
+   "asset": "Groups__2017__slides__monetta-c.pdf",
+   "bytes": 1156012,
+   "sha256": "ca38eefaf1eeb90b0a0533173e8cfa565fb64137eebce4dcea2b09f223385e22",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__monetta-c.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/moragues-rmm.pdf",
+   "asset": "Groups__2017__slides__moragues-rmm.pdf",
+   "bytes": 247771,
+   "sha256": "4fdc5c237124975a9b3b27140ffe335bab89e9bb237d3425a2713f6ca9966d3f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__moragues-rmm.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/mordcovich-am.pdf",
+   "asset": "Groups__2017__slides__mordcovich-am.pdf",
+   "bytes": 609822,
+   "sha256": "ac4091a79b2b98af1f519db418fe61ca5a03a1bd3efd50469669e101f91fd550",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__mordcovich-am.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/morgan-l.pdf",
+   "asset": "Groups__2017__slides__morgan-l.pdf",
+   "bytes": 247448,
+   "sha256": "bf3a149a41a9d293de9c0362e7e2e1ab4c9fb3f189604bb2347e1ea2f3ddc7b5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__morgan-l.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/naik-tk.pdf",
+   "asset": "Groups__2017__slides__naik-tk.pdf",
+   "bytes": 344582,
+   "sha256": "06b60266cb00a1d80f7a77efd9b35df056ed5816eb53b4e9e48ad25fbef7c746",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__naik-tk.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/nasybullov-tr.pdf",
+   "asset": "Groups__2017__slides__nasybullov-tr.pdf",
+   "bytes": 6007066,
+   "sha256": "430a5680653a4b990d91ce627da9563d17be8369d3b1c76067feeda919cb22a6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__nasybullov-tr.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/nikolova-d.pdf",
+   "asset": "Groups__2017__slides__nikolova-d.pdf",
+   "bytes": 1438431,
+   "sha256": "34bebd87be74b524a9cca5c7be8c03a7229d648e619f5818eaa070e523b8810a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__nikolova-d.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/nishinaka-t.pdf",
+   "asset": "Groups__2017__slides__nishinaka-t.pdf",
+   "bytes": 1140085,
+   "sha256": "ca4297064ecd9e1cc313104e6bd5ec23cc61e5ba61cb2594d6532df34f8a7a77",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__nishinaka-t.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/ortiz-sotomayor_vmos.pdf",
+   "asset": "Groups__2017__slides__ortiz-sotomayor_vmos.pdf",
+   "bytes": 2298613,
+   "sha256": "3161d7a2504b8dd000514bb04792be14bec4db87a77d955f1001a4637fb0fa20",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__ortiz-sotomayor_vmos.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/paolini-a.pdf",
+   "asset": "Groups__2017__slides__paolini-a.pdf",
+   "bytes": 314825,
+   "sha256": "227efd3cc309149dba67ced7dde4ca227a9c4f562aff7e909e9d62a1f86df341",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__paolini-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/pfeiffer-g.pdf",
+   "asset": "Groups__2017__slides__pfeiffer-g.pdf",
+   "bytes": 332144,
+   "sha256": "56a9d4e9963c3b7fd5a067bbd4a3527df699570a587952a88f5e2c555aac4a97",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__pfeiffer-g.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/pfeiffer-mj.pdf",
+   "asset": "Groups__2017__slides__pfeiffer-mj.pdf",
+   "bytes": 853177,
+   "sha256": "f2b2ca30ba904049dc39e2e5a3d1646d042bd1afa5e6b2f02c58a0c580c8badc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__pfeiffer-mj.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/pinckney-c.pdf",
+   "asset": "Groups__2017__slides__pinckney-c.pdf",
+   "bytes": 167905,
+   "sha256": "e37c3e26a3cc85b81ff76133294e6b0b0b4de093b91bdbc372ab90c4aeb7692a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__pinckney-c.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/popiel-t.pdf",
+   "asset": "Groups__2017__slides__popiel-t.pdf",
+   "bytes": 113984,
+   "sha256": "5ad255fdd2c6d162a2ca0cce250041d972a9dbdef5cb4bc05d6e9cf472fca128",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__popiel-t.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/raja-r.pdf",
+   "asset": "Groups__2017__slides__raja-r.pdf",
+   "bytes": 354624,
+   "sha256": "dd7167cb1ad60e2b736747ae04194580d9563bc4460f386d1f14f7eb25fcd55b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__raja-r.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/reid-cd.pdf",
+   "asset": "Groups__2017__slides__reid-cd.pdf",
+   "bytes": 200524,
+   "sha256": "f2df078df0310d24f076bc0804e50f3bfc0560f53e6b0752964f05eaf210b589",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__reid-cd.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/rocco-nr.pdf",
+   "asset": "Groups__2017__slides__rocco-nr.pdf",
+   "bytes": 2117553,
+   "sha256": "7eefb83cbdba3a83a1b365c253a2d4825003d5926c415e047b4af6833f3f6d72",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__rocco-nr.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/rodrigues-b.pdf",
+   "asset": "Groups__2017__slides__rodrigues-b.pdf",
+   "bytes": 419880,
+   "sha256": "e431f2e54cc917cb263da3ff164d4a1abe28d494df628287076fa5309bcdb76e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__rodrigues-b.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/rubio_y_degrassi-l.pdf",
+   "asset": "Groups__2017__slides__rubio_y_degrassi-l.pdf",
+   "bytes": 446067,
+   "sha256": "f45e6788c3097277bbdfd0da9f51ce9f406b3aa67251758516aead1b6540f17a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__rubio_y_degrassi-l.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/saeidi-a.pdf",
+   "asset": "Groups__2017__slides__saeidi-a.pdf",
+   "bytes": 239410,
+   "sha256": "159ab2be573938b3c9553cbf33b53c2dce955e8cbed4a274c2c2df201fc20285",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__saeidi-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/sambonet-n.pdf",
+   "asset": "Groups__2017__slides__sambonet-n.pdf",
+   "bytes": 573987,
+   "sha256": "ed667362bd1c43a6005717b188dfb62bd4ece74aa2330130a7c1ca7552394b46",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__sambonet-n.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/semeraro-jpg.pdf",
+   "asset": "Groups__2017__slides__semeraro-jpg.pdf",
+   "bytes": 122614,
+   "sha256": "928653503bc90d83ee7eefeda7ac777d02adc390cab4aaca39ecda250c3923d9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__semeraro-jpg.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/seretlo-t.pdf",
+   "asset": "Groups__2017__slides__seretlo-t.pdf",
+   "bytes": 275119,
+   "sha256": "93fb2bc5802a8452e47e14abc7c8ef4e9f0c655884bf3adf5a93acf474729870",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__seretlo-t.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/shwartz-r.pdf",
+   "asset": "Groups__2017__slides__shwartz-r.pdf",
+   "bytes": 146757,
+   "sha256": "eeb79a287bd66dec4608c6b882e776363f162f2d8bff4e571bf1ec3b01a0751c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__shwartz-r.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/skipper-r.pdf",
+   "asset": "Groups__2017__slides__skipper-r.pdf",
+   "bytes": 247553,
+   "sha256": "b6f2ef8a2599273d5854b6dd7a4ac22bd88bea560b7c70b3ab4dc72d331d2c6f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__skipper-r.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/snopche-i.pdf",
+   "asset": "Groups__2017__slides__snopche-i.pdf",
+   "bytes": 459571,
+   "sha256": "f550618762c8fc8987af3f3a725c9da74be3729cc8f9fa7e35565dc34a0a7493",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__snopche-i.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/sorkatt-li.pdf",
+   "asset": "Groups__2017__slides__sorkatt-li.pdf",
+   "bytes": 242371,
+   "sha256": "af2ac67403815a53428c4c51a204a7687d400a39f4d1ca6402fdf1db4eae8065",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__sorkatt-li.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/staroletov-a.pdf",
+   "asset": "Groups__2017__slides__staroletov-a.pdf",
+   "bytes": 394153,
+   "sha256": "cab7ab359a47c714c0aab2eec14d27add455cfb9e94370993b043da217e89b01",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__staroletov-a.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/stepanov-e.pdf",
+   "asset": "Groups__2017__slides__stepanov-e.pdf",
+   "bytes": 325969,
+   "sha256": "684a440af128f3f6761225045895b08ef9e9ce3024be2bd5ba38e4c914e50ed0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__stepanov-e.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/swartz-e.pdf",
+   "asset": "Groups__2017__slides__swartz-e.pdf",
+   "bytes": 319189,
+   "sha256": "7b17577eecd4f57de605a5ae5ef62b3ecde51efb449464af257fa8efb5d0020b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__swartz-e.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/testerman-d.pdf",
+   "asset": "Groups__2017__slides__testerman-d.pdf",
+   "bytes": 204066,
+   "sha256": "b400a818224f8483933e00e2cc7f20ed2b6707c781c17f8d6b8571ec893dc8fc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__testerman-d.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/thomas-r-m.pdf",
+   "asset": "Groups__2017__slides__thomas-r-m.pdf",
+   "bytes": 214416,
+   "sha256": "62d1ed171f6a9370077bb116fed2e4c91e513516ea074dcb91bd7a967b4c6a21",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__thomas-r-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/toborg-i.pdf",
+   "asset": "Groups__2017__slides__toborg-i.pdf",
+   "bytes": 365018,
+   "sha256": "b3798e5d4d05dbed65915c05b4e42401064afa2372a63b1500e771fcc19e3728",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__toborg-i.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/tota-m.pdf",
+   "asset": "Groups__2017__slides__tota-m.pdf",
+   "bytes": 619617,
+   "sha256": "7c5e17fc354f8026671ace06097dde08b223ffe6b211c484a463905a716a5b85",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__tota-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/traustason-g.pdf",
+   "asset": "Groups__2017__slides__traustason-g.pdf",
+   "bytes": 141923,
+   "sha256": "e59bd61883c5d2399519cb612d95a1f8024a5ba20a065584742068a20d36195b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__traustason-g.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/valiunas-m.pdf",
+   "asset": "Groups__2017__slides__valiunas-m.pdf",
+   "bytes": 183423,
+   "sha256": "e1922a3d2f87f55d83d9c9d1fdf0ef6cdefb4981c9e898afdb22ad795b6fbeb5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__valiunas-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/warraich-aaw.pdf",
+   "asset": "Groups__2017__slides__warraich-aaw.pdf",
+   "bytes": 801141,
+   "sha256": "e95d01e2b982337b3196ed31c079a15d9b259cb935f14955ecda03812d66f778",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__warraich-aaw.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/whybrow-m.pdf",
+   "asset": "Groups__2017__slides__whybrow-m.pdf",
+   "bytes": 253573,
+   "sha256": "c64cc920dad3bd64ab8c6aa3b70bbc2f8624f02cbfc8c8c34dcdc3ff0a39b2c0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__whybrow-m.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/xia-b.pdf",
+   "asset": "Groups__2017__slides__xia-b.pdf",
+   "bytes": 449500,
+   "sha256": "ef6c1399b73166ff4894ab4d4b397232dd44a17a9e02a207bac863425c3c1bdf",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__xia-b.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/zhang-qh.pdf",
+   "asset": "Groups__2017__slides__zhang-qh.pdf",
+   "bytes": 4382966,
+   "sha256": "a351579f5985523cb771f56ab89b223aa8353420c99619369864250630807ab0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__zhang-qh.pdf"
+  },
+  {
+   "path": "Groups/2017/slides/zvezdinama.pdf",
+   "asset": "Groups__2017__slides__zvezdinama.pdf",
+   "bytes": 240535,
+   "sha256": "c137abeb3b0f0a87cae743bdc979c56901be973fc525f4014168dfd07694361d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Groups__2017__slides__zvezdinama.pdf"
+  },
+  {
+   "path": "Posters/aa_poster.pdf",
+   "asset": "Posters__aa_poster.pdf",
+   "bytes": 793387,
+   "sha256": "06467520ab8e83949bea83c1a95ff9a2989975ceea6f17c8c79c0771ef871d5c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__aa_poster.pdf"
+  },
+  {
+   "path": "Posters/ams_pres_poster.pdf",
+   "asset": "Posters__ams_pres_poster.pdf",
+   "bytes": 866687,
+   "sha256": "1b5924519ecaf4d6725f5116cd2a92b4256fe621cb5755c85599e3efa45eb9d8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__ams_pres_poster.pdf"
+  },
+  {
+   "path": "Posters/astronomy_poster.pdf",
+   "asset": "Posters__astronomy_poster.pdf",
+   "bytes": 688279,
+   "sha256": "17fc71d70fa184a7038d73f414fc298409e48f34f7a41fbc3d23eb0d12c10928",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__astronomy_poster.pdf"
+  },
+  {
+   "path": "Posters/eiffel_poster.pdf",
+   "asset": "Posters__eiffel_poster.pdf",
+   "bytes": 4034522,
+   "sha256": "8350a4d54f8ab5e2ad6fa4b8e7ff5b553dba9c2a1b07ba07b2b8a83a8561341a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__eiffel_poster.pdf"
+  },
+  {
+   "path": "Posters/female_poster.pdf",
+   "asset": "Posters__female_poster.pdf",
+   "bytes": 738372,
+   "sha256": "ec3ac86cd18340e4b709e023d90f774fc5adb751f461625b239a13347f1b0ddd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__female_poster.pdf"
+  },
+  {
+   "path": "Posters/fm_poster.pdf",
+   "asset": "Posters__fm_poster.pdf",
+   "bytes": 1889168,
+   "sha256": "6c2ceedd790ff1fba1a26dc3044ebb3b9746742c8a4fa107a3078cde674b2e51",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__fm_poster.pdf"
+  },
+  {
+   "path": "Posters/important_poster.pdf",
+   "asset": "Posters__important_poster.pdf",
+   "bytes": 522700,
+   "sha256": "8cc1554375cb5af183dbe7c5187792112f5d7457d9210f492ba21edef81a7a28",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__important_poster.pdf"
+  },
+  {
+   "path": "Posters/lms_pres_poster.pdf",
+   "asset": "Posters__lms_pres_poster.pdf",
+   "bytes": 1032553,
+   "sha256": "d82772a54558ebc6390b7052bd761cad40e2fe0c7fcdf46f5f017ea39740ab70",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__lms_pres_poster.pdf"
+  },
+  {
+   "path": "Posters/quotations_poster.pdf",
+   "asset": "Posters__quotations_poster.pdf",
+   "bytes": 579698,
+   "sha256": "cfbe8862236b3ff81da9ea8abc1637459f65d035b82b5186bc370a57c75457a2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__quotations_poster.pdf"
+  },
+  {
+   "path": "Posters/raphael_poster.pdf",
+   "asset": "Posters__raphael_poster.pdf",
+   "bytes": 1814644,
+   "sha256": "137e9f361333d78ce784455daefe5bce796d99edd45ce96eb115ac2423ea4b6e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__raphael_poster.pdf"
+  },
+  {
+   "path": "Posters/sta_poster.pdf",
+   "asset": "Posters__sta_poster.pdf",
+   "bytes": 869444,
+   "sha256": "913f1285d656987bdb9eb057e62238a77eaaeb1b191a4a1111f2d3b4988eb52a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__sta_poster.pdf"
+  },
+  {
+   "path": "Posters/stamps_poster.pdf",
+   "asset": "Posters__stamps_poster.pdf",
+   "bytes": 8081570,
+   "sha256": "2354d4fed33f9c06fb6990928eae65d148714cfaac44239f2eed5baa5eff954d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Posters__stamps_poster.pdf"
+  },
+  {
+   "path": "Publications/cmcgalway.pdf",
+   "asset": "Publications__cmcgalway.pdf",
+   "bytes": 84662433,
+   "sha256": "5182ce0179756dfbf35a4100024f8637d70eaa3b00965098714730c5514d9681",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__cmcgalway.pdf"
+  },
+  {
+   "path": "Publications/CMCPaper.pdf",
+   "asset": "Publications__CMCPaper.pdf",
+   "bytes": 48942189,
+   "sha256": "d43695e0dfa4e382a88bfeed60db898dae545848c1df2291427bf251908be0a2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__CMCPaper.pdf"
+  },
+  {
+   "path": "Publications/cmcstandrews.pdf",
+   "asset": "Publications__cmcstandrews.pdf",
+   "bytes": 80489807,
+   "sha256": "e400f95d042f818d5eb297d0c8d484ed06d0edbe97c392b77ad73eac9578ead1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__cmcstandrews.pdf"
+  },
+  {
+   "path": "Publications/dovjarden.pdf",
+   "asset": "Publications__dovjarden.pdf",
+   "bytes": 4764800,
+   "sha256": "0a3ff7adaff1c1611f6b42f2b2513005e7e48b08db8ad62d1b3ec3f1d7a3370d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__dovjarden.pdf"
+  },
+  {
+   "path": "Publications/durham_thesis.pdf",
+   "asset": "Publications__durham_thesis.pdf",
+   "bytes": 13088182,
+   "sha256": "0e171d1e893f0108d6ae1d4d0a5219be05c0dcda917683d7ef67789125e32c02",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__durham_thesis.pdf"
+  },
+  {
+   "path": "Publications/Eminger.pdf",
+   "asset": "Publications__Eminger.pdf",
+   "bytes": 4235550,
+   "sha256": "cfb5409b85d8d110a91c36e231b569f84c7a8af47a2325d3f578eee56dc1c2ee",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__Eminger.pdf"
+  },
+  {
+   "path": "Publications/fibonacci.pdf",
+   "asset": "Publications__fibonacci.pdf",
+   "bytes": 2246994,
+   "sha256": "78585a06b28b31dad1400111328e6bff5297454fe2e4f83f1fe500a2ece469ed",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__fibonacci.pdf"
+  },
+  {
+   "path": "Publications/hartveit_doas.pdf",
+   "asset": "Publications__hartveit_doas.pdf",
+   "bytes": 156905,
+   "sha256": "12c610909bda9b0be1804b0ddb24f401312386a65a0416692277ea4e5c4fdb76",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__hartveit_doas.pdf"
+  },
+  {
+   "path": "Publications/hobson_circle.pdf",
+   "asset": "Publications__hobson_circle.pdf",
+   "bytes": 1761713,
+   "sha256": "5d496fbd1c393007f5b67b6cf1b0e189a1759fad04fe2a4c91da46c63ce2b868",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__hobson_circle.pdf"
+  },
+  {
+   "path": "Publications/lewis.pdf",
+   "asset": "Publications__lewis.pdf",
+   "bytes": 12726531,
+   "sha256": "c62496dfc4a2f54f9335522b9f6d8735b6bd14cda24f216d2656a718620a2a82",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__lewis.pdf"
+  },
+  {
+   "path": "Publications/McCoy_kampyle.pdf",
+   "asset": "Publications__McCoy_kampyle.pdf",
+   "bytes": 391206,
+   "sha256": "d53b4e3c910676e96b7d368f174eed36574101e28bc0a9952742c5a2f045a24f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__McCoy_kampyle.pdf"
+  },
+  {
+   "path": "Publications/perigal_stewart.pdf",
+   "asset": "Publications__perigal_stewart.pdf",
+   "bytes": 4390730,
+   "sha256": "9662bf4273ece6b49d3bcb9a15ad620f40b9852fc5ab5165139f81b8b3c1f219",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__perigal_stewart.pdf"
+  },
+  {
+   "path": "Publications/swierczkowski_autobiography.pdf",
+   "asset": "Publications__swierczkowski_autobiography.pdf",
+   "bytes": 4058396,
+   "sha256": "8b4a4bb467eba6b058156ad2454ddc644261e2d18ec31b79e78a82e1541c2aa6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__swierczkowski_autobiography.pdf"
+  },
+  {
+   "path": "Publications/tweddle_maclaurin.pdf",
+   "asset": "Publications__tweddle_maclaurin.pdf",
+   "bytes": 252726,
+   "sha256": "8ee919d40cc32ebc3751b2eb783d1d7292665962bff6e2d18de6edd3494236ca",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Publications__tweddle_maclaurin.pdf"
+  },
+  {
+   "path": "Strick/abel.pdf",
+   "asset": "Strick__abel.pdf",
+   "bytes": 452194,
+   "sha256": "9e75455aba417a5ea409d795a2e4bfa6835310f2d25d645fcefdd517e237b4f5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__abel.pdf"
+  },
+  {
+   "path": "Strick/abu_kamil.pdf",
+   "asset": "Strick__abu_kamil.pdf",
+   "bytes": 410170,
+   "sha256": "29ac7645da1857a7f66f650f18ebae7f9bfe08c37f8470d23a5cb5e308f67158",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__abu_kamil.pdf"
+  },
+  {
+   "path": "Strick/abul-wafa.pdf",
+   "asset": "Strick__abul-wafa.pdf",
+   "bytes": 691895,
+   "sha256": "a5ff2e0592573c8ac0a8064bbc31321a23162ace4dc3c472e3202fd21e9846d8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__abul-wafa.pdf"
+  },
+  {
+   "path": "Strick/agnesi.pdf",
+   "asset": "Strick__agnesi.pdf",
+   "bytes": 301565,
+   "sha256": "d48389b4a237540805f3a3cba8b58a5eca389641e3e273af6daf4d7f59fc748e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__agnesi.pdf"
+  },
+  {
+   "path": "Strick/al-biruni.pdf",
+   "asset": "Strick__al-biruni.pdf",
+   "bytes": 697454,
+   "sha256": "4b7c4eb291812d83f54caf54127f1fc6cb7d334e9bd0b97c8b22d4df19681fec",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__al-biruni.pdf"
+  },
+  {
+   "path": "Strick/al-haitham.pdf",
+   "asset": "Strick__al-haitham.pdf",
+   "bytes": 431657,
+   "sha256": "f8e81e444897584678893482f3e2ab01bf9dd43521c8ca5c3ae9bb42427d3fef",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__al-haitham.pdf"
+  },
+  {
+   "path": "Strick/al-karaji.pdf",
+   "asset": "Strick__al-karaji.pdf",
+   "bytes": 561373,
+   "sha256": "25c307b72e1bfb7b78438583f8aad9b2d62ea84a838a2cac573ed86886f25882",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__al-karaji.pdf"
+  },
+  {
+   "path": "Strick/al-kashi.pdf",
+   "asset": "Strick__al-kashi.pdf",
+   "bytes": 589170,
+   "sha256": "0b29d9ba6308461d05c3639ab4128e2bbbbf64b26b35493c2e60e9c4707fb151",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__al-kashi.pdf"
+  },
+  {
+   "path": "Strick/al-khwarizmi.pdf",
+   "asset": "Strick__al-khwarizmi.pdf",
+   "bytes": 352277,
+   "sha256": "05121bf7fe9ba95dd1abe097f14abd6dbbf4e34a4c9ae62833e268270fe19a76",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__al-khwarizmi.pdf"
+  },
+  {
+   "path": "Strick/al-kindi.pdf",
+   "asset": "Strick__al-kindi.pdf",
+   "bytes": 1372546,
+   "sha256": "4dd8a6707cd095a88a309a9783f6707128baa0dec1efd2dbc6ff213869c1e4d2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__al-kindi.pdf"
+  },
+  {
+   "path": "Strick/al-tusi.pdf",
+   "asset": "Strick__al-tusi.pdf",
+   "bytes": 875671,
+   "sha256": "ac6fb0160db208453c3eb524dbf1ca796f02129f3f01197aa839402d29fd0fa9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__al-tusi.pdf"
+  },
+  {
+   "path": "Strick/apollonius.pdf",
+   "asset": "Strick__apollonius.pdf",
+   "bytes": 615848,
+   "sha256": "ac64cc350222e53ef472f88f764a33d3cbc4d904396ff95446701adeca45378a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__apollonius.pdf"
+  },
+  {
+   "path": "Strick/arago.pdf",
+   "asset": "Strick__arago.pdf",
+   "bytes": 974908,
+   "sha256": "9f32b6cc231fc48f552e9b0a5729389fa6b5b20478fbe3cfb719bfdc377a87ec",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__arago.pdf"
+  },
+  {
+   "path": "Strick/archimedes.pdf",
+   "asset": "Strick__archimedes.pdf",
+   "bytes": 498195,
+   "sha256": "9a45ddcd7ab640621f943a682e11e61fe5c98e75e2e6d50eb2c8932321395fc3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__archimedes.pdf"
+  },
+  {
+   "path": "Strick/archytas.pdf",
+   "asset": "Strick__archytas.pdf",
+   "bytes": 483944,
+   "sha256": "a3b8183e76246f242b5faa3aefd214035aadd595a421943e99fb8c46f1373023",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__archytas.pdf"
+  },
+  {
+   "path": "Strick/aryabhata.pdf",
+   "asset": "Strick__aryabhata.pdf",
+   "bytes": 595687,
+   "sha256": "3de12c05d6702e9cbec4c3daf79eb9d4145bc0d11817aabefe3464aa1da7c7ff",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__aryabhata.pdf"
+  },
+  {
+   "path": "Strick/avicenna.pdf",
+   "asset": "Strick__avicenna.pdf",
+   "bytes": 814792,
+   "sha256": "7da843aff4fab565377293a8792a8b1ef43086185d648de0e34efb4ae2f70106",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__avicenna.pdf"
+  },
+  {
+   "path": "Strick/babbage.pdf",
+   "asset": "Strick__babbage.pdf",
+   "bytes": 381068,
+   "sha256": "8d60060ecdbef93129cb453524739d1819ebaa26df4c490616b704642dfcd7a9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__babbage.pdf"
+  },
+  {
+   "path": "Strick/bachet.pdf",
+   "asset": "Strick__bachet.pdf",
+   "bytes": 703959,
+   "sha256": "c27c3257772840cf90318ec6190ce64577633466a9de527864a3cda9f620d7e3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bachet.pdf"
+  },
+  {
+   "path": "Strick/Banach.pdf",
+   "asset": "Strick__Banach.pdf",
+   "bytes": 571163,
+   "sha256": "7991140a5c624edd8350cffc79da6c6e8e80b2b863a2a1736df55d4562007b8c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__Banach.pdf"
+  },
+  {
+   "path": "Strick/barrow.pdf",
+   "asset": "Strick__barrow.pdf",
+   "bytes": 315555,
+   "sha256": "1a8d6eb8a41f6e72a52650728eba5e31d92c43bc1b99eff0644c3a6e157e484d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__barrow.pdf"
+  },
+  {
+   "path": "Strick/bayes.pdf",
+   "asset": "Strick__bayes.pdf",
+   "bytes": 465772,
+   "sha256": "0a16b52b83a8f03bae564e19e044b54de64f1bb6ead7aff3017a52428c9bdaef",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bayes.pdf"
+  },
+  {
+   "path": "Strick/beltrami.pdf",
+   "asset": "Strick__beltrami.pdf",
+   "bytes": 831830,
+   "sha256": "bd2b6f21c0f61f66e1720d26633f008de8138c2100d568169ba1d42eb7a5ad59",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__beltrami.pdf"
+  },
+  {
+   "path": "Strick/bernoulli_daniel.pdf",
+   "asset": "Strick__bernoulli_daniel.pdf",
+   "bytes": 391839,
+   "sha256": "8a4644518e0a1fc3fbf575de91b4c5d639b39e9aba68346c8854a7b15cd2fd2e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bernoulli_daniel.pdf"
+  },
+  {
+   "path": "Strick/Bernoulli_Jacob.pdf",
+   "asset": "Strick__Bernoulli_Jacob.pdf",
+   "bytes": 2415677,
+   "sha256": "680bc0b3b046667ab691a20740fe8e2bec170a49fdf0f1a47c2b925cda1fbb47",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__Bernoulli_Jacob.pdf"
+  },
+  {
+   "path": "Strick/bernoulli_johann.pdf",
+   "asset": "Strick__bernoulli_johann.pdf",
+   "bytes": 976639,
+   "sha256": "4212860d830f56184960aeadbe7797a892c65c14a24e11b22f73b763bd460396",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bernoulli_johann.pdf"
+  },
+  {
+   "path": "Strick/bertrand.pdf",
+   "asset": "Strick__bertrand.pdf",
+   "bytes": 1448425,
+   "sha256": "3f487010266ace0e5898ad1494a07e8b3533cf85b4394be7d1e0de78a5a8a0e1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bertrand.pdf"
+  },
+  {
+   "path": "Strick/Bessel.pdf",
+   "asset": "Strick__Bessel.pdf",
+   "bytes": 877179,
+   "sha256": "32cd755a3c7fcca7a257eca1cf353b787e530a922ce65617b13dad0da10cfc26",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__Bessel.pdf"
+  },
+  {
+   "path": "Strick/bhaskara.pdf",
+   "asset": "Strick__bhaskara.pdf",
+   "bytes": 310477,
+   "sha256": "55ce5c613c7f30a6b05ee03a3145af6fb04eef31ff082e45f500329a281b3438",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bhaskara.pdf"
+  },
+  {
+   "path": "Strick/bolyai.pdf",
+   "asset": "Strick__bolyai.pdf",
+   "bytes": 351989,
+   "sha256": "9ae03396287124693f5f5b209af3288855b1fad090ae2d177b4437ed6fa9a2c1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bolyai.pdf"
+  },
+  {
+   "path": "Strick/bolzano.pdf",
+   "asset": "Strick__bolzano.pdf",
+   "bytes": 475863,
+   "sha256": "030587b6e9f2c7793fb27224f718347b3455fdacb70193980e5c0cac0fc64899",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bolzano.pdf"
+  },
+  {
+   "path": "Strick/bombelli.pdf",
+   "asset": "Strick__bombelli.pdf",
+   "bytes": 834330,
+   "sha256": "3f33e0a1aa37967e4b86c2a494a4259eb01fb73eb14fe70267ba19a6fbb3d60c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bombelli.pdf"
+  },
+  {
+   "path": "Strick/boole.pdf",
+   "asset": "Strick__boole.pdf",
+   "bytes": 332351,
+   "sha256": "007cd8fb60f2b0510fe52f55b20d284dcbed9e350ff66a23dc5b730aa5357b5a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__boole.pdf"
+  },
+  {
+   "path": "Strick/borel.pdf",
+   "asset": "Strick__borel.pdf",
+   "bytes": 287925,
+   "sha256": "d6df9a0c048daa2cf711ca264ea007954a509d59b5cf7fef7f581b17f829cbcd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__borel.pdf"
+  },
+  {
+   "path": "Strick/boscovich.pdf",
+   "asset": "Strick__boscovich.pdf",
+   "bytes": 821152,
+   "sha256": "f066fbec3ca16e2714aa73abf5e2ef0d1733ae2f85ea382837c2fc0bc143c2fc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__boscovich.pdf"
+  },
+  {
+   "path": "Strick/bougainville.pdf",
+   "asset": "Strick__bougainville.pdf",
+   "bytes": 1107550,
+   "sha256": "3e210a1c36d5b6ec7b840a4879297ce2140d9a5cab3bd8e921ec752e206ca6b8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__bougainville.pdf"
+  },
+  {
+   "path": "Strick/brahmagupta.pdf",
+   "asset": "Strick__brahmagupta.pdf",
+   "bytes": 527087,
+   "sha256": "a8c1370a387c2e92d91a3090fb4f76390eb2f71209f9d7ead883b2484e826287",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__brahmagupta.pdf"
+  },
+  {
+   "path": "Strick/brouncker.pdf",
+   "asset": "Strick__brouncker.pdf",
+   "bytes": 532889,
+   "sha256": "eabcae12b4c29658f1022d3c82d581d98e114a4519adca95922ac44fe4678754",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__brouncker.pdf"
+  },
+  {
+   "path": "Strick/brouwer.pdf",
+   "asset": "Strick__brouwer.pdf",
+   "bytes": 911335,
+   "sha256": "7ea1393d37ada1d7ed188cb7fa56a47ad4df13cc9f6c1bfa1aa1d339fce48f00",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__brouwer.pdf"
+  },
+  {
+   "path": "Strick/Buffon.pdf",
+   "asset": "Strick__Buffon.pdf",
+   "bytes": 605871,
+   "sha256": "86d7716cf6fc5ff2f156066d352584fc6678fec13fc8805d8f40af0b7ca07c0c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__Buffon.pdf"
+  },
+  {
+   "path": "Strick/burgi.pdf",
+   "asset": "Strick__burgi.pdf",
+   "bytes": 1515366,
+   "sha256": "acdb8de624c937f84e3f36958924a20a06901dd37da693432ed8a86107b527b9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__burgi.pdf"
+  },
+  {
+   "path": "Strick/cantor.pdf",
+   "asset": "Strick__cantor.pdf",
+   "bytes": 476673,
+   "sha256": "96442a44366b2ef456072a6e1b99f5ba39d0318d11e3d2c4cf1add33c2806a0f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cantor.pdf"
+  },
+  {
+   "path": "Strick/caratheodory.pdf",
+   "asset": "Strick__caratheodory.pdf",
+   "bytes": 530983,
+   "sha256": "379ce09918cbced50386b82c498d18816fe436d23b61fdcac668a1443e007249",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__caratheodory.pdf"
+  },
+  {
+   "path": "Strick/cardan.pdf",
+   "asset": "Strick__cardan.pdf",
+   "bytes": 340643,
+   "sha256": "0cc8cdb8365fbac4cd0fd6b8db9c19c406b564bfbd73131c6925f55d16fb768d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cardan.pdf"
+  },
+  {
+   "path": "Strick/cartwright.pdf",
+   "asset": "Strick__cartwright.pdf",
+   "bytes": 338173,
+   "sha256": "ecb254a75ce130fe124790e5cc4991b6c8b6a26fb1cf9d163b480f7f1ea81260",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cartwright.pdf"
+  },
+  {
+   "path": "Strick/cassini.pdf",
+   "asset": "Strick__cassini.pdf",
+   "bytes": 793102,
+   "sha256": "c9b1a010e3e865a8632d7809692f55ae7c670c6a616d545f3bc6c28d91d8a6d9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cassini.pdf"
+  },
+  {
+   "path": "Strick/catalan.pdf",
+   "asset": "Strick__catalan.pdf",
+   "bytes": 808085,
+   "sha256": "1c7bd85c217948ed028a04d41609f8ab54573ee4ef1ce5b8bb7a6d2998e01cda",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__catalan.pdf"
+  },
+  {
+   "path": "Strick/cauchy.pdf",
+   "asset": "Strick__cauchy.pdf",
+   "bytes": 565259,
+   "sha256": "6296778f0dfa3af29550669197f81537f4537cbce365145f2fd8fa543d26923d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cauchy.pdf"
+  },
+  {
+   "path": "Strick/cavalieri.pdf",
+   "asset": "Strick__cavalieri.pdf",
+   "bytes": 670962,
+   "sha256": "de41c59ccea5fdab0c89f6c7f2f4534960f73232c62c3c9dfa0c1a5989ece8c2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cavalieri.pdf"
+  },
+  {
+   "path": "Strick/cayley.pdf",
+   "asset": "Strick__cayley.pdf",
+   "bytes": 599804,
+   "sha256": "8d56470060d07726d44d4b71fc9dfb071823c1c307a46fa9774c0fe3cb8a1cce",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cayley.pdf"
+  },
+  {
+   "path": "Strick/ceva.pdf",
+   "asset": "Strick__ceva.pdf",
+   "bytes": 462560,
+   "sha256": "5cf272d7410d1d1eb3566fd2b6c3280caf72c21110b4661cb7588e197b69c87b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__ceva.pdf"
+  },
+  {
+   "path": "Strick/chatelet.pdf",
+   "asset": "Strick__chatelet.pdf",
+   "bytes": 528839,
+   "sha256": "24ec1b944bedab40df707dd902b866059875d92c5a3ed27b4bf357ae18222d84",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__chatelet.pdf"
+  },
+  {
+   "path": "Strick/chebyshev.pdf",
+   "asset": "Strick__chebyshev.pdf",
+   "bytes": 611778,
+   "sha256": "797f55e3872215b915e0ad87945bc9ebe5f882c48b2afc7891b542d72dfbdc21",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__chebyshev.pdf"
+  },
+  {
+   "path": "Strick/chisholm_young.pdf",
+   "asset": "Strick__chisholm_young.pdf",
+   "bytes": 628498,
+   "sha256": "c6348ab6618e5462417a3f9a3f44efc825dfabc5dd088b9af4b30f10629b11dd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__chisholm_young.pdf"
+  },
+  {
+   "path": "Strick/chuquet.pdf",
+   "asset": "Strick__chuquet.pdf",
+   "bytes": 404008,
+   "sha256": "db71f80fe7833634897856a29edffaab37957ac2281a04e14e280ecab0e0cf2b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__chuquet.pdf"
+  },
+  {
+   "path": "Strick/clairaut.pdf",
+   "asset": "Strick__clairaut.pdf",
+   "bytes": 1080365,
+   "sha256": "4993fb2e77155fd901c70a735f7d954db5f1726f62185e514642838082c48f33",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__clairaut.pdf"
+  },
+  {
+   "path": "Strick/clavius.pdf",
+   "asset": "Strick__clavius.pdf",
+   "bytes": 1455420,
+   "sha256": "ce65b5873137bd483f000f53ce2ef0acf001dea579fee60cf388dae75e75b516",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__clavius.pdf"
+  },
+  {
+   "path": "Strick/condorcet.pdf",
+   "asset": "Strick__condorcet.pdf",
+   "bytes": 288649,
+   "sha256": "51f8e0080b22945ef9c1323238a75777559e056798a545f5e32a4facd8f1b019",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__condorcet.pdf"
+  },
+  {
+   "path": "Strick/conway.pdf",
+   "asset": "Strick__conway.pdf",
+   "bytes": 1018355,
+   "sha256": "712a311de86ef53936aecb193577b74a420b2bac438895a577415c79071f9b50",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__conway.pdf"
+  },
+  {
+   "path": "Strick/copernicus.pdf",
+   "asset": "Strick__copernicus.pdf",
+   "bytes": 1377693,
+   "sha256": "36c33c4abaaa0c7156d62e791abf7916db8c7e108aaa95d6370022abe9f775a9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__copernicus.pdf"
+  },
+  {
+   "path": "Strick/cotes.pdf",
+   "asset": "Strick__cotes.pdf",
+   "bytes": 614553,
+   "sha256": "beff7b160b21ead56e84cdb7021e5f709a589ba1ec715321dc2a0d07056f6265",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cotes.pdf"
+  },
+  {
+   "path": "Strick/courant.pdf",
+   "asset": "Strick__courant.pdf",
+   "bytes": 431065,
+   "sha256": "9b608fe19806df9ca298eedcf63f22636254075604a99949d20227bc78e896f3",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__courant.pdf"
+  },
+  {
+   "path": "Strick/cramer.pdf",
+   "asset": "Strick__cramer.pdf",
+   "bytes": 879916,
+   "sha256": "6213e188150717904aaeff91a0a1ffe31b69f0c3c12fabfa557a9ed0111f66d2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__cramer.pdf"
+  },
+  {
+   "path": "Strick/dalembert.pdf",
+   "asset": "Strick__dalembert.pdf",
+   "bytes": 328293,
+   "sha256": "d7c0607ef4f7fd523d684032df35de8506634fea4de4d4531543d5cd861f96cc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__dalembert.pdf"
+  },
+  {
+   "path": "Strick/dantzig.pdf",
+   "asset": "Strick__dantzig.pdf",
+   "bytes": 414804,
+   "sha256": "0ff00f980c4ecb441e7b14412f6c4a9a9ae3dcbdafb882a7ecbb510db331b3f8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__dantzig.pdf"
+  },
+  {
+   "path": "Strick/de_lhopital.pdf",
+   "asset": "Strick__de_lhopital.pdf",
+   "bytes": 622411,
+   "sha256": "0d7f6da158f2129a474f42f9b0db7ce879ec5bb32aec6204faa1bf74754f6fe9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__de_lhopital.pdf"
+  },
+  {
+   "path": "Strick/de_moivre.pdf",
+   "asset": "Strick__de_moivre.pdf",
+   "bytes": 435156,
+   "sha256": "ba4e0e74f7fd77279c6bab099f0d428b4dc7a86a85f0e816646b0b1c293431a1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__de_moivre.pdf"
+  },
+  {
+   "path": "Strick/de_morgan.pdf",
+   "asset": "Strick__de_morgan.pdf",
+   "bytes": 378722,
+   "sha256": "84c388e0a407651ea6c6b64ae3732eed1eec099767bb9d945411839c178100ae",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__de_morgan.pdf"
+  },
+  {
+   "path": "Strick/dedekind.pdf",
+   "asset": "Strick__dedekind.pdf",
+   "bytes": 392736,
+   "sha256": "70028cdbf001687b61ac68d8fb4e171a2475162066bf4ccc8b66d70d45362beb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__dedekind.pdf"
+  },
+  {
+   "path": "Strick/desargues.pdf",
+   "asset": "Strick__desargues.pdf",
+   "bytes": 500255,
+   "sha256": "5bca5e0c98e6e9b0a99fe0cd0c12086d5fba8e17e3a49332d07eaa7205834888",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__desargues.pdf"
+  },
+  {
+   "path": "Strick/descartes.pdf",
+   "asset": "Strick__descartes.pdf",
+   "bytes": 354621,
+   "sha256": "28dfb938a232cb535fa651c5c7095a121665bce7d9359f26e973c5d5e8dd6360",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__descartes.pdf"
+  },
+  {
+   "path": "Strick/dieudonne.pdf",
+   "asset": "Strick__dieudonne.pdf",
+   "bytes": 277200,
+   "sha256": "df4ba08f6fbd2122f4e08879c0ec9b4e6b16874441f0d989f1878da68cdd3d06",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__dieudonne.pdf"
+  },
+  {
+   "path": "Strick/diophantus.pdf",
+   "asset": "Strick__diophantus.pdf",
+   "bytes": 357105,
+   "sha256": "994aaffcf18f0a3152872b684292f710f521575378c7d683b59ba5e25871b9cc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__diophantus.pdf"
+  },
+  {
+   "path": "Strick/dirichlet.pdf",
+   "asset": "Strick__dirichlet.pdf",
+   "bytes": 679636,
+   "sha256": "87deba07d3de20209e3035c1d4feb378d0d752fa725a3d99afe5958dc6a8ad72",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__dirichlet.pdf"
+  },
+  {
+   "path": "Strick/durer.pdf",
+   "asset": "Strick__durer.pdf",
+   "bytes": 543625,
+   "sha256": "421895baae773aab279cd3d8a3c2b561177d7cb0faf3af45d2370e94ad38e8b7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__durer.pdf"
+  },
+  {
+   "path": "Strick/eisenstein.pdf",
+   "asset": "Strick__eisenstein.pdf",
+   "bytes": 620095,
+   "sha256": "dd4df4c280404576bb792f62a40fa60d33c99f1b366dc0f9fb9833c89c199991",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__eisenstein.pdf"
+  },
+  {
+   "path": "Strick/eratosthenes.pdf",
+   "asset": "Strick__eratosthenes.pdf",
+   "bytes": 348245,
+   "sha256": "8abd1d3b39005355332e3b518b901581a0b4410ff6004ca3bab2937384aea93c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__eratosthenes.pdf"
+  },
+  {
+   "path": "Strick/erdos.pdf",
+   "asset": "Strick__erdos.pdf",
+   "bytes": 444782,
+   "sha256": "1e4d7fb287cce095dbaad03430379787a4a48f47d7b58f5823f335b7b7be48e9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__erdos.pdf"
+  },
+  {
+   "path": "Strick/euclid.pdf",
+   "asset": "Strick__euclid.pdf",
+   "bytes": 833881,
+   "sha256": "f95f81254c73464ab84644bbfe3cd374dfb5a3dd47eb208238163dbbf3082e41",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__euclid.pdf"
+  },
+  {
+   "path": "Strick/eudoxus.pdf",
+   "asset": "Strick__eudoxus.pdf",
+   "bytes": 652920,
+   "sha256": "3edfa8e19227976f57ce031fc002d387e56a652e859b31a2c28effd8b9e971d1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__eudoxus.pdf"
+  },
+  {
+   "path": "Strick/euler.pdf",
+   "asset": "Strick__euler.pdf",
+   "bytes": 735465,
+   "sha256": "cf0241bb8fe30fe8c0d1fe372005df618b3d0836cf392643f2101a54462bf53c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__euler.pdf"
+  },
+  {
+   "path": "Strick/fagnano.pdf",
+   "asset": "Strick__fagnano.pdf",
+   "bytes": 791419,
+   "sha256": "8c834a9ea93c3110f9a11ddefa37a7cd61a566ff58970c179bdbd68d5384464e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__fagnano.pdf"
+  },
+  {
+   "path": "Strick/fatio.pdf",
+   "asset": "Strick__fatio.pdf",
+   "bytes": 915159,
+   "sha256": "cc9e6115e908e0e1e895c359ee9f51624198911b13f74c3476e9a1d2aad19f28",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__fatio.pdf"
+  },
+  {
+   "path": "Strick/faulhaber.pdf",
+   "asset": "Strick__faulhaber.pdf",
+   "bytes": 764774,
+   "sha256": "20763889eb8b90f230dd6c913e600c7b199788c202c7fb09b4781abd5c794fef",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__faulhaber.pdf"
+  },
+  {
+   "path": "Strick/fermat.pdf",
+   "asset": "Strick__fermat.pdf",
+   "bytes": 378559,
+   "sha256": "f063b672a8bd3c0d5a4d93b6e323a44e45665f7fd68d821bf58c488856a1a0dc",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__fermat.pdf"
+  },
+  {
+   "path": "Strick/fibonacci.pdf",
+   "asset": "Strick__fibonacci.pdf",
+   "bytes": 302365,
+   "sha256": "30de3d0bff7e5b9c22889d0f8abf9ee28afe78e15ee95c5a58f5f6d595d54f50",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__fibonacci.pdf"
+  },
+  {
+   "path": "Strick/fisher.pdf",
+   "asset": "Strick__fisher.pdf",
+   "bytes": 438435,
+   "sha256": "6295ab8831d1bea860954d603d228a5190cbeb36e21790e392a7697bbcf90add",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__fisher.pdf"
+  },
+  {
+   "path": "Strick/fourier.pdf",
+   "asset": "Strick__fourier.pdf",
+   "bytes": 450102,
+   "sha256": "87c0171470255a30d3af822267c3f96792b02fef9f62c81b02ef6f5dc998c139",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__fourier.pdf"
+  },
+  {
+   "path": "Strick/frenicle.pdf",
+   "asset": "Strick__frenicle.pdf",
+   "bytes": 978644,
+   "sha256": "b7259f4d81b87e911983d1327f954c393f7c5021d6a88d4608196837cc76a19a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__frenicle.pdf"
+  },
+  {
+   "path": "Strick/galileo.pdf",
+   "asset": "Strick__galileo.pdf",
+   "bytes": 703380,
+   "sha256": "8585a81dd1e9d6a0f45c6bd30d22e29f13ae0e5dd0206854509394a8908d786e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__galileo.pdf"
+  },
+  {
+   "path": "Strick/galois.pdf",
+   "asset": "Strick__galois.pdf",
+   "bytes": 436426,
+   "sha256": "5496c2052683319287069c756e694f599d3e7be3126509053ee07b9720bae2e4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__galois.pdf"
+  },
+  {
+   "path": "Strick/gauss.pdf",
+   "asset": "Strick__gauss.pdf",
+   "bytes": 1175218,
+   "sha256": "af161ab5e7377d4b00066432cff5c3aee9eea3c63213e937f4d712aed58bd092",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__gauss.pdf"
+  },
+  {
+   "path": "Strick/geiringer.pdf",
+   "asset": "Strick__geiringer.pdf",
+   "bytes": 319108,
+   "sha256": "6e7812d1bb1fa022c45d57a9059eb2430613551327ca90a4181dbe24a06ab716",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__geiringer.pdf"
+  },
+  {
+   "path": "Strick/gemma_frisius.pdf",
+   "asset": "Strick__gemma_frisius.pdf",
+   "bytes": 1048873,
+   "sha256": "b325f4890dd6a523ffe800cce9773444ea561807a76530496b68cae14aef804f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__gemma_frisius.pdf"
+  },
+  {
+   "path": "Strick/germain.pdf",
+   "asset": "Strick__germain.pdf",
+   "bytes": 442581,
+   "sha256": "76a7303b77f073588771b2bf5c4b95a6d2cb7f52a1797c06be0b860ca7bb4be2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__germain.pdf"
+  },
+  {
+   "path": "Strick/girard.pdf",
+   "asset": "Strick__girard.pdf",
+   "bytes": 539944,
+   "sha256": "77f8a39f84f1295dea2b2227fceeb14afa37cb920a05223c8b052a0c6b067abb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__girard.pdf"
+  },
+  {
+   "path": "Strick/godel.pdf",
+   "asset": "Strick__godel.pdf",
+   "bytes": 409764,
+   "sha256": "044f055d8d53720b37832c3f81a7aafdee83eaae0a5b9d3992ab357f0a3a5aca",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__godel.pdf"
+  },
+  {
+   "path": "Strick/goldbach.pdf",
+   "asset": "Strick__goldbach.pdf",
+   "bytes": 448816,
+   "sha256": "0b4c8e83be6c278057c743214a423a1dce2e9ebb8a9585cfbba50c2e774905a7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__goldbach.pdf"
+  },
+  {
+   "path": "Strick/grassmann.pdf",
+   "asset": "Strick__grassmann.pdf",
+   "bytes": 668854,
+   "sha256": "32c4fad944e26e23c0bfd7ce0a810676c5986866af30b5fd7e1737c00a3bc0f8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__grassmann.pdf"
+  },
+  {
+   "path": "Strick/green.pdf",
+   "asset": "Strick__green.pdf",
+   "bytes": 528032,
+   "sha256": "ba2564b1da247ef683dc6dfdfa19a5acd8a7c5d01c7a9621d45d606190b80019",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__green.pdf"
+  },
+  {
+   "path": "Strick/gregory.pdf",
+   "asset": "Strick__gregory.pdf",
+   "bytes": 446243,
+   "sha256": "e8b9721a0aa13b0a9964caf7fbe6ff76b910cc5b5f9e0296602a8110a9674e4d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__gregory.pdf"
+  },
+  {
+   "path": "Strick/hadamard.pdf",
+   "asset": "Strick__hadamard.pdf",
+   "bytes": 325722,
+   "sha256": "a795c975a376fd158f52034ba6956c59fc666f5d7334ca5776ac04c281e069a1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__hadamard.pdf"
+  },
+  {
+   "path": "Strick/halley.pdf",
+   "asset": "Strick__halley.pdf",
+   "bytes": 1250768,
+   "sha256": "9e1bff7192a8cb9c0837dbd09e4d0e0af8342e3ff90ed8b3b3b9338f1881df72",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__halley.pdf"
+  },
+  {
+   "path": "Strick/Hamilton.pdf",
+   "asset": "Strick__Hamilton.pdf",
+   "bytes": 697432,
+   "sha256": "5c56ce7d393d3dcc93f3aabb784e2fd948ee42392679b0ccc07f105d9dc31548",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__Hamilton.pdf"
+  },
+  {
+   "path": "Strick/hardy.pdf",
+   "asset": "Strick__hardy.pdf",
+   "bytes": 371809,
+   "sha256": "0185120abba23e7c593995d7033475e1ae8a0749739c9bfc02dd39632186d18c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__hardy.pdf"
+  },
+  {
+   "path": "Strick/harriot.pdf",
+   "asset": "Strick__harriot.pdf",
+   "bytes": 529731,
+   "sha256": "08c11cb41d6dbfec1b48d99e2a98c80fa9ded80f031e8729c0e1bf413b117b6b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__harriot.pdf"
+  },
+  {
+   "path": "Strick/hausdorff.pdf",
+   "asset": "Strick__hausdorff.pdf",
+   "bytes": 420534,
+   "sha256": "6dada360801a4c7bd283122f5c64b1c87efe5cdb16bba8a6ea3375541a3b7d4a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__hausdorff.pdf"
+  },
+  {
+   "path": "Strick/hermite.pdf",
+   "asset": "Strick__hermite.pdf",
+   "bytes": 450201,
+   "sha256": "ecd3c7fa49f0714547c4b766f20e0926c2feea27ffa13e96b1c39236c530152e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__hermite.pdf"
+  },
+  {
+   "path": "Strick/heron.pdf",
+   "asset": "Strick__heron.pdf",
+   "bytes": 602926,
+   "sha256": "a0ce949b81b2d91b8428950c1fbd248e3684fdb2fd9ad863fbc2d9d610f7a62b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__heron.pdf"
+  },
+  {
+   "path": "Strick/hesse.pdf",
+   "asset": "Strick__hesse.pdf",
+   "bytes": 574429,
+   "sha256": "822ee6e549f5d60035be4ead024558f8a88a58c17296d05cae9c39fdddcd6510",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__hesse.pdf"
+  },
+  {
+   "path": "Strick/hilbert.pdf",
+   "asset": "Strick__hilbert.pdf",
+   "bytes": 772109,
+   "sha256": "3f6b096bcc83d71fa085b13587313dc84539712764d8628f3af783eb8837a401",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__hilbert.pdf"
+  },
+  {
+   "path": "Strick/hurwitz.pdf",
+   "asset": "Strick__hurwitz.pdf",
+   "bytes": 555325,
+   "sha256": "f9d7db32a32aa207bd1219df6c19d09328c57bfa8514f45d052ff0abb7920ea4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__hurwitz.pdf"
+  },
+  {
+   "path": "Strick/huygens.pdf",
+   "asset": "Strick__huygens.pdf",
+   "bytes": 650072,
+   "sha256": "f55e24c28ab4736f9893744744567f3ea5d5b1cf9d1eb5ca7640c5f78ef55c97",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__huygens.pdf"
+  },
+  {
+   "path": "Strick/jacobi.pdf",
+   "asset": "Strick__jacobi.pdf",
+   "bytes": 473025,
+   "sha256": "499bbb9dc9bde7cdceb6d51726850d45f90d8a2c21ca498378d32ecf70d2d127",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__jacobi.pdf"
+  },
+  {
+   "path": "Strick/jordan.pdf",
+   "asset": "Strick__jordan.pdf",
+   "bytes": 511682,
+   "sha256": "98073a6fe1275f34b29a2f48ee899f7820df4b1384b639ad2f1cda51664276bf",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__jordan.pdf"
+  },
+  {
+   "path": "Strick/kepler.pdf",
+   "asset": "Strick__kepler.pdf",
+   "bytes": 1186041,
+   "sha256": "226f54f44a466140d37fd27fa978a643c117e3372fe21d9bca5ff9581cafaed4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__kepler.pdf"
+  },
+  {
+   "path": "Strick/khayyam.pdf",
+   "asset": "Strick__khayyam.pdf",
+   "bytes": 448272,
+   "sha256": "df0e4d577505798a03199d7ad68bfe75341f03cec679c9b1758fe2571046eab5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__khayyam.pdf"
+  },
+  {
+   "path": "Strick/klein.pdf",
+   "asset": "Strick__klein.pdf",
+   "bytes": 512967,
+   "sha256": "6b963c8164caa20f033f155d98cada534bc90337acd843e395b051e7f3f5506e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__klein.pdf"
+  },
+  {
+   "path": "Strick/kolmogorov.pdf",
+   "asset": "Strick__kolmogorov.pdf",
+   "bytes": 395225,
+   "sha256": "9277cd4ac0127eb26d335cbba9b0e150bdbcb512db956b4b67b391f7a7241794",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__kolmogorov.pdf"
+  },
+  {
+   "path": "Strick/kovalevskaya.pdf",
+   "asset": "Strick__kovalevskaya.pdf",
+   "bytes": 325430,
+   "sha256": "14f31b2fcee309a5a94c85614dc4665c780d6c877877bea995572800a8c29d08",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__kovalevskaya.pdf"
+  },
+  {
+   "path": "Strick/kronecker.pdf",
+   "asset": "Strick__kronecker.pdf",
+   "bytes": 506651,
+   "sha256": "ada5a0aff376581c9243e1f62ce152d7ee77ea0c87fd3bdef0c125b8894bdcb6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__kronecker.pdf"
+  },
+  {
+   "path": "Strick/kummer.pdf",
+   "asset": "Strick__kummer.pdf",
+   "bytes": 580931,
+   "sha256": "95b4439b44bd52a0ee5b7bf99537f0276d2e77823ac610e3b7fc521c8a591dff",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__kummer.pdf"
+  },
+  {
+   "path": "Strick/lagrange.pdf",
+   "asset": "Strick__lagrange.pdf",
+   "bytes": 409166,
+   "sha256": "bacdfab5e7596e474f01641fb944260bfb2468f6c1c91819e12a83d64301d75d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lagrange.pdf"
+  },
+  {
+   "path": "Strick/lambert.pdf",
+   "asset": "Strick__lambert.pdf",
+   "bytes": 697274,
+   "sha256": "3165fd65b9889575301fb8167f545ed16f667fefdcb58ebae2115fdb89bf16f5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lambert.pdf"
+  },
+  {
+   "path": "Strick/landau.pdf",
+   "asset": "Strick__landau.pdf",
+   "bytes": 503669,
+   "sha256": "4a07026d5f606846c6bee0a60e7cfae75a4bb8d4a76b29133f87526153111022",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__landau.pdf"
+  },
+  {
+   "path": "Strick/laplace.pdf",
+   "asset": "Strick__laplace.pdf",
+   "bytes": 467716,
+   "sha256": "4f61c11b0f4bec823cc296b29a98f3b83c3f83e77610fcf4c0dd1e663f1f2a1d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__laplace.pdf"
+  },
+  {
+   "path": "Strick/lasker.pdf",
+   "asset": "Strick__lasker.pdf",
+   "bytes": 642774,
+   "sha256": "590ecaf4055feaac6b2a79a7206e5e35a825de4aa7a2ef56ee3866b757745c80",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lasker.pdf"
+  },
+  {
+   "path": "Strick/lebesgue.pdf",
+   "asset": "Strick__lebesgue.pdf",
+   "bytes": 507266,
+   "sha256": "070a794170b84bccc2a672a44993cee87f229c4b05deb5d0ab2df2ed9bff59de",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lebesgue.pdf"
+  },
+  {
+   "path": "Strick/legendre.pdf",
+   "asset": "Strick__legendre.pdf",
+   "bytes": 599634,
+   "sha256": "35f9b5b02a07b67354aa58c6be70ce764c6ac18b7f72650369fd7d2020856040",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__legendre.pdf"
+  },
+  {
+   "path": "Strick/leibniz.pdf",
+   "asset": "Strick__leibniz.pdf",
+   "bytes": 612580,
+   "sha256": "645e76fc97103a3e77f37a8ddb788b5a155d2612dae47585793bc5372099fa85",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__leibniz.pdf"
+  },
+  {
+   "path": "Strick/leonardo.pdf",
+   "asset": "Strick__leonardo.pdf",
+   "bytes": 1267651,
+   "sha256": "6eb8b2fa0b6d7666551ad4b1c673324a5d87b4365bff217c5b934e567f4f0a7e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__leonardo.pdf"
+  },
+  {
+   "path": "Strick/libri.pdf",
+   "asset": "Strick__libri.pdf",
+   "bytes": 783229,
+   "sha256": "daea3d3c9060df3cd47346dcdc756f3bd7b6d0540ac9f5f332d30d48264f505b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__libri.pdf"
+  },
+  {
+   "path": "Strick/lie.pdf",
+   "asset": "Strick__lie.pdf",
+   "bytes": 336409,
+   "sha256": "b879def6e7b97b6242aad5993f4624f400de5068086592be44d7f4c1330c5dfa",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lie.pdf"
+  },
+  {
+   "path": "Strick/lindemann.pdf",
+   "asset": "Strick__lindemann.pdf",
+   "bytes": 695718,
+   "sha256": "76fcec91d94acac8de4ca166eb8018b8159bb4ddd5587b2d7e29190f34f8efdb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lindemann.pdf"
+  },
+  {
+   "path": "Strick/liouville.pdf",
+   "asset": "Strick__liouville.pdf",
+   "bytes": 456393,
+   "sha256": "6b18ec9f7a2c8e151c2956b30742c894b4b6b43b6ee528f94bde77c532b74a6c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__liouville.pdf"
+  },
+  {
+   "path": "Strick/litvinova.pdf",
+   "asset": "Strick__litvinova.pdf",
+   "bytes": 459455,
+   "sha256": "b1924edb88aa9efe0321d8af23ec13258a231eea9e43a05f636e32ca90c24ac1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__litvinova.pdf"
+  },
+  {
+   "path": "Strick/liu_hui.pdf",
+   "asset": "Strick__liu_hui.pdf",
+   "bytes": 770885,
+   "sha256": "b62271065410e6327263180c22cdcd2c5948e387dcd38cd6b809fe7f6b9db75d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__liu_hui.pdf"
+  },
+  {
+   "path": "Strick/lobachevsky.pdf",
+   "asset": "Strick__lobachevsky.pdf",
+   "bytes": 291182,
+   "sha256": "3c022b2a8412099a007822481652725c6e368222a4d2481aabe4bc3583ba0b16",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lobachevsky.pdf"
+  },
+  {
+   "path": "Strick/lovelace.pdf",
+   "asset": "Strick__lovelace.pdf",
+   "bytes": 438533,
+   "sha256": "1a5eb568613fd2dc02655115443562c63cd88df719d1d332919242bd28f6d585",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lovelace.pdf"
+  },
+  {
+   "path": "Strick/lucas.pdf",
+   "asset": "Strick__lucas.pdf",
+   "bytes": 727191,
+   "sha256": "b124202d28a550ec1543c6063b3d07ff6fb5634e91dec7a927b865a1ea7dbcb9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lucas.pdf"
+  },
+  {
+   "path": "Strick/lyapunov.pdf",
+   "asset": "Strick__lyapunov.pdf",
+   "bytes": 645813,
+   "sha256": "1a724485c1ee8b10bd1ed976c77627fd99b5cbfbf1f1a647ef488c1b9b521077",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__lyapunov.pdf"
+  },
+  {
+   "path": "Strick/maclaurin.pdf",
+   "asset": "Strick__maclaurin.pdf",
+   "bytes": 461371,
+   "sha256": "e905e0def16ade83c448bc86ebdff0b95f88e7cb65e6a960e3c7cc0a2749a8fd",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__maclaurin.pdf"
+  },
+  {
+   "path": "Strick/markov.pdf",
+   "asset": "Strick__markov.pdf",
+   "bytes": 582169,
+   "sha256": "1564f18c720b9a1a1bbf206c175754162d1ad5c87c772d7b7dc0bac99605d235",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__markov.pdf"
+  },
+  {
+   "path": "Strick/mascheroni.pdf",
+   "asset": "Strick__mascheroni.pdf",
+   "bytes": 740493,
+   "sha256": "aee392903ec6a237d66651879b56ef5b4c41d89b659dceab9eeda6f5cde677bf",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mascheroni.pdf"
+  },
+  {
+   "path": "Strick/maupertuis.pdf",
+   "asset": "Strick__maupertuis.pdf",
+   "bytes": 534113,
+   "sha256": "40895dd0f7e49493dc988b7e6f5c9e557f29fa95db1e4515bf65a4b08bf8a3ec",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__maupertuis.pdf"
+  },
+  {
+   "path": "Strick/mengoli.pdf",
+   "asset": "Strick__mengoli.pdf",
+   "bytes": 2198949,
+   "sha256": "42aa1c80989e11ae20bf7b95c7c434f3003bf2868d0a492b03708346734f6cbb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mengoli.pdf"
+  },
+  {
+   "path": "Strick/mercator_gerardus.pdf",
+   "asset": "Strick__mercator_gerardus.pdf",
+   "bytes": 1727926,
+   "sha256": "d7572c468545bb3357d33494d94ee6e11323c25df5c435ec00e44d40c823e547",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mercator_gerardus.pdf"
+  },
+  {
+   "path": "Strick/mersenne.pdf",
+   "asset": "Strick__mersenne.pdf",
+   "bytes": 583735,
+   "sha256": "3ff98fb4e172be2c9739596061c23d797a9a3f37b046149c864dfbc87a630122",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mersenne.pdf"
+  },
+  {
+   "path": "Strick/minkowski.pdf",
+   "asset": "Strick__minkowski.pdf",
+   "bytes": 758855,
+   "sha256": "17e624150e6b3ff7a8b7150fcdec42b609d7ac3f3f60e0e115cf706231b97b10",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__minkowski.pdf"
+  },
+  {
+   "path": "Strick/mirzakhani.pdf",
+   "asset": "Strick__mirzakhani.pdf",
+   "bytes": 959925,
+   "sha256": "9c74890cf8632aa93aaf7b8e2e45fdf1e67719166f18209af2fafc416ccf4dde",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mirzakhani.pdf"
+  },
+  {
+   "path": "Strick/mises.pdf",
+   "asset": "Strick__mises.pdf",
+   "bytes": 427573,
+   "sha256": "511d2a58461fbe8349432511f04291634122bebd4c313002b99104291e6b8e19",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mises.pdf"
+  },
+  {
+   "path": "Strick/mittag-leffler.pdf",
+   "asset": "Strick__mittag-leffler.pdf",
+   "bytes": 548719,
+   "sha256": "e1c1418203a9e842ba8e45c266cdde7d06d0445e999e8d4d1ea448a57f817f78",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mittag-leffler.pdf"
+  },
+  {
+   "path": "Strick/Mobius.pdf",
+   "asset": "Strick__Mobius.pdf",
+   "bytes": 515953,
+   "sha256": "4b486d0ab43484da5e4aeddd92ca277b168492032fa16a32d5cd9111ad4277c4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__Mobius.pdf"
+  },
+  {
+   "path": "Strick/mollweide.pdf",
+   "asset": "Strick__mollweide.pdf",
+   "bytes": 910245,
+   "sha256": "f4ab033836623386793804c5436d837c0b1dd88e64600a1fce9c4e0f68117253",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__mollweide.pdf"
+  },
+  {
+   "path": "Strick/monge.pdf",
+   "asset": "Strick__monge.pdf",
+   "bytes": 503990,
+   "sha256": "3946ac5b2d4214952a94742542b985a9ed63972ac2ae5002822ec63c9ba87c6c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__monge.pdf"
+  },
+  {
+   "path": "Strick/montmort.pdf",
+   "asset": "Strick__montmort.pdf",
+   "bytes": 1087556,
+   "sha256": "6d157a244391738a9ed47430722cebae65a895c1bcae3261be3162bb342ada7a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__montmort.pdf"
+  },
+  {
+   "path": "Strick/napier.pdf",
+   "asset": "Strick__napier.pdf",
+   "bytes": 620161,
+   "sha256": "84600f9e6e2514bcaacec074a4ac5bc03a5fe2f78026e539963bdaa15c349384",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__napier.pdf"
+  },
+  {
+   "path": "Strick/narayana.pdf",
+   "asset": "Strick__narayana.pdf",
+   "bytes": 812900,
+   "sha256": "002b0ddd3315cac3220b873d4cae4750326a1a12a716f9bfa7be78bc0a921ef2",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__narayana.pdf"
+  },
+  {
+   "path": "Strick/newton.pdf",
+   "asset": "Strick__newton.pdf",
+   "bytes": 1287481,
+   "sha256": "fdc7c5ac7edce0815db74efd041356d4cc7a64e65b42c0d09ef3c9997cc9e95f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__newton.pdf"
+  },
+  {
+   "path": "Strick/neyman.pdf",
+   "asset": "Strick__neyman.pdf",
+   "bytes": 333469,
+   "sha256": "7fba0660291bf3e75833164cdcd2c87ecb5b200a4c51687ca59b51e3dcbd2239",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__neyman.pdf"
+  },
+  {
+   "path": "Strick/nightingale.pdf",
+   "asset": "Strick__nightingale.pdf",
+   "bytes": 583585,
+   "sha256": "039a7f4537d0054cde21f9617134a42d86ed1f6d38dcb19ddd1a8c358ac0e4b7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__nightingale.pdf"
+  },
+  {
+   "path": "Strick/noether_emmy.pdf",
+   "asset": "Strick__noether_emmy.pdf",
+   "bytes": 340514,
+   "sha256": "299bda79e9d6b12d7552e3cf141a1c78cee98d46cb613d72d0196106759c1cc6",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__noether_emmy.pdf"
+  },
+  {
+   "path": "Strick/nunes.pdf",
+   "asset": "Strick__nunes.pdf",
+   "bytes": 538028,
+   "sha256": "57f3c2b969b4b71fe3d49d1deac777ae4153d1bb3e80e5c2c241224ce2ab06eb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__nunes.pdf"
+  },
+  {
+   "path": "Strick/oresme.pdf",
+   "asset": "Strick__oresme.pdf",
+   "bytes": 475370,
+   "sha256": "b7a966ce58d32802f1f552797fb01d6a8291ddbec05918830b0720acac631cbb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__oresme.pdf"
+  },
+  {
+   "path": "Strick/ostrogradski.pdf",
+   "asset": "Strick__ostrogradski.pdf",
+   "bytes": 524619,
+   "sha256": "ee1cce5dc02aebb4369970aec41e792f532d6c688da120ebd80a397bde8e3c72",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__ostrogradski.pdf"
+  },
+  {
+   "path": "Strick/pacioli.pdf",
+   "asset": "Strick__pacioli.pdf",
+   "bytes": 528473,
+   "sha256": "cbc080c513583a7f9bd2a0c5af989b4d61fee2c7889c3f44c71635346ffce241",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__pacioli.pdf"
+  },
+  {
+   "path": "Strick/pappus.pdf",
+   "asset": "Strick__pappus.pdf",
+   "bytes": 1069411,
+   "sha256": "f2541df25ec2c30fc929471df8f6c58be8ca5d3d05d5cc44413d5fc8a109b72c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__pappus.pdf"
+  },
+  {
+   "path": "Strick/pascal.pdf",
+   "asset": "Strick__pascal.pdf",
+   "bytes": 466193,
+   "sha256": "7687f847a49a115b211bdc1e296bc419e79f0afde46b8ab5d797d4fe3e7c31be",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__pascal.pdf"
+  },
+  {
+   "path": "Strick/peano.pdf",
+   "asset": "Strick__peano.pdf",
+   "bytes": 423357,
+   "sha256": "984ec948df858de15333681deef1f0a9335d2335440f1a5b01553cba38cb11b1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__peano.pdf"
+  },
+  {
+   "path": "Strick/pearson.pdf",
+   "asset": "Strick__pearson.pdf",
+   "bytes": 865783,
+   "sha256": "bc6a7b2e851154dbc3abf2320e3bf0e6577f5fa8b973512a9bc6c522ff66e4a8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__pearson.pdf"
+  },
+  {
+   "path": "Strick/pfaff.pdf",
+   "asset": "Strick__pfaff.pdf",
+   "bytes": 679724,
+   "sha256": "991a546e08dc1509bbdda5110d5f83c2c4c7cf323330a9b708fa336cb4eb969a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__pfaff.pdf"
+  },
+  {
+   "path": "Strick/plucker.pdf",
+   "asset": "Strick__plucker.pdf",
+   "bytes": 594495,
+   "sha256": "75325324c94ea350d60e3277eb26f392a13205ecdb56d7c6cc6b70e9c7db1242",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__plucker.pdf"
+  },
+  {
+   "path": "Strick/poincare.pdf",
+   "asset": "Strick__poincare.pdf",
+   "bytes": 668890,
+   "sha256": "844da28d5095d77c7e390e52b1a791cbc4a6d64dc824c80402caf095c9e57ea5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__poincare.pdf"
+  },
+  {
+   "path": "Strick/poisson.pdf",
+   "asset": "Strick__poisson.pdf",
+   "bytes": 535066,
+   "sha256": "de10423617e27270ff34be46e81b57ba1b55337fbf3355b01ed5babeced66f6b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__poisson.pdf"
+  },
+  {
+   "path": "Strick/polya.pdf",
+   "asset": "Strick__polya.pdf",
+   "bytes": 1547515,
+   "sha256": "deae0898bb33ad0ba38f030918cc639d6f43c284a1a2dc877d208e922dbf3cc4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__polya.pdf"
+  },
+  {
+   "path": "Strick/poncelet.pdf",
+   "asset": "Strick__poncelet.pdf",
+   "bytes": 718076,
+   "sha256": "03bd1742cf247131064c5967154daa1aaff3546d9845d80a7fc0e6c715ef8eeb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__poncelet.pdf"
+  },
+  {
+   "path": "Strick/pringsheim.pdf",
+   "asset": "Strick__pringsheim.pdf",
+   "bytes": 293525,
+   "sha256": "f71dfaf3ef4a4a59472c9af1beac4757491a787385a82b4d227f1b019705bd89",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__pringsheim.pdf"
+  },
+  {
+   "path": "Strick/ptolemy.pdf",
+   "asset": "Strick__ptolemy.pdf",
+   "bytes": 843569,
+   "sha256": "9228d662d50eccdd218b91cf62ba892b9fc2c1552a866ae9e4c19501f474b797",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__ptolemy.pdf"
+  },
+  {
+   "path": "Strick/pythagoras.pdf",
+   "asset": "Strick__pythagoras.pdf",
+   "bytes": 670722,
+   "sha256": "a500174f6399abd2780e755835069edfd553fc936bb045ee55169d1d26dd3a13",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__pythagoras.pdf"
+  },
+  {
+   "path": "Strick/qin_jiushao.pdf",
+   "asset": "Strick__qin_jiushao.pdf",
+   "bytes": 834366,
+   "sha256": "d2669d7c8f0395396099cfcd3450dc18ffa79db7cbe73e7d4a92e05e075e398b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__qin_jiushao.pdf"
+  },
+  {
+   "path": "Strick/quetelet.pdf",
+   "asset": "Strick__quetelet.pdf",
+   "bytes": 430106,
+   "sha256": "4e302999253f7b8de8f1c1e74ca805cac43b980470723c8a4ebe99ee1c04cb39",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__quetelet.pdf"
+  },
+  {
+   "path": "Strick/ramanujan.pdf",
+   "asset": "Strick__ramanujan.pdf",
+   "bytes": 459849,
+   "sha256": "6fddd7735de6dcb1b6297c48abe246938d8b56346d7e9aeb165e90471d3e5421",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__ramanujan.pdf"
+  },
+  {
+   "path": "Strick/recorde.pdf",
+   "asset": "Strick__recorde.pdf",
+   "bytes": 885900,
+   "sha256": "ebe3ede2124e721832b37a8a5f0ffd43acc3da18ef496f1d9edb0a5faa0a0427",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__recorde.pdf"
+  },
+  {
+   "path": "Strick/regiomontanus.pdf",
+   "asset": "Strick__regiomontanus.pdf",
+   "bytes": 1201727,
+   "sha256": "1cfba7ce4fe98b2e2213d9eb97a51c854cc35315247c9e27487978aa511179bb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__regiomontanus.pdf"
+  },
+  {
+   "path": "Strick/riccati.pdf",
+   "asset": "Strick__riccati.pdf",
+   "bytes": 650395,
+   "sha256": "c4936f95593412e92dcc45b7889a800b7ad8994241aec6e79eda648bdf9901bb",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__riccati.pdf"
+  },
+  {
+   "path": "Strick/ricci_matteo.pdf",
+   "asset": "Strick__ricci_matteo.pdf",
+   "bytes": 1146245,
+   "sha256": "41efbbf6b27502c715c57ee94f48cee86ca0d92bb7f016b8b113dd384382b194",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__ricci_matteo.pdf"
+  },
+  {
+   "path": "Strick/riemann.pdf",
+   "asset": "Strick__riemann.pdf",
+   "bytes": 799672,
+   "sha256": "e4d98428ea91875a1d12411a09ca95aca9ec584016d6712cac89f1e8131c3c5e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__riemann.pdf"
+  },
+  {
+   "path": "Strick/Ries.pdf",
+   "asset": "Strick__Ries.pdf",
+   "bytes": 701393,
+   "sha256": "530aff871712ab254795698ab03f9403d25fc07fed88fb639d3e76c67f42e7f9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__Ries.pdf"
+  },
+  {
+   "path": "Strick/roberval.pdf",
+   "asset": "Strick__roberval.pdf",
+   "bytes": 760097,
+   "sha256": "a741729cde3e99de9940bd4d4485323b96b5234cb05f8fde22593277f75f2946",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__roberval.pdf"
+  },
+  {
+   "path": "Strick/rolle.pdf",
+   "asset": "Strick__rolle.pdf",
+   "bytes": 306458,
+   "sha256": "ab74d675dca61ed56988dc9509e5f3d7c6d927cbd3811347894afb07565bcaa5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__rolle.pdf"
+  },
+  {
+   "path": "Strick/rudolff.pdf",
+   "asset": "Strick__rudolff.pdf",
+   "bytes": 641875,
+   "sha256": "797428d6050e59028575f560b529a36d5e2bab8b8d202dd8e9765ef1c5ad1d6e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__rudolff.pdf"
+  },
+  {
+   "path": "Strick/ruffini.pdf",
+   "asset": "Strick__ruffini.pdf",
+   "bytes": 904305,
+   "sha256": "9f4fc59690ad347ecd1cc5998ff01db1486817fc992e1d614a57efcce92c57f7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__ruffini.pdf"
+  },
+  {
+   "path": "Strick/russell.pdf",
+   "asset": "Strick__russell.pdf",
+   "bytes": 334529,
+   "sha256": "b45eb3f0cfbac3f1b71dd42b0f8a2340a673aee6dafef8862f0ca025e051c916",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__russell.pdf"
+  },
+  {
+   "path": "Strick/saint-vincent.pdf",
+   "asset": "Strick__saint-vincent.pdf",
+   "bytes": 570353,
+   "sha256": "417f6605612a3f4d494ec92e24a8fad315b00130c06595a665ce296b92eb30a1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__saint-vincent.pdf"
+  },
+  {
+   "path": "Strick/schlafli.pdf",
+   "asset": "Strick__schlafli.pdf",
+   "bytes": 962167,
+   "sha256": "2304ed1b02cdbb695143bbaac36b17c51dcf634c6ff5f27b62f594baa741e189",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__schlafli.pdf"
+  },
+  {
+   "path": "Strick/schwarz.pdf",
+   "asset": "Strick__schwarz.pdf",
+   "bytes": 733378,
+   "sha256": "2baa9df3f5246312cb16100e8d9d975ae1edd40f067d8b5daf162d6bc975dc3a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__schwarz.pdf"
+  },
+  {
+   "path": "Strick/scott.pdf",
+   "asset": "Strick__scott.pdf",
+   "bytes": 402461,
+   "sha256": "c0fd670ac7e5c6a4dccf6d4d2d79b86dfb48a332d2ca6d457c5980ce69af54af",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__scott.pdf"
+  },
+  {
+   "path": "Strick/segner.pdf",
+   "asset": "Strick__segner.pdf",
+   "bytes": 1607788,
+   "sha256": "b6e694bb62329ab159f5193fa33a2ae5a7230d0a867dbd8ee792e0847385f365",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__segner.pdf"
+  },
+  {
+   "path": "Strick/seki.pdf",
+   "asset": "Strick__seki.pdf",
+   "bytes": 663935,
+   "sha256": "30819faafe35eba00d6a49b94101a5998cc6de8f53994669d0fa50673d876771",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__seki.pdf"
+  },
+  {
+   "path": "Strick/sierpinski.pdf",
+   "asset": "Strick__sierpinski.pdf",
+   "bytes": 404283,
+   "sha256": "c33ef9d5108de7317ea66cf5e563e1e299898b8ea833f350f7047ba367b57c52",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__sierpinski.pdf"
+  },
+  {
+   "path": "Strick/simpson.pdf",
+   "asset": "Strick__simpson.pdf",
+   "bytes": 841165,
+   "sha256": "a80919c3b396e73b44156e6e23cc23737038bfedb7ae1d1832107a41811c0560",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__simpson.pdf"
+  },
+  {
+   "path": "Strick/snell.pdf",
+   "asset": "Strick__snell.pdf",
+   "bytes": 931946,
+   "sha256": "cd95aa6dabd494ccc19d41987fdec3e6708ba53a44f5ae79178c78b3e8aee47c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__snell.pdf"
+  },
+  {
+   "path": "Strick/somerville.pdf",
+   "asset": "Strick__somerville.pdf",
+   "bytes": 335079,
+   "sha256": "9b1090eedfaa00056f31c6b76a32caaef3e3e14153b0d82996220728998c8363",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__somerville.pdf"
+  },
+  {
+   "path": "Strick/steiner.pdf",
+   "asset": "Strick__steiner.pdf",
+   "bytes": 1100177,
+   "sha256": "1a181eab50573adcd94bb674766791d8d2a499daa29191d21c1904144f0a2be8",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__steiner.pdf"
+  },
+  {
+   "path": "Strick/stern.pdf",
+   "asset": "Strick__stern.pdf",
+   "bytes": 489057,
+   "sha256": "223fcc51cdd49bf6d0c19f3de1a98df43e04eabc9cdd4a402b0df1985932438f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__stern.pdf"
+  },
+  {
+   "path": "Strick/stevin.pdf",
+   "asset": "Strick__stevin.pdf",
+   "bytes": 622750,
+   "sha256": "6ca5603c89f7e8ca7c1bcd260d6fa9fb496e0ad15ea66ea709651d4dbeeb8a61",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__stevin.pdf"
+  },
+  {
+   "path": "Strick/stieltjes.pdf",
+   "asset": "Strick__stieltjes.pdf",
+   "bytes": 511092,
+   "sha256": "897c2eb208383178b8d704ef32d7280354cc5d9ed385fbba21766501f6524976",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__stieltjes.pdf"
+  },
+  {
+   "path": "Strick/stifel.pdf",
+   "asset": "Strick__stifel.pdf",
+   "bytes": 832914,
+   "sha256": "e1263527a9e6101969deb02fed2e9769ce950685c2ca9fa2b9943c1427011b1d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__stifel.pdf"
+  },
+  {
+   "path": "Strick/stirling.pdf",
+   "asset": "Strick__stirling.pdf",
+   "bytes": 351197,
+   "sha256": "f5fc0863ab2bd187b1f607116c8515cacae26463c6611548b18febde2593d0a4",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__stirling.pdf"
+  },
+  {
+   "path": "Strick/sturm.pdf",
+   "asset": "Strick__sturm.pdf",
+   "bytes": 755938,
+   "sha256": "52c2b16972377d238a55f23b17c0aa6abbdaaed6d2b90e1b7fbb250499ac77c0",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__sturm.pdf"
+  },
+  {
+   "path": "Strick/sylvester.pdf",
+   "asset": "Strick__sylvester.pdf",
+   "bytes": 290905,
+   "sha256": "01009efeb1f6296f432165513797bad20c569ce39b9a9e8360c77be41f59193c",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__sylvester.pdf"
+  },
+  {
+   "path": "Strick/tartaglia.pdf",
+   "asset": "Strick__tartaglia.pdf",
+   "bytes": 340643,
+   "sha256": "0cc8cdb8365fbac4cd0fd6b8db9c19c406b564bfbd73131c6925f55d16fb768d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__tartaglia.pdf"
+  },
+  {
+   "path": "Strick/taylor.pdf",
+   "asset": "Strick__taylor.pdf",
+   "bytes": 502607,
+   "sha256": "9582ec5dd4fda8b8dea642b9c957619f5756a6f4c1d7da9c25d9c2de79a2abea",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__taylor.pdf"
+  },
+  {
+   "path": "Strick/thabit.pdf",
+   "asset": "Strick__thabit.pdf",
+   "bytes": 523063,
+   "sha256": "a57acda60b368672b01031fcfbfb7b3d644ffdcb7317132c44e8c61b2cdbbe2d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__thabit.pdf"
+  },
+  {
+   "path": "Strick/thales.pdf",
+   "asset": "Strick__thales.pdf",
+   "bytes": 338319,
+   "sha256": "17c72642da8a0cc6a427513e4a9b678e69a2147e92236437018d1b825e539434",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__thales.pdf"
+  },
+  {
+   "path": "Strick/toeplitz.pdf",
+   "asset": "Strick__toeplitz.pdf",
+   "bytes": 773545,
+   "sha256": "afc154b9a0c1d37cb06cf28a57efce1349095a68a59e1f8ad894d6b1acfa4333",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__toeplitz.pdf"
+  },
+  {
+   "path": "Strick/torricelli.pdf",
+   "asset": "Strick__torricelli.pdf",
+   "bytes": 891210,
+   "sha256": "c52ca1798eef3ae2c841cfa2166481af24213d5db87d8ba2f9c8da80baab430f",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__torricelli.pdf"
+  },
+  {
+   "path": "Strick/tschirnhaus.pdf",
+   "asset": "Strick__tschirnhaus.pdf",
+   "bytes": 1033875,
+   "sha256": "274066eb2b6f1011429d7efbbd4e1a9c88b8c43b0687c1dd8cb9ea842f859630",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__tschirnhaus.pdf"
+  },
+  {
+   "path": "Strick/turing.pdf",
+   "asset": "Strick__turing.pdf",
+   "bytes": 412731,
+   "sha256": "7a23ec3a1a9c350f59807c996d8bcce10512c8bc9d71ea184abe90033b52f84d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__turing.pdf"
+  },
+  {
+   "path": "Strick/ulam.pdf",
+   "asset": "Strick__ulam.pdf",
+   "bytes": 493237,
+   "sha256": "51ab6956107f73bef8f6d2fae92def53448fa3bf7bc36fd53c4986f9a3bd5e80",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__ulam.pdf"
+  },
+  {
+   "path": "Strick/vallee_poussin.pdf",
+   "asset": "Strick__vallee_poussin.pdf",
+   "bytes": 673831,
+   "sha256": "8ce08c6d5e20bfd0072ea205e1f6cc50cb588db37bf90bf86c4737f41403e232",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__vallee_poussin.pdf"
+  },
+  {
+   "path": "Strick/varignon.pdf",
+   "asset": "Strick__varignon.pdf",
+   "bytes": 773379,
+   "sha256": "b70616bb7a32f96445e801d8bc72d3409d1dac20621af69beefb7ac742708d74",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__varignon.pdf"
+  },
+  {
+   "path": "Strick/vega.pdf",
+   "asset": "Strick__vega.pdf",
+   "bytes": 469028,
+   "sha256": "28d9a98833aee767432abed45a195289f5eaf2326fa915ea11e7fc97e5e5ab4d",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__vega.pdf"
+  },
+  {
+   "path": "Strick/viete.pdf",
+   "asset": "Strick__viete.pdf",
+   "bytes": 982611,
+   "sha256": "c2cc367d6709592862555639ec563e2fcac49814349a715ac4bdbc49715d6f02",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__viete.pdf"
+  },
+  {
+   "path": "Strick/volterra.pdf",
+   "asset": "Strick__volterra.pdf",
+   "bytes": 298956,
+   "sha256": "69bc15f4d190ca7c78a0b7f4d66403405583c20f23d2f94edd47eb39473cc51a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__volterra.pdf"
+  },
+  {
+   "path": "Strick/von_neumann.pdf",
+   "asset": "Strick__von_neumann.pdf",
+   "bytes": 564067,
+   "sha256": "02dd89388c80269a2403562642cefb4d3916a65a242a26d2589af4c0636b586b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__von_neumann.pdf"
+  },
+  {
+   "path": "Strick/wallis.pdf",
+   "asset": "Strick__wallis.pdf",
+   "bytes": 479671,
+   "sha256": "e866bf2e43ebef82ba5b39dcc627f683c864cebca421ea299b6d8b6da018dd16",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__wallis.pdf"
+  },
+  {
+   "path": "Strick/weierstrass.pdf",
+   "asset": "Strick__weierstrass.pdf",
+   "bytes": 335897,
+   "sha256": "1977642590f735bbc4d5c09e41dee68de17b2f4c8d58df6b68652c2f4e1c3a99",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__weierstrass.pdf"
+  },
+  {
+   "path": "Strick/werner.pdf",
+   "asset": "Strick__werner.pdf",
+   "bytes": 1117245,
+   "sha256": "763baeded27d5dff7c30ac6f84198d2d3f764098b2731f8b644757ce98062e4b",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__werner.pdf"
+  },
+  {
+   "path": "Strick/weyl.pdf",
+   "asset": "Strick__weyl.pdf",
+   "bytes": 665700,
+   "sha256": "db2ee0cf668c847a4e93736d484c282153ca2ce0c0cbebda7fb49f2828f7e715",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__weyl.pdf"
+  },
+  {
+   "path": "Strick/wiener_norbert.pdf",
+   "asset": "Strick__wiener_norbert.pdf",
+   "bytes": 484324,
+   "sha256": "d65fd25a109929956efa5ca148975d8b7095875084067331820f7d45d3a7054a",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__wiener_norbert.pdf"
+  },
+  {
+   "path": "Strick/zermelo.pdf",
+   "asset": "Strick__zermelo.pdf",
+   "bytes": 701165,
+   "sha256": "d8ef0da5870a1d98ff258282a3cf049d692e37379ef7fa0303760bd858355af5",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__zermelo.pdf"
+  },
+  {
+   "path": "Strick/zhu_shijie.pdf",
+   "asset": "Strick__zhu_shijie.pdf",
+   "bytes": 464704,
+   "sha256": "dd82d4e3ee33e05898d5cc5972cf9a8b7271978d195c6d89708659ad9d1384c7",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__zhu_shijie.pdf"
+  },
+  {
+   "path": "Strick/zu_chongzhi.pdf",
+   "asset": "Strick__zu_chongzhi.pdf",
+   "bytes": 395231,
+   "sha256": "d0479bc3833013e2ae3ad8b23c7343a01c7499db7c7cc8d52f1099379cf8b838",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Strick__zu_chongzhi.pdf"
+  },
+  {
+   "path": "Tait/Bismarck_poem.pdf",
+   "asset": "Tait__Bismarck_poem.pdf",
+   "bytes": 70441,
+   "sha256": "87acc6659541a0d82a01505bb90f44cb3922b0c5969611f5f77ee08069bf8847",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Tait__Bismarck_poem.pdf"
+  },
+  {
+   "path": "Tait/Notebook.pdf",
+   "asset": "Tait__Notebook.pdf",
+   "bytes": 917713,
+   "sha256": "e7077f66fa9cace1169bfdaa0e71fd4d5fe4be6c59ccbe8313eade6fe96d01d1",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Tait__Notebook.pdf"
+  },
+  {
+   "path": "Tait/Probability.pdf",
+   "asset": "Tait__Probability.pdf",
+   "bytes": 7020981,
+   "sha256": "0116c9e62cceb863f20258db3a4e7ff3d696694e943a0b847638c2b72ebb2c83",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Tait__Probability.pdf"
+  },
+  {
+   "path": "Tait/Schoolbook.pdf",
+   "asset": "Tait__Schoolbook.pdf",
+   "bytes": 5215546,
+   "sha256": "153f9ad78dfe6684e90075fa327100a15f8e93aadb8083c49bf21bf585489f7e",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Tait__Schoolbook.pdf"
+  },
+  {
+   "path": "Tait/Terrot_lecture.pdf",
+   "asset": "Tait__Terrot_lecture.pdf",
+   "bytes": 861349,
+   "sha256": "687b1c15f7c0367677bae6ac8befa01886aaf2381534f93640fed42e92904c34",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Tait__Terrot_lecture.pdf"
+  },
+  {
+   "path": "Tait/Unseen_Universe_reviews.pdf",
+   "asset": "Tait__Unseen_Universe_reviews.pdf",
+   "bytes": 16336677,
+   "sha256": "481ef79884da9fffcf9d86b5a95cf391690701c3d2b6556ebc43315625ffc0b9",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Tait__Unseen_Universe_reviews.pdf"
+  },
+  {
+   "path": "Tait/Unseen_Universe_talk.pdf",
+   "asset": "Tait__Unseen_Universe_talk.pdf",
+   "bytes": 5018754,
+   "sha256": "1e152c51ba2b0f19772d1039b360d45e2ec5c1f683907ecac925e7bc54ab90df",
+   "url": "https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/Tait__Unseen_Universe_talk.pdf"
+  }
+ ]
+}

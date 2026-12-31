@@ -1,0 +1,16 @@
+{
+ "title": "Nome do Matematico",
+ "section": "Biographies",
+ "type": "biography",
+ "subtitle": "",
+ "body": [
+  "Primeiro paragrafo.",
+  "Segundo paragrafo."
+ ],
+ "links": [],
+ "images": [],
+ "categories": [
+  "Algebra",
+  "Americans"
+ ]
+}

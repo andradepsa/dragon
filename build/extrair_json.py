@@ -174,9 +174,19 @@ def item(z, section, typ, path, subtitle=""):
     # sem cortar References/Additional/Honours/Cross-references.
     paras = full_body(s, title)
     links, seen = [], set()
-    for href, txt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a\s*>', s, re.S):
+    # selos Miller 2026-12-31: <a href='grande'><img src='mini'></a> tem titulo
+    # vazio e era descartado; THIS LINK repetido tambem se perdia no dedup e
+    # desalinhava corpo x destino. Link so-imagem entra como "View image"
+    # (ou alt), THIS LINK entra TODA ocorrencia, na ordem do corpo.
+    for _q, _u, txt in re.findall(r"<a[^>]+href=(?:[\"']([^\"']+)[\"']|([^\s>]+))[^>]*>(.*?)</a\s*>", s, re.S):
+        href = html.unescape(_q or _u).strip()
         t = clean(txt)
-        if t and t.lower() != "show" and href not in seen and not href.startswith("#"):
+        if not t and re.search(r"<img\b", txt, re.I):
+            _alt = re.search(r"alt=(?:[\"']([^\"']*)[\"']|([^\s>]+))", txt, re.I)
+            t = clean(_alt.group(1) or _alt.group(2)) if _alt else ""
+            t = t or "View image"
+        if (t and t.lower() != "show" and not href.startswith(("#", "javascript:"))
+                and (t == "THIS LINK" or href not in seen)):
             seen.add(href); links.append({"title": t, "href": href})
     images = SAMPLE_IMAGES.get(path, [])
     if not subtitle:

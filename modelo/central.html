@@ -3979,17 +3979,24 @@ let DATA=null,view='all';
 const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k])=>!['Summary','Born','Died'].includes(k));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false;
  const seen=new Set(),links=[];
- for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||u.startsWith('http'))continue;
-  const t=(l.title||'').replace(/\s+/g,' ').trim();
+ for(const l of (it.links||[])){const t=(l.title||'').replace(/\s+/g,' ').trim();
+  if(t==='THIS LINK'||t==='View image')continue;
+  const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
   if(!t||t.length<4||t.length>60||/^\d+$/.test(t)||seen.has(t)||u==='central.html#'+(it.identifier||it.id))continue;
   seen.add(t);links.push([t,u]);}
  links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
+ const thisQueue=(it.links||[]).filter(l=>(l.title||'').trim()==='THIS LINK');let thisI=0;
  const linkify=txt=>{let h=esc(txt);for(const [t,u] of links){if(used.has(t))continue;const e=esc(t);
-   const r=linkFirst(h,e,u);if(r){h=r;used.add(t);}}return h;};
+   const r=linkFirst(h,e,u);if(r){h=r;used.add(t);}}
+  while(h.includes('THIS LINK')){const l=thisQueue[thisI++];
+   h=h.replace('THIS LINK',l?`<a href="${esc(resolveThisUrl(it,l))}">this link</a>`:'this link');}
+  return h;};
  const paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
  let sec='',out='',inRefs=false;
  for(const p of paras){
-  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);out+=`<h3>${esc(sec)}</h3>`;continue}
+  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^(\d{3,4})\b/);out+=`<h3${jm?` id="jump-${jm[1]}"`:''}>${esc(sec)}</h3>`;continue}
+  const jump=p.trim().match(/^(\d{3,4}),?$/); // Chronological: data na frente sem link (Paulo 2026-12-31)
+  if(jump&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){out+=`<p><a href="#jump-${jump[1]}">${jump[1]}</a>${p.trim().endsWith(',')?',':''}</p>`;continue}
   if(/^(Written by|Last Update)/.test(p)){if(inRefs){out+='</ol>';inRefs=false}out+=`<p class="byline">${esc(p)}</p>`;continue}
   if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
   if(/^https?:\/\/\S+$/.test(p.trim())){out+=`<p class="refurl"><a href="${esc(p.trim())}" rel="noopener">${esc(p.trim())}</a></p>`;continue}
@@ -3999,21 +4006,40 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
  return out}; // texto COMPLETO justificado, referencias em lista, links internos no texto
 let IDSET=new Set();
 const idOfPath=p=>'DH-'+p.replace(/\/index\.html?$/,'').replace(/\.html?$/,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
-function linkHref(it,l){const frag=(l.href||'').split('#')[1]||'';let lh=(l.href||'').split('#')[0];if(!lh)return '';if(lh.includes('@../'))lh='/'+lh.split('@../').pop();
- if(/^https?:\/\//.test(lh))return lh;
+function normHrefPath(it,lh){lh=String(lh||'').replace(/&#32;/g,' ').replace(/&#39;/g,"'").replace(/&amp;/g,'&').split('?')[0];
+ try{lh=decodeURIComponent(lh);}catch(e){}
  let p=lh.startsWith('/')?lh.slice(1):((it.source_path||'').split('/').slice(0,-1).join('/')+'/'+lh);
  const out=[];p.split('/').forEach(s=>{if(s==='..')out.pop();else if(s&&s!=='.')out.push(s)});
- const id=idOfPath(out.join('/'));if(!IDSET.has(id))return '';
- if(id==='DH-GLOSSARY'&&frag)return 'central.html#DH-GLOSSARY-'+frag.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
- return 'central.html#'+id;}
+ return out.join('/');}
+function linkHref(it,l){const raw=String(l.href||'').replace(/&amp;#39;/g,"'").replace(/&#39;/g,"'").replace(/&#32;/g,' ').replace(/&amp;/g,'&');const frag=raw.split('#')[1]||'';let lh=raw.split('#')[0].trim();
+ if(!lh)return frag?'central.html#'+(it._code||it.identifier||it.id):'';
+ if(lh.includes('@../'))lh='/'+lh.split('@../').pop();
+ if(/^(https?:\/\/|mailto:)/i.test(lh))return lh;
+ if(/^javascript:/i.test(lh))return '';
+ const path=normHrefPath(it,lh).replace(/\/+$/,'');
+ if(/\.pdf$/i.test(path))return 'https://github.com/andradepsa/dragon/releases/download/pdfs-historicos-v1/'+path.split('/').map(encodeURIComponent).join('__');
+ if(/\.(jpe?g|png|gif|webp|svg|txt)$/i.test(path))return path;
+ const base=idOfPath(path);
+ for(const id of [base,base+'-HTM',base+'-HTML',idOfPath(path+'/index.html')]){
+  if(!IDSET.has(id))continue;
+  if(id==='DH-GLOSSARY'&&frag)return 'central.html#DH-GLOSSARY-'+frag.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
+  return 'central.html#'+id;}
+ const hit=(typeof INDEX!=='undefined'?INDEX:[]).find(x=>x.src===path||x.src===path+'/index.html');
+ return hit?'central.html#'+(hit.code||hit.id):'';}
+function resolveThisUrl(it,l){const u=linkHref(it,l);if(u)return u;
+ const path=normHrefPath(it,(l.href||'').split('#')[0]).replace(/\/+$/,'');
+ return path||('central.html#'+(it._code||it.identifier||it.id));}
 const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),ls=[];
- for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||u.startsWith('http'))continue;
+ for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
   let t=(l.title||'').replace(/\s+/g,' ').trim().replace(/^(History Topics|Other|Biographies):\s*/,'');
-  if(!t||t.length>80||/^\d+$/.test(t)||t.startsWith('Ⓟ')||/View one larger|Previous changes/i.test(t))continue;
+  if(!t||t.length>80||/^\d+$/.test(t)||t.startsWith('Ⓟ')||t==='THIS LINK'||t==='View image'||/View one larger|Previous changes/i.test(t))continue;
   if(seen.has(u)||u==='central.html#'+(it.identifier||it.id))continue;seen.add(u);ls.push([t,u]);}
  return ls.length?`<div class="related"><h3>Related</h3><ul>${ls.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></div>`:''};
-const photo=it=>(it.images&&it.images[0])?`<img class="photo" src="${esc(it.images[0])}" alt="${esc(displayTitle(it))}" loading="lazy">`:'';
-const gallery=it=>(it.images||[]).length>1?`<div class="gallery">${it.images.slice(1).map(s=>`<img src="${esc(s)}" alt="${esc(it.title||it.id)}" loading="lazy">`).join('')}</div>`:'';
+const imgBig=it=>{const m={};for(const p of (it.image_links||[]))if(p.thumb&&p.href)m[p.thumb]=p.href;return m;};
+const imgTag=(it,s,cls)=>{const big=imgBig(it)[s];const img=`<img${cls?` class="${cls}"`:''} src="${esc(s)}" alt="${esc(displayTitle(it))}" loading="lazy">`;
+ return big?`<a href="${esc(big)}">${img}</a>`:img;};
+const photo=it=>(it.images&&it.images[0])?imgTag(it,it.images[0],'photo'):'';
+const gallery=it=>(it.images||[]).length>1?`<div class="gallery">${it.images.slice(1).map(s=>imgTag(it,s,'')).join('')}</div>`:'';
 const secPage={'Biographies':'biographies.html','HistTopics':'topics.html','Curves':'curves.html'};
 const head=it=>`<p class="crumb"><a href="index.html">Home</a> / ${secPage[it.section]?`<a href="${secPage[it.section]}">${esc(secName(it.section))}</a>`:`<a href="central.html?section=${encodeURIComponent(it.section)}">${esc(secName(it.section))}</a>`} / ${esc(displayTitle(it))}</p>`+photo(it)+`<h2>${esc(displayTitle(it))}</h2><p class="idline">Identifier: <code>${esc(it._code||it.identifier||it.id)}</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p class="pdfslot"></p>`+((it.meta&&(it.meta.Born||it.meta.Died))?`<p class="dates">${esc(it.meta.Born||'')}${it.meta.Born&&it.meta.Died?' — ':''}${esc(it.meta.Died||'')}</p>`:'')+(it.section==='OfTheDay'?`<p class="lead">Mathematicians of the Day</p>`:(((it.meta&&it.meta.Summary)||it.subtitle)?`<p class="lead">${esc((it.meta&&it.meta.Summary)||it.subtitle)}</p>`:''));
 const idFoot=it=>`<p class="idline">Identifier: <code>${esc(it._code||it.identifier||it.id)}</code> · ${(it.word_count||0).toLocaleString()} words</p>`;
@@ -4050,13 +4076,10 @@ const ofdBody=it=>{
  const cleanLinks=[];const seen=new Set();
  for(const l of (it.links||[])){const t=(l.title||'').trim();
   if(!t||t.startsWith('Ⓟ')||['Previous Day','Today','Whole Year','Next Day','THIS LINK'].includes(t))continue;
-  const u=linkHref(it,l);if(!u||u.startsWith('http')||seen.has(t))continue;seen.add(t);cleanLinks.push([t,u]);}
+  const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!u.includes('/releases/download/pdfs-historicos-v1/'))||seen.has(t))continue;seen.add(t);cleanLinks.push([t,u]);}
  cleanLinks.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
  const thisLinks=(it.links||[]).filter(l=>(l.title||'').trim()==='THIS LINK');let ofdTi=0;
- const thisUrl=l=>{const u=linkHref(it,l);if(u)return u;
-  const out=(l.href||'').startsWith('/')?[]:(it.source_path||'').split('/').slice(0,-1);
-  for(const seg of (l.href||'').split('/')){if(seg==='..')out.pop();else if(seg&&seg!=='.')out.push(seg);}
-  return out.join('/');};
+ const thisUrl=l=>resolveThisUrl(it,l);
  const linkify=txt=>{let ofdH=esc(txt);
   for(const [t,u] of cleanLinks){if(used.has(t))continue;const e=esc(t);
    const r=linkFirst(ofdH,e,u);if(r){ofdH=r;used.add(t);}}

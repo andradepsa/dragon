@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dragon History — New entry</title>
+<style>body{font-family:system-ui;max-width:720px;margin:24px auto;padding:0 16px;background:#fbfbf9;color:#16233f}label{display:block;margin:14px 0 4px;font-weight:600}input,select,textarea{width:100%;padding:10px;border:1px solid #e8e6df;border-radius:8px}button{background:#c47b12;color:#fff;border:0;padding:12px 20px;border-radius:8px;margin-top:16px;cursor:pointer}</style></head>
+<body><h1>New entry — Dragon History</h1><p>Fill the form. It downloads the JSON in the exact format; put the file in the <b>novos</b> folder and it enters the site automatically.</p>
+<label>Title *</label><input id="title">
+<label>Section</label><select id="section"><option>Biographies</option><option>HistTopics</option><option>Curves</option><option>Miller</option><option>Extras</option><option>Gaz</option><option>Societies</option><option>Honours</option><option>Chronology</option><option>Miscellaneous</option></select>
+<label>Type</label><select id="type"><option>biography</option><option>topic</option><option>curve</option><option>generic</option></select>
+<label>Categories (comma separated)</label><input id="categories" placeholder="Algebra, Americans">
+<label>Subtitle</label><input id="subtitle">
+<label>Text * (one paragraph per line)</label><textarea id="body" rows="12"></textarea>
+<button onclick="dl()">Download JSON</button><p id="msg"></p>
+<script>function dl(){const t=document.getElementById('title').value.trim(),b=document.getElementById('body').value.split(/\n+/).map(s=>s.trim()).filter(Boolean);
+if(!t||!b.length){document.getElementById('msg').textContent='Title and text are required.';return}
+const d={title:t,section:section.value,type:type.value,categories:categories.value.split(',').map(s=>s.trim()).filter(Boolean),subtitle:subtitle.value,body:b,links:[],images:[]};
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,1)],{type:'application/json'}));
+a.download=t.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.json';a.click();msg.textContent='JSON downloaded. Put it in the novos folder.'}</script></body></html>

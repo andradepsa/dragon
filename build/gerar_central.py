@@ -30,10 +30,10 @@ function openCategory(id){
  const label=slug.toLowerCase().replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
  const kw={AMERICANS:'american',AMERICAN:'american',ARABS:'arab',BABYLONIANS:'babylon',EGYPTIANS:'egypt',GREEKS:'greek',SCOTS:'scot','NUMBER-THEORY':'number','GEOMETRY-TOPOLOGY':'geometry',GROUP:'group'}[slug]||slug.toLowerCase().replace(/-/g,' ');
  isolate(true);const d=document.getElementById('detail');
- let items=INDEX.filter(x=>(x.title+' '+x.id).toLowerCase().includes(kw.split(' ')[0]));
- items.sort((a,b)=>(a.section==='HistTopics'?0:1)-(b.section==='HistTopics'?0:1)||a.title.localeCompare(b.title));
- if(!items.length)items=INDEX.filter(x=>x.section==='HistTopics');
- d.innerHTML='<p class="crumb"><a href="index.html">Home</a> / <a href="topics.html">History Topics</a> / '+esc(label)+'</p><h2>'+esc(label)+'</h2><p class="idline">Identifier: <code>'+esc(code)+'</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>'+items.length.toLocaleString()+' pages</p><ul class="cols">'+items.slice(0,500).map(x=>'<li><a href="central.html#'+esc(x.code||x.id)+'">'+esc(displayTitle(x))+'</a></li>').join('')+'</ul>';
+ let catItems=INDEX.filter(x=>(x.title+' '+x.id).toLowerCase().includes(kw.split(' ')[0]));
+ catItems.sort((a,b)=>(a.section==='HistTopics'?0:1)-(b.section==='HistTopics'?0:1)||a.title.localeCompare(b.title));
+ if(!catItems.length)catItems=INDEX.filter(x=>x.section==='HistTopics');
+ d.innerHTML='<p class="crumb"><a href="index.html">Home</a> / <a href="topics.html">History Topics</a> / '+esc(label)+'</p><h2>'+esc(label)+'</h2><p class="idline">Identifier: <code>'+esc(code)+'</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>'+catItems.length.toLocaleString()+' pages</p><ul class="cols">'+catItems.slice(0,500).map(x=>'<li><a href="central.html#'+esc(x.code||x.id)+'">'+esc(displayTitle(x))+'</a></li>').join('')+'</ul>';
  document.title=label+' — Dragon History';history.replaceState(null,'','#'+encodeURIComponent(code||id));window.scrollTo({top:0});
 }
 async function openItem(id){
@@ -100,6 +100,8 @@ assert s.count("let view=")==1, s.count("let view=")
 for _bad in ('id="tabs"','function tabs','class="badge"','One central page','id="hero"'):
     assert _bad not in s, _bad
 assert 'id="sectitle"' in s and "Search Dragon History" in s
+for _must in ("resolveThisUrl","thisQueue","image_links","imgTag","#jump-"):
+    assert _must in s, ("THIS LINK/selos",_must)
 # OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido
 for _must in ("const ofdBody=it=>","Mathematicians of the Day","class=\"daylist\"","posterlink","DH-OFTHEDAY-TODAY"):
     assert _must in s, _must

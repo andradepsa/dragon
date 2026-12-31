@@ -2,7 +2,10 @@
 """Dragon History producao completa local (Paulo 2026-12-31: terminar tudo, depois subir).
 Extrai TODAS paginas HTML do ZIP para JSON texto completo + fotos + identificador,
 manifesto, indice leve e volumes locais prontos. Nao sobe nada."""
-import zipfile, re, json, collections, pathlib, shutil, posixpath, hashlib, time
+import zipfile, re, json, collections, pathlib, shutil, posixpath, hashlib, time, sys
+# robusto: roda da raiz (workflow copia p/ .) ou de build/; acha modulos irmaos
+for _d in (pathlib.Path(__file__).parent, pathlib.Path.cwd()/"build", pathlib.Path.cwd()):
+    if str(_d) not in sys.path: sys.path.insert(0,str(_d))
 import extrair_json as E
 
 BASE = pathlib.Path.cwd()
@@ -57,7 +60,7 @@ def main():
             from identificador import code_for_alias as _code
             indice.append({"id":it["identifier"],"code":_code(it["identifier"]),"title":it["title"],"section":it["section"],
                            "type":it["type"],"chunk":f"dados/{name}","words":it["word_count"],
-                           "images":len(it["images"])})
+                           "images":len(it["images"]),"src":it["source_path"]})
         cur,cur_bytes=[],0
 
     for n,path in enumerate(html_paths,1):
@@ -70,15 +73,28 @@ def main():
             it=E.item(z,section,TYPE.get(section,"generic"),path)
             s=E.main_html(z,path)
             imgs=[]
-            for src in re.findall(r'<img[^>]+src="([^"]+)"',s,re.I):
-                r=resolve(path,src)
+            for _q,_u in re.findall(r"<img[^>]+src=(?:[\"']([^\"']+)[\"']|([^\s>]+))",s,re.I):
+                r=resolve(path,_q or _u)
                 if r and r in names and r not in SKIP_FILES and r not in imgs:
                     imgs.append(r); image_files.add(r)
             it["images"]=imgs
+            # selos: miniatura clicavel p/ imagem grande (aspas simples no original)
+            image_links=[]
+            for _hq,_hu,_sq,_su in re.findall(
+                    r"<a[^>]+href=(?:[\"']([^\"']+)[\"']|([^\s>]+))[^>]*>\s*<img[^>]+src=(?:[\"']([^\"']+)[\"']|([^\s>]+))",
+                    s,re.I):
+                thumb=resolve(path,_sq or _su); big=resolve(path,_hq or _hu)
+                if thumb and big and thumb in names and big in names:
+                    if thumb not in imgs: imgs.append(thumb); image_files.add(thumb)
+                    image_files.add(big)
+                    pair={"thumb":thumb,"href":big}
+                    if pair not in image_links: image_links.append(pair)
+            it["image_links"]=image_links
             # links: sem resquicio fonte; externo da fonte vira caminho interno se der
             links=[]
             for l in it["links"]:
-                href=l["href"]
+                import html as _html
+                href=_html.unescape(l["href"]).strip()
                 m=re.search(r'mathshistory\.st-andrews\.ac\.uk/(.+)',href)
                 if m: href="/"+m.group(1)
                 if "st-andrews" in href: continue
@@ -110,6 +126,7 @@ def main():
         vol_bytes+=size; vol_files+=1
     # modelo (paginas principais+central) na raiz do vol-01
     for f in sorted((BASE/"modelo").glob("*.html")):
+        if f.name=="cadastro.html": continue  # telinha vive em cadastro/, nao na raiz
         account(f.stat().st_size); shutil.copy2(f,vol_dir()/f.name)
     for c in chunks_meta:
         src=OUT/c["file"]; account(src.stat().st_size)

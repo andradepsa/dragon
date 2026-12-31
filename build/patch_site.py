@@ -7,13 +7,17 @@ BASE = pathlib.Path.cwd()
 site = BASE / "_site"
 assert (site / "index.html").exists(), "_site nao encontrado"
 for f in sorted((BASE / "modelo").glob("*.html")):
-    if f.name == "central.html":
+    if f.name in ("central.html", "cadastro.html"):
         continue
     shutil.copy2(f, site / f.name)
 (BASE / "producao/volumes/vol-01").mkdir(parents=True, exist_ok=True)
 subprocess.run([sys.executable, "build/gerar_central.py"], check=True)
 shutil.copy2(BASE / "producao/central.html", site / "central.html")
 shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
+(site / "cadastro.html").unlink(missing_ok=True)
+_cad = BASE / "cadastro/index.html"
+if _cad.exists():
+    (site / "cadastro").mkdir(exist_ok=True); shutil.copy2(_cad, site / "cadastro/index.html")
 # identificador correto padrao dgfly em TODAS as 22.216 (Paulo 2026-12-31):
 # Dragonfly-<12> no indice; DH-... fica so apelido interno/busca
 sys.path.insert(0, str(BASE / "build"))
@@ -177,3 +181,11 @@ assert central.count('class="idlink"')>=2 and "attachButton" in central and (sit
 for _f in sorted(site.glob("*.html")):
     assert 'class="idlink"><a href="https://dgfly.pages.dev/">' in _f.read_text(encoding="utf-8"), (_f.name,"link abaixo identificador")
 print(json.dumps({"categories_pdf_link": True}))
+# THIS LINK + selos Miller 2026-12-31: fila na ordem, destino externo/interno/
+# arquivo, miniatura clicavel; sem isso volta texto morto/selo sem imagem
+for _must in ("resolveThisUrl","thisQueue","image_links","imgTag","t==='THIS LINK'"):
+    assert _must in central, ("THIS LINK/selos",_must)
+print(json.dumps({"this_link_selos": True}))
+
+assert "pdfs-historicos-v1" in central, "PDF historico sem Release"
+print(json.dumps({"pdf_release_link": True}))

@@ -4,7 +4,8 @@ Inclui paginas, central, indice, manifesto, todos os JSON e todos os
 arquivos nao-PDF dos volumes (fotos etc.). PDFs (672 MB) ficam para o
 volume seguinte: somados passariam do limite de 1 GB do Pages."""
 import pathlib, shutil, json, sys
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
+for _d in (pathlib.Path(__file__).parent, pathlib.Path.cwd()/"build", pathlib.Path.cwd()):
+    if str(_d) not in sys.path: sys.path.insert(0, str(_d))
 from contador import gerar as gerar_contador, etapa
 BASE = pathlib.Path.cwd()
 site = BASE / "_site"
@@ -17,6 +18,7 @@ for vol in sorted((BASE / "producao/volumes").glob("vol-*")):
         if not p.is_file():
             continue
         rel = p.relative_to(vol)
+        if str(rel)=="cadastro.html": continue  # telinha: cadastro/index.html
         if p.suffix.lower() == ".pdf":
             pdfs += 1; pdf_bytes += p.stat().st_size
             continue
@@ -29,6 +31,12 @@ for vol in sorted((BASE / "producao/volumes").glob("vol-*")):
         total += p.stat().st_size
 # central de producao (gerar_central) por cima da do modelo
 shutil.copy2(BASE / "producao/central.html", site / "central.html")
+# telinha de cadastro na pastinha propria (Paulo: facil de achar)
+_cad=BASE/"cadastro/index.html"
+if _cad.exists():
+    (site/"cadastro").mkdir(exist_ok=True); shutil.copy2(_cad,site/"cadastro/index.html")
+# botao Download PDF: sem isto attachButton quebra no build completo
+shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
 # contador: quanto subiu / quanto falta (contador.html + contador.json)
 man={}
 try: man=json.loads((site/"manifesto.json").read_text(encoding="utf-8")).get("totals",{})
@@ -43,3 +51,8 @@ assert (site / "index.html").exists() and (site / "central.html").exists()
 from identificador import annotate_indice as _ann
 assert _ann(site / "indice.json") == 22216
 assert "Dragonfly-yNVBB9TYVoQF" in (site / "index.html").read_text(encoding="utf-8")
+
+# verificacao pre-publicacao no build completo tambem (Paulo: so sobe aprovado):
+# patch_site aplica modelo atual + todas as travas anti-regressao sobre _site
+import subprocess as _sp
+_sp.run([sys.executable, "build/patch_site.py"], check=True)
