@@ -89,7 +89,7 @@ def gerar(site_dir, dados):
 <body data-dragon-history-id="DH-CONTADOR">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
-<nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="on" aria-current="page" href="contador.html">Upload counter</a><a class="" href="sitemap.html">Site Map</a></nav></header>
+<nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="sitemap.html">Site Map</a></nav></header>
 <main>
 <div class="crumb"><a href="index.html">Home</a> › Upload counter</div>
 <section class="pagehead"><h2>Upload counter</h2>

@@ -37,12 +37,6 @@ gerar_contador(site, {"files": n+2, "bytes": total, "pdfs_missing": pdfs,
   "pdf_bytes_missing": pdf_bytes, "items": man.get("items",22216),
   "words": man.get("words",15053327), "image_refs": man.get("image_refs",30382),
   "unique_images": man.get("unique_image_files",16464)})
-for nome in ("index.html","central.html"):
-    f=site/nome; t=f.read_text(encoding="utf-8")
-    if "contador.html" not in t:
-        f.write_text(t.replace("</footer>",' <a href="contador.html">Upload counter</a></footer>',1)
-                     if "</footer>" in t else t.replace("</body>",'<p><a href="contador.html">Upload counter</a></p></body>',1),
-                     encoding="utf-8")
 etapa(4,7,"Build site + counter",n,n+pdfs,"files")
 print(json.dumps({"files": n, "bytes": total, "pdfs_deferred": pdfs, "pdf_bytes_deferred": pdf_bytes}))
 assert (site / "index.html").exists() and (site / "central.html").exists()

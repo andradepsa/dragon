@@ -28,13 +28,6 @@ gerar_contador(site, {"files": len(files) + 2,
                       "words": man.get("words", 15053327),
                       "image_refs": man.get("image_refs", 30382),
                       "unique_images": man.get("unique_image_files", 16464)})
-for nome in ("index.html","biographies.html","biography.html","topics.html","curves.html","search.html","central.html","sitemap.html"):
-    f = site / nome; t = f.read_text(encoding="utf-8")
-    if "contador.html" not in t:
-        f.write_text(t.replace("</footer>", ' <a href="contador.html">Upload counter</a></footer>', 1)
-                     if "</footer>" in t else
-                     t.replace("</body>", '<p><a href="contador.html">Upload counter</a></p></body>', 1),
-                     encoding="utf-8")
 # prova minima: letras linkadas + central le letra
 for nome in ("biographies.html",):
     t = (site / nome).read_text(encoding="utf-8")
@@ -76,15 +69,15 @@ for _f in sorted(site.glob("*.html")):
         assert _bad not in _t, (_f.name,_bad)
     assert _t.count("<nav")<=1, (_f.name,"nav duplicada")
 assert "Search Dragon History" in central and "let view=PARAMS.get('section')||''" in central
-# menu topo exato (Paulo): Home Biographies History Topics Curves Upload counter Site Map (sem Search)
+# menu topo exato (Paulo 2026-12-31): Home Biographies History Topics Curves Site Map (sem Search, sem Upload counter)
 for _f in sorted(site.glob("*.html")):
     _t=_f.read_text(encoding="utf-8")
-    for _l in ("Home","Biographies","History Topics","Curves","Upload counter","Site Map"):
+    for _l in ("Home","Biographies","History Topics","Curves","Site Map"):
         assert f">{_l}</a>" in _t, (_f.name,_l)
 # menu superior sem Search (Paulo 2026-12-31)
 for _f in sorted(site.glob("*.html")):
     for _nav in _re.findall(r"<nav[^>]*>.*?</nav>",_f.read_text(encoding="utf-8"),_re.S):
-        assert ">Search</a>" not in _nav, (_f.name,"Search no menu")
+        assert ">Search</a>" not in _nav and ">Upload counter</a>" not in _nav, (_f.name,"Search/Upload counter no menu")
 _sm=(site/"sitemap.html").read_text(encoding="utf-8")
 assert _sm.count("central.html?section=")==37 and "DH-SITEMAP" in _sm
 assert "text-align:justify" in central and "const linkify=" in central
@@ -95,7 +88,7 @@ _css={_re.search(r"<style>(.*?)</style>",(site/_n).read_text(encoding="utf-8"),_
 assert len(_css)==1, "CSS das paginas principais divergiu"
 for _n in _main+("contador.html",):
     _t=(site/_n).read_text(encoding="utf-8")
-    assert _t.count('aria-current="page"')==(0 if _n=="search.html" else 1), (_n,"aria-current")
+    assert _t.count('aria-current="page"')==(0 if _n in ("search.html","contador.html") else 1), (_n,"aria-current")
     assert "<header>" in _t and "<main>" in _t and "<footer>" in _t, (_n,"estrutura")
     assert "@media(max-width:760px)" in _t and "a:focus-visible" in _t, (_n,"responsivo/foco")
 _cont=(site/"contador.html").read_text(encoding="utf-8")
