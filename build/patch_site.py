@@ -83,6 +83,14 @@ assert _sm.count("central.html?section=")==37 and "DH-SITEMAP" in _sm
 # Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so endereco facil
 for _f in sorted(site.glob("*.html")):
     assert "https://andradepsa.github.io/dragon/" in _f.read_text(encoding="utf-8") and "https://fly10.pages.dev/" in _f.read_text(encoding="utf-8"), (_f.name,"Dragon History oficial/facil fora do rodape")
+
+# rodape limpo/organizado 2026-12-31 (Paulo: feio, organizar): links curtos
+# com nome, sem URL longa escrita, fly10 so endereco facil discreto
+for _f in sorted(site.glob("*.html")):
+    _t=_f.read_text(encoding="utf-8")
+    assert 'class="foot-brand"' in _t and 'class="foot-links"' in _t and 'class="foot-easy"' in _t, (_f.name,"rodape limpo")
+    assert ">0009-0007-6299-2008</a>" not in _t and "Dragon History: andradepsa" not in _t, (_f.name,"URL longa no rodape")
+    assert _t.count("<nav")<=1, (_f.name,"nav duplicada rodape")
 assert "text-align:justify" in central and "const linkify=" in central
 # formatacao paginas principais 2026-12-31: CSS unico, menu em abas igual,
 # contador no mesmo padrao (header/nav/main/footer), responsivo, foco visivel
@@ -95,7 +103,7 @@ for _n in _main+("contador.html",):
     assert "<header>" in _t and "<main>" in _t and "<footer>" in _t, (_n,"estrutura")
     assert "@media(max-width:760px)" in _t and "a:focus-visible" in _t, (_n,"responsivo/foco")
 _cont=(site/"contador.html").read_text(encoding="utf-8")
-assert 'class="tablewrap"' in _cont and "Dragon History ID:" not in _cont
+assert 'class="tablewrap"' in _cont and "Page ID: DH-CONTADOR" in _cont
 assert "nav a{color:#fff;padding:11px 16px" in central and "ul.cols{columns:2" in central
 assert 'class="portrait-img"' in (site/"biography.html").read_text(encoding="utf-8")
 assert "on african mathematics" not in (site/"topics.html").read_text(encoding="utf-8")
@@ -127,3 +135,17 @@ assert "t.startsWith('Ⓟ')" in central and "it.section==='OfTheDay')return ''" 
 for _must in ("function glossaryBody(it)","function initGlossary(anchor)",'class="glossnav"','id="glossq"',"DH-GLOSSARY-'","content-visibility:auto"):
     assert _must in central, ("Glossary",_must)
 assert "it.section==='Glossary'" in central
+
+# identificador visivel em cada pagina + busca por identificador na home
+for _f in sorted(site.glob("*.html")):
+    assert 'class="foot-id">Page ID: DH-' in _f.read_text(encoding="utf-8"), (_f.name,"Page ID visivel")
+assert 'id="idsearch"' in _home and 'id="idq"' in _home and "DH-BIOGRAPHIES-EULER" in _home and "Identifier not found" in _home
+assert central.count("Dragon History ID:")>=2  # titulo do item + fim do item
+
+# rodape-fonte unico: toda pagina com rodape igual a build/rodape.py
+sys.path.insert(0, str(BASE / "build"))
+from rodape import rodape as _rodape_unico
+for _f in sorted(site.glob("*.html")):
+    _t=_f.read_text(encoding="utf-8")
+    _dh=_re.search(r'Page ID: (DH-[A-Z0-9-]+)',_t).group(1)
+    assert _rodape_unico(_dh) in _t, (_f.name,"rodape fora da fonte unica")

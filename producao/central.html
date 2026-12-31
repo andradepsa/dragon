@@ -37,7 +37,7 @@ table{width:100%;border-collapse:collapse;background:#fff;font:15px Arial}th,td{
 #detail .crumb,#detail .dates,#detail .idline{text-align:left}
 #detail h2{color:var(--navy);margin:.2em 0}.meta{background:var(--soft);border:1px solid var(--goldline);border-radius:10px;padding:12px 16px;font:15px Arial;line-height:1.65;margin:0 0 18px;max-width:640px}
 #status{font:14px Arial;color:var(--mut);margin-top:10px}
-footer{background:var(--navy);color:#fbe8c4;padding:28px 5vw;font:14px Arial;line-height:1.7}footer a{color:var(--gold)}
+footer{background:linear-gradient(180deg,#16233f,#0b0e17);color:#e8e6df;padding:36px 5vw 30px;font:14px Arial;line-height:1.6;text-align:center}.foot-brand{color:#fff;font-size:18px;letter-spacing:.2px}.foot-brand b{color:#fbe8c4}.foot-sub{margin-top:4px;color:#b9c2d0;font-size:13px}.foot-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px auto 12px;max-width:920px}.foot-links a{color:#fbe8c4;text-decoration:none;border:1px solid rgba(232,200,143,.5);border-radius:999px;padding:6px 15px;transition:background .15s,color .15s}.foot-links a:hover,.foot-links a:focus-visible{background:#c47b12;color:#fff;border-color:#c47b12}.foot-id{font-size:12px;color:#93a1b5;font-family:monospace;margin-top:2px}.foot-easy{font-size:12.5px;color:#93a1b5}.foot-easy a{color:#e8c88f;text-decoration:none}.foot-easy a:hover{text-decoration:underline}.foot-credit{max-width:920px;margin:14px auto 0;font-size:12px;color:#8a97ab}.foot-credit a{color:#c9a45c}@media(max-width:760px){footer{padding:30px 18px 26px}.foot-links{gap:7px}.foot-links a{padding:6px 12px}}
 
 img{max-width:100%;height:auto}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--goldline);outline-offset:2px}
@@ -80,12 +80,12 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 <div id="detail" hidden></div>
 </main>
 <footer>
-<strong style="color:#fff">Dragon History</strong> — History of Mathematics, part of the Dragonfly project<br>
-ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> ·
-<a href="https://andradepsa.github.io/MATEMATICO10/">Matematico 10</a> ·
-<a href="https://andradepsa.github.io/fly/stats.html">Dragonfly Statistics</a> ·
-<a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Lattes</a> · <a href="https://andradepsa.github.io/dragon/">Dragon History</a> (easy address: <a href="https://fly10.pages.dev/">fly10.pages.dev</a>)<br>
-<span style="opacity:.75">Source text adapted from the MacTutor History of Mathematics Archive (J. J. O'Connor &amp; E. F. Robertson), licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images and Extras pages may carry separate rights.</span>
+<div class="foot-brand"><b>Dragon History</b> · History of Mathematics</div>
+<div class="foot-sub">Part of the Dragonfly project · Paulo Sérgio de Andrade</div>
+<div class="foot-links"><a href="https://orcid.org/0009-0007-6299-2008">ORCID</a><a href="https://andradepsa.github.io/MATEMATICO10/">Matemático 10</a><a href="https://andradepsa.github.io/fly/stats.html">Dragonfly Statistics</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Lattes</a><a href="https://andradepsa.github.io/dragon/">Dragon History</a></div>
+<div class="foot-id">Page ID: DH-CENTRAL</div>
+<div class="foot-easy">Easy address: <a href="https://fly10.pages.dev/">fly10.pages.dev</a></div>
+<p class="foot-credit">Source text adapted from the MacTutor History of Mathematics Archive (J. J. O'Connor &amp; E. F. Robertson), licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images and Extras pages may carry separate rights.</p>
 </footer>
 
 <script>
@@ -134,7 +134,7 @@ const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),l
 const photo=it=>(it.images&&it.images[0])?`<img class="photo" src="${esc(it.images[0])}" alt="${esc(displayTitle(it))}" loading="lazy">`:'';
 const gallery=it=>(it.images||[]).length>1?`<div class="gallery">${it.images.slice(1).map(s=>`<img src="${esc(s)}" alt="${esc(it.title||it.id)}" loading="lazy">`).join('')}</div>`:'';
 const secPage={'Biographies':'biographies.html','HistTopics':'topics.html','Curves':'curves.html'};
-const head=it=>`<p class="crumb"><a href="index.html">Home</a> / ${secPage[it.section]?`<a href="${secPage[it.section]}">${esc(secName(it.section))}</a>`:`<a href="central.html?section=${encodeURIComponent(it.section)}">${esc(secName(it.section))}</a>`} / ${esc(displayTitle(it))}</p>`+photo(it)+`<h2>${esc(displayTitle(it))}</h2>`+((it.meta&&(it.meta.Born||it.meta.Died))?`<p class="dates">${esc(it.meta.Born||'')}${it.meta.Born&&it.meta.Died?' — ':''}${esc(it.meta.Died||'')}</p>`:'')+(it.section==='OfTheDay'?`<p class="lead">Mathematicians of the Day</p>`:(((it.meta&&it.meta.Summary)||it.subtitle)?`<p class="lead">${esc((it.meta&&it.meta.Summary)||it.subtitle)}</p>`:''));
+const head=it=>`<p class="crumb"><a href="index.html">Home</a> / ${secPage[it.section]?`<a href="${secPage[it.section]}">${esc(secName(it.section))}</a>`:`<a href="central.html?section=${encodeURIComponent(it.section)}">${esc(secName(it.section))}</a>`} / ${esc(displayTitle(it))}</p>`+photo(it)+`<h2>${esc(displayTitle(it))}</h2><p class="idline">Dragon History ID: <code>${esc(it.identifier||it.id)}</code></p>`+((it.meta&&(it.meta.Born||it.meta.Died))?`<p class="dates">${esc(it.meta.Born||'')}${it.meta.Born&&it.meta.Died?' — ':''}${esc(it.meta.Died||'')}</p>`:'')+(it.section==='OfTheDay'?`<p class="lead">Mathematicians of the Day</p>`:(((it.meta&&it.meta.Summary)||it.subtitle)?`<p class="lead">${esc((it.meta&&it.meta.Summary)||it.subtitle)}</p>`:''));
 const idFoot=it=>`<p class="idline">Dragon History ID: <code>${esc(it.identifier||it.id)}</code> · ${(it.word_count||0).toLocaleString()} words</p>`;
 
 // Mathematicians of the Day (OfTheDay) limpo 2026-12-31: titulo era slug

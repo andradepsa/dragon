@@ -79,6 +79,8 @@ def gerar(site_dir, dados):
             if _m:
                 _css = _m.group(1); break
     assert _css, "CSS do modelo nao encontrado p/ contador"
+    from rodape import rodape as _rodape
+    rodape_html = _rodape('DH-CONTADOR')
     pagina = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Upload counter — Dragon History | Dragonfly</title>
@@ -103,9 +105,7 @@ deferred to the next volume (Pages 1 GB limit). Missing pages: {fmt(c['missing']
 <p>During an upload, live progress is in the GitHub Actions log and step summary;
 this page shows the final count of the published site. Data: <a href="contador.json">contador.json</a></p>
 </main>
-<footer><strong style="color:#fff">Dragon History</strong> — History of Mathematics, part of the Dragonfly project<br>
-ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · <a href="https://andradepsa.github.io/MATEMATICO10/">Matematico 10</a> · <a href="https://andradepsa.github.io/fly/stats.html">Dragonfly Statistics</a> · <a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Lattes</a> · <a href="https://andradepsa.github.io/dragon/">Dragon History</a> (easy address: <a href="https://fly10.pages.dev/">fly10.pages.dev</a>)<br>
-<span style="opacity:.75">Source text adapted from the MacTutor History of Mathematics Archive (J. J. O'Connor &amp; E. F. Robertson), licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images and Extras pages may carry separate rights.</span></footer>
+{rodape_html}
 </body></html>"""
     (site / "contador.html").write_text(pagina, encoding="utf-8")
     print(f"[contador] site: {fmt(files)} arquivos, {fmt(items)}/{fmt(TOTAL_ITEMS)} paginas "
