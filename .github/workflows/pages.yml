@@ -1,0 +1,40 @@
+name: Dragon History - build and deploy Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download source ZIP (public Archive.org upload)
+        run: |
+          curl -L --fail --retry 3 -o "MacTutor 2025.zip" \
+            "https://archive.org/download/mac-tutor-2025/MacTutor%202025.zip"
+          echo "091f62615c476ed8491b370f79458f8923b4f6cc51cc49083b252e2932edbc21  MacTutor 2025.zip" | sha256sum -c -
+      - name: Extract full text to JSON (one central page for all JSON)
+        run: |
+          cp build/extrair_json.py build/producao.py build/gerar_central.py build/montar_site.py .
+          python3 producao.py
+          python3 gerar_central.py
+          python3 montar_site.py
+          du -sh _site; find _site -type f | wc -l
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
