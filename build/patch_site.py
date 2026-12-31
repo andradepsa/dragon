@@ -39,6 +39,20 @@ for nome in ("index.html", "central.html"):
 for nome in ("index.html", "biographies.html"):
     t = (site / nome).read_text(encoding="utf-8")
     assert t.count("data-letter=") == 26 and 'id="letter-list"' in t, nome
-assert "URLSearchParams" in (site / "central.html").read_text(encoding="utf-8")
+central = (site / "central.html").read_text(encoding="utf-8")
+assert "URLSearchParams" in central
+# trava anti-regressao 2026-12-31: JS com declaracao duplicada morre inteiro
+# (central travada em "Loading index..."). Nunca publicar script invalido.
+import re as _re, subprocess as _sp, tempfile as _tf
+for _f in sorted(site.glob("*.html")):
+    for _js in _re.findall(r"<script>(.*?)</script>", _f.read_text(encoding="utf-8"), _re.S):
+        _decls = _re.findall(r"\blet\s+([A-Za-z_$][\w$]*)", _js)
+        assert len(_decls) == len(set(_decls)), (_f.name, "let duplicado", _decls)
+        with _tf.NamedTemporaryFile("w", suffix=".js", delete=False) as _t:
+            _t.write(_js); _tmp = _t.name
+        _r = _sp.run(["node", "--check", _tmp], capture_output=True, text=True)
+        if _r.returncode != 0 and "node" not in _r.stderr.lower()[:20]:
+            raise AssertionError((_f.name, _r.stderr[:400]))
+assert central.count("let view=") == 1 and "view='all'" not in central
 assert (site / "contador.html").exists()
 print(json.dumps({"patched": True, "files": len(files) + 2}))

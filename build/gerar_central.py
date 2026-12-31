@@ -23,11 +23,15 @@ async function chunkItems(file){
  return cache[file];
 }
 async function openItem(id){
- const ix=INDEX.find(x=>x.id===id);if(!ix)return;
- const d=document.getElementById('detail');d.hidden=false;d.innerHTML='<p>Loading full text…</p>';
- const items=await chunkItems(ix.chunk);
- const it=items.find(x=>x.identifier===id||x.id===id);
- d.innerHTML=it?renderItem(it):'<p>Not found.</p>';
+ const d=document.getElementById('detail');d.hidden=false;
+ const ix=INDEX.find(x=>x.id===id);
+ if(!ix){d.innerHTML='<p>Not found: '+esc(id)+'</p>';return;}
+ d.innerHTML='<p>Loading full text…</p>';
+ try{
+  const items=await chunkItems(ix.chunk);
+  const it=items.find(x=>x.identifier===id||x.id===id);
+  d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';
+ }catch(e){d.innerHTML='<p>Could not load '+esc(ix.chunk)+' — <a href="#" onclick="location.reload();return false">retry</a></p>';return;}
  history.replaceState(null,'','#'+encodeURIComponent(id));
  d.scrollIntoView({behavior:'smooth'});
 }
@@ -49,7 +53,9 @@ function tabs(){
  nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.view;letter='';tabs();show();});
 }
 async function load(){
- const r=await fetch('indice.json');INDEX=(await r.json()).items;
+ try{
+ const r=await fetch('indice.json');if(!r.ok)throw new Error('indice.json '+r.status);
+ INDEX=(await r.json()).items;
  document.getElementById('status').textContent=
   `${INDEX.length.toLocaleString()} pages, ${INDEX.reduce((a,i)=>a+(i.words||0),0).toLocaleString()} words, full text with photos and identifier on every page.`;
  if(!INDEX.some(i=>i.section===view))view='Biographies';
@@ -57,7 +63,9 @@ async function load(){
  tabs();show();
  const h=decodeURIComponent(location.hash.slice(1));
  if(h)openItem(h.toUpperCase());
+ }catch(e){document.getElementById('status').innerHTML='Could not load the index — <a href="#" onclick="location.reload();return false">retry</a>';}
 }
+addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&INDEX.length)openItem(h.toUpperCase());});
 document.getElementById('q').addEventListener('input',show);
 load();
 '''
