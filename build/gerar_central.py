@@ -62,6 +62,10 @@ document.getElementById('q').addEventListener('input',show);
 load();
 '''
 s=re.sub(r"\nfunction show\(\).*?\nload\(\);\n", "\n"+new_js, s, flags=re.S)
+# regressao 2026-12-31: 'let view' duplicado (modelo + new_js) = SyntaxError,
+# script inteiro morre e a central fica em "Loading index…" para sempre.
+s=s.replace("let DATA=null,view='all';","let DATA=null;")
+assert s.count("let view=")==1, s.count("let view=")
 out=BASE/"producao/central.html"; out.write_text(s,encoding="utf-8")
 shutil.copy2(out,BASE/"producao/volumes/vol-01/central.html")
 print(out,out.stat().st_size)
