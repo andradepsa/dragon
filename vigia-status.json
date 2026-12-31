@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-31T21:18:20.251129+00:00",
+ "quando": "2026-12-31T22:09:41.650781+00:00",
  "vigia_mactutor": "ok",
  "ok": true,
  "itens": 22216,
@@ -66,5 +66,7 @@
   "secoes": 41
  },
  "problemas": [],
- "avisos": []
+ "avisos": [
+  "src faltando em 22216 itens"
+ ]
 }
