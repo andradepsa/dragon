@@ -69,9 +69,10 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 .glossentry h3{margin:18px 0 6px;border-bottom:0;padding-bottom:0}
 .glossentry.hl{background:var(--soft);border-radius:10px;padding-left:12px;padding-right:12px}
 .glossletter>h3{font-size:26px}
-.top-id{color:#4c5a6e;font-size:13px;margin:6px auto 14px}.top-id code{font-family:monospace;color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:999px;padding:2px 10px}</style></head><body data-dragon-history-id="Dragonfly-4oGbexGM5Mo7">
+.top-id{color:#4c5a6e;font-size:13px;margin:6px auto 14px}.top-id code{font-family:monospace;color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:999px;padding:2px 10px}.idlink{font:12px Arial;margin:2px 0 10px}.idlink a{color:#c47b12}
+</style></head><body data-dragon-history-id="Dragonfly-4oGbexGM5Mo7">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
-<h1>Dragon History</h1><p class="top-id">Identifier: <code>Dragonfly-4oGbexGM5Mo7</code></p><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
+<h1>Dragon History</h1><p class="top-id">Identifier: <code>Dragonfly-4oGbexGM5Mo7</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
 <nav class="mainnav"><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="sitemap.html">Site Map</a></nav></header>
 <main>
 <section class="pagehead"><h2 id="sectitle">Search Dragon History</h2><div id="status"></div></section>
@@ -4014,7 +4015,7 @@ const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),l
 const photo=it=>(it.images&&it.images[0])?`<img class="photo" src="${esc(it.images[0])}" alt="${esc(displayTitle(it))}" loading="lazy">`:'';
 const gallery=it=>(it.images||[]).length>1?`<div class="gallery">${it.images.slice(1).map(s=>`<img src="${esc(s)}" alt="${esc(it.title||it.id)}" loading="lazy">`).join('')}</div>`:'';
 const secPage={'Biographies':'biographies.html','HistTopics':'topics.html','Curves':'curves.html'};
-const head=it=>`<p class="crumb"><a href="index.html">Home</a> / ${secPage[it.section]?`<a href="${secPage[it.section]}">${esc(secName(it.section))}</a>`:`<a href="central.html?section=${encodeURIComponent(it.section)}">${esc(secName(it.section))}</a>`} / ${esc(displayTitle(it))}</p>`+photo(it)+`<h2>${esc(displayTitle(it))}</h2><p class="idline">Identifier: <code>${esc(it._code||it.identifier||it.id)}</code></p>`+((it.meta&&(it.meta.Born||it.meta.Died))?`<p class="dates">${esc(it.meta.Born||'')}${it.meta.Born&&it.meta.Died?' — ':''}${esc(it.meta.Died||'')}</p>`:'')+(it.section==='OfTheDay'?`<p class="lead">Mathematicians of the Day</p>`:(((it.meta&&it.meta.Summary)||it.subtitle)?`<p class="lead">${esc((it.meta&&it.meta.Summary)||it.subtitle)}</p>`:''));
+const head=it=>`<p class="crumb"><a href="index.html">Home</a> / ${secPage[it.section]?`<a href="${secPage[it.section]}">${esc(secName(it.section))}</a>`:`<a href="central.html?section=${encodeURIComponent(it.section)}">${esc(secName(it.section))}</a>`} / ${esc(displayTitle(it))}</p>`+photo(it)+`<h2>${esc(displayTitle(it))}</h2><p class="idline">Identifier: <code>${esc(it._code||it.identifier||it.id)}</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p class="pdfslot"></p>`+((it.meta&&(it.meta.Born||it.meta.Died))?`<p class="dates">${esc(it.meta.Born||'')}${it.meta.Born&&it.meta.Died?' — ':''}${esc(it.meta.Died||'')}</p>`:'')+(it.section==='OfTheDay'?`<p class="lead">Mathematicians of the Day</p>`:(((it.meta&&it.meta.Summary)||it.subtitle)?`<p class="lead">${esc((it.meta&&it.meta.Summary)||it.subtitle)}</p>`:''));
 const idFoot=it=>`<p class="idline">Identifier: <code>${esc(it._code||it.identifier||it.id)}</code> · ${(it.word_count||0).toLocaleString()} words</p>`;
 
 // Mathematicians of the Day (OfTheDay) limpo 2026-12-31: titulo era slug
@@ -4160,7 +4161,7 @@ const RENDER={
  generic:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
 };
 const renderItem=it=>it.section==='Glossary'
- ?`<p class="crumb"><a href="index.html">Home</a> / <a href="sitemap.html">Site Map</a> / Glossary</p><h2>Glossary</h2><p class="idline">Identifier: <code>${esc(it._code||it.code||'')}</code></p>`+glossaryBody(it)+idFoot(it)
+ ?`<p class="crumb"><a href="index.html">Home</a> / <a href="sitemap.html">Site Map</a> / Glossary</p><h2>Glossary</h2><p class="idline">Identifier: <code>${esc(it._code||it.code||'')}</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p class="pdfslot"></p>`+glossaryBody(it)+idFoot(it)
  :(RENDER[it.type]||RENDER.generic)(it);
 function card(it){return `<article class="card" data-id="${esc(it.id)}">${photo(it)}<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h3>${esc(displayTitle(it))}</h3><p><code>${esc(it._code||it.code||'')}</code></p><p>${esc((it.subtitle||'').slice(0,180))}</p></article>`}
 function show(){
@@ -4182,4 +4183,4 @@ async function load(){
 }
 document.getElementById('q').addEventListener('input',show);
 load();
-</script></body></html>
+</script><script src="dragon-pdf.js"></script></body></html>

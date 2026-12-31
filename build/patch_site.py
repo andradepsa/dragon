@@ -13,6 +13,7 @@ for f in sorted((BASE / "modelo").glob("*.html")):
 (BASE / "producao/volumes/vol-01").mkdir(parents=True, exist_ok=True)
 subprocess.run([sys.executable, "build/gerar_central.py"], check=True)
 shutil.copy2(BASE / "producao/central.html", site / "central.html")
+shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
 # identificador correto padrao dgfly em TODAS as 22.216 (Paulo 2026-12-31):
 # Dragonfly-<12> no indice; DH-... fica so apelido interno/busca
 sys.path.insert(0, str(BASE / "build"))
@@ -169,3 +170,10 @@ for _f in sorted(site.glob("*.html")):
     _t=_f.read_text(encoding="utf-8")
     _dh=_re.search(r'Page ID: (Dragonfly-[A-Za-z0-9]{12})',_t).group(1)
     assert _rodape_unico(_dh) in _t, (_f.name,"rodape fora da fonte unica")
+
+# Paulo 2026-12-31: categorias entram, link abaixo identificador, botao PDF
+assert "openCategory" in central and "CATCODE" in central and "Dragonfly-EtEI89PGGJgl" in central
+assert central.count('class="idlink"')>=2 and "attachButton" in central and (site/"dragon-pdf.js").exists()
+for _f in sorted(site.glob("*.html")):
+    assert 'class="idlink"><a href="https://dgfly.pages.dev/">' in _f.read_text(encoding="utf-8"), (_f.name,"link abaixo identificador")
+print(json.dumps({"categories_pdf_link": True}))

@@ -94,7 +94,7 @@ def gerar(site_dir, dados):
 <nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="sitemap.html">Site Map</a></nav></header>
 <main>
 <div class="crumb"><a href="index.html">Home</a> › Upload counter</div>
-<section class="pagehead"><h2>Upload counter</h2><p class="top-id">Identifier: <code>Dragonfly-L8UQJ94CQXlH</code></p>
+<section class="pagehead"><h2>Upload counter</h2><p class="top-id">Identifier: <code>Dragonfly-L8UQJ94CQXlH</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p>
 <p><strong>{fmt(files)} files uploaded</strong> ({fmt(c['uploaded']['bytes'])} bytes) ·
 <strong>{fmt(items)}/{fmt(TOTAL_ITEMS)} pages</strong> ({c['percent']['pages']}%) ·
 {fmt(c['uploaded']['words'])} words · {fmt(c['uploaded']['unique_images'])} images</p></section>

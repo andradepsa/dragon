@@ -23,13 +23,27 @@ function isolate(on){ // autor limpo: sem titulo/busca/lista antes, so o autor
  for(const id of ['sectitle','status','q','app']){const e=document.getElementById(id);if(e)e.hidden=on;}
  document.getElementById('detail').hidden=!on;
  if(!on)document.title='Dragon History — History of Mathematics | Dragonfly';}
+const CATS={"Dragonfly-YSUNBndB1kP9": "DH-BIOGRAPHIES-CATEGORY-AFRICAN", "Dragonfly-X6qOp55bypCZ": "DH-BIOGRAPHIES-CATEGORY-AFRICAN-AMERICAN", "Dragonfly-33XCpr9NRzjo": "DH-BIOGRAPHIES-CATEGORY-ARABS", "Dragonfly-w2F4n3y4v9Xu": "DH-BIOGRAPHIES-CATEGORY-ASTRONOMY", "Dragonfly-PMjXqKTFfZC5": "DH-BIOGRAPHIES-CATEGORY-GREEKS", "Dragonfly-q4usnweVtE41": "DH-BIOGRAPHIES-CATEGORY-GROUP-THEORISTS", "Dragonfly-skJSYBuaywKV": "DH-BIOGRAPHIES-CATEGORY-INDIANS", "Dragonfly-M8nVvF45DRxt": "DH-BIOGRAPHIES-CATEGORY-TOPOLOGISTS", "Dragonfly-QxUXwDHvfKRh": "DH-BIOGRAPHIES-CATEGORY-WOMEN", "Dragonfly-cL51me9T5JNF": "DH-BIOGRAPHIES-CHRONOLOGICAL", "Dragonfly-5GDajoMTYb2B": "DH-HISTTOPICS-CATEGORY-AFRICAN", "Dragonfly-0sCnGPAeS59Z": "DH-HISTTOPICS-CATEGORY-AFRICAN-AMERICAN", "Dragonfly-Fgm0KdbQzTQh": "DH-HISTTOPICS-CATEGORY-ALGEBRA", "Dragonfly-EtEI89PGGJgl": "DH-HISTTOPICS-CATEGORY-AMERICANS", "Dragonfly-29jfF4885b5Q": "DH-HISTTOPICS-CATEGORY-ANALYSIS", "Dragonfly-Iu537GEou0iM": "DH-HISTTOPICS-CATEGORY-ARABS", "Dragonfly-reAAVk4mNITw": "DH-HISTTOPICS-CATEGORY-ASTRONOMY", "Dragonfly-ER5TPASakSvh": "DH-HISTTOPICS-CATEGORY-BABYLONIANS", "Dragonfly-yMYi9nP4HhGV": "DH-HISTTOPICS-CATEGORY-CHINESE", "Dragonfly-5tagkVHTDDec": "DH-HISTTOPICS-CATEGORY-EGYPTIANS", "Dragonfly-ObyICrsXJQQO": "DH-HISTTOPICS-CATEGORY-GEOMETRY-TOPOLOGY", "Dragonfly-WgpUtW9bQWmf": "DH-HISTTOPICS-CATEGORY-GREEKS", "Dragonfly-NxVrDQyd3hkd": "DH-HISTTOPICS-CATEGORY-INDIANS", "Dragonfly-sO6NdKTQZ1aB": "DH-HISTTOPICS-CATEGORY-MATH-PHYSICS", "Dragonfly-giIt3WEUMHBj": "DH-HISTTOPICS-CATEGORY-NUMBER-THEORY", "Dragonfly-AQOEs9Ol2aCn": "DH-HISTTOPICS-CATEGORY-OTHER", "Dragonfly-Y6YakDqfFo2G": "DH-HISTTOPICS-CATEGORY-OUTINGS", "Dragonfly-zTAF9jiC2Dwa": "DH-HISTTOPICS-CATEGORY-SCOTS", "Dragonfly-MDzVtz2jhOxw": "DH-SOCIETIES-RSE-FRSE-CHRONOLOGICAL"};const CATCODE={"DH-BIOGRAPHIES-CATEGORY-AFRICAN": "Dragonfly-YSUNBndB1kP9", "DH-BIOGRAPHIES-CATEGORY-AFRICAN-AMERICAN": "Dragonfly-X6qOp55bypCZ", "DH-BIOGRAPHIES-CATEGORY-ARABS": "Dragonfly-33XCpr9NRzjo", "DH-BIOGRAPHIES-CATEGORY-ASTRONOMY": "Dragonfly-w2F4n3y4v9Xu", "DH-BIOGRAPHIES-CATEGORY-GREEKS": "Dragonfly-PMjXqKTFfZC5", "DH-BIOGRAPHIES-CATEGORY-GROUP-THEORISTS": "Dragonfly-q4usnweVtE41", "DH-BIOGRAPHIES-CATEGORY-INDIANS": "Dragonfly-skJSYBuaywKV", "DH-BIOGRAPHIES-CATEGORY-TOPOLOGISTS": "Dragonfly-M8nVvF45DRxt", "DH-BIOGRAPHIES-CATEGORY-WOMEN": "Dragonfly-QxUXwDHvfKRh", "DH-BIOGRAPHIES-CHRONOLOGICAL": "Dragonfly-cL51me9T5JNF", "DH-HISTTOPICS-CATEGORY-AFRICAN": "Dragonfly-5GDajoMTYb2B", "DH-HISTTOPICS-CATEGORY-AFRICAN-AMERICAN": "Dragonfly-0sCnGPAeS59Z", "DH-HISTTOPICS-CATEGORY-ALGEBRA": "Dragonfly-Fgm0KdbQzTQh", "DH-HISTTOPICS-CATEGORY-AMERICANS": "Dragonfly-EtEI89PGGJgl", "DH-HISTTOPICS-CATEGORY-ANALYSIS": "Dragonfly-29jfF4885b5Q", "DH-HISTTOPICS-CATEGORY-ARABS": "Dragonfly-Iu537GEou0iM", "DH-HISTTOPICS-CATEGORY-ASTRONOMY": "Dragonfly-reAAVk4mNITw", "DH-HISTTOPICS-CATEGORY-BABYLONIANS": "Dragonfly-ER5TPASakSvh", "DH-HISTTOPICS-CATEGORY-CHINESE": "Dragonfly-yMYi9nP4HhGV", "DH-HISTTOPICS-CATEGORY-EGYPTIANS": "Dragonfly-5tagkVHTDDec", "DH-HISTTOPICS-CATEGORY-GEOMETRY-TOPOLOGY": "Dragonfly-ObyICrsXJQQO", "DH-HISTTOPICS-CATEGORY-GREEKS": "Dragonfly-WgpUtW9bQWmf", "DH-HISTTOPICS-CATEGORY-INDIANS": "Dragonfly-NxVrDQyd3hkd", "DH-HISTTOPICS-CATEGORY-MATH-PHYSICS": "Dragonfly-sO6NdKTQZ1aB", "DH-HISTTOPICS-CATEGORY-NUMBER-THEORY": "Dragonfly-giIt3WEUMHBj", "DH-HISTTOPICS-CATEGORY-OTHER": "Dragonfly-AQOEs9Ol2aCn", "DH-HISTTOPICS-CATEGORY-OUTINGS": "Dragonfly-Y6YakDqfFo2G", "DH-HISTTOPICS-CATEGORY-SCOTS": "Dragonfly-zTAF9jiC2Dwa", "DH-SOCIETIES-RSE-FRSE-CHRONOLOGICAL": "Dragonfly-MDzVtz2jhOxw"};
+
+function openCategory(id){
+ const code=CATCODE[id]||'';const slug=id.replace(/^DH-(HISTTOPICS|BIOGRAPHIES)-/,'').replace(/^CATEGORY-/,'');
+ const label=slug.toLowerCase().replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+ const kw={AMERICANS:'american',AMERICAN:'american',ARABS:'arab',BABYLONIANS:'babylon',EGYPTIANS:'egypt',GREEKS:'greek',SCOTS:'scot','NUMBER-THEORY':'number','GEOMETRY-TOPOLOGY':'geometry',GROUP:'group'}[slug]||slug.toLowerCase().replace(/-/g,' ');
+ isolate(true);const d=document.getElementById('detail');
+ let items=INDEX.filter(x=>(x.title+' '+x.id).toLowerCase().includes(kw.split(' ')[0]));
+ items.sort((a,b)=>(a.section==='HistTopics'?0:1)-(b.section==='HistTopics'?0:1)||a.title.localeCompare(b.title));
+ if(!items.length)items=INDEX.filter(x=>x.section==='HistTopics');
+ d.innerHTML='<p class="crumb"><a href="index.html">Home</a> / <a href="topics.html">History Topics</a> / '+esc(label)+'</p><h2>'+esc(label)+'</h2><p class="idline">Identifier: <code>'+esc(code)+'</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>'+items.length.toLocaleString()+' pages</p><ul class="cols">'+items.slice(0,500).map(x=>'<li><a href="central.html#'+esc(x.code||x.id)+'">'+esc(displayTitle(x))+'</a></li>').join('')+'</ul>';
+ document.title=label+' — Dragon History';history.replaceState(null,'','#'+encodeURIComponent(code||id));window.scrollTo({top:0});
+}
 async function openItem(id){
  const _m=String(id).match(/^(?:dragonfly|dra|gon|fly)[\-_.~]([A-Za-z0-9]{12})$/i)||String(id).match(/^([A-Za-z0-9]{12})$/);
- if(_m){const _hit=INDEX.find(x=>x.code==='Dragonfly-'+_m[1]);if(_hit)id=_hit.id;}
+ if(_m){const _hit=INDEX.find(x=>x.code==='Dragonfly-'+_m[1]);if(_hit)id=_hit.id;else if(CATS['Dragonfly-'+_m[1]])id=CATS['Dragonfly-'+_m[1]];}
  else if(!/^DH-/.test(id))id='DH-'+id.toUpperCase();
  if(id==='DH-OFTHEDAY-TODAY'){const n=new Date();id=ofdId(n.getMonth()+1,n.getDate());}
  let glossAnchor='';
  if(id.startsWith('DH-GLOSSARY-')&&!INDEX.some(x=>x.id===id)){glossAnchor=id.slice(12);id='DH-GLOSSARY';}
+ if(CATCODE[id]){openCategory(id);return;}
  isolate(true);
  const d=document.getElementById('detail');
  const ix=INDEX.find(x=>x.id===id);
@@ -38,7 +52,7 @@ async function openItem(id){
  try{
   const items=await chunkItems(ix.chunk);
   const it=items.find(x=>x.identifier===id||x.id===id);if(it)it._code=ix.code||'';
-  d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';if(it)document.title=displayTitle(it)+' — Dragon History';
+  d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';if(it){document.title=displayTitle(it)+' — Dragon History';const _s=d.querySelector('.pdfslot');if(_s&&window.DragonPdf)DragonPdf.attachButton(_s,it,ix.code||'', '');}
  }catch(e){d.innerHTML='<p>Could not load '+esc(ix.chunk)+' — <a href="#" onclick="location.reload();return false">retry</a></p>';return;}
  history.replaceState(null,'','#'+encodeURIComponent(glossAnchor?'DH-GLOSSARY-'+glossAnchor:(ix.code||id)));
  if(id==='DH-GLOSSARY')initGlossary(glossAnchor);else window.scrollTo({top:0});
@@ -77,7 +91,7 @@ addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slic
 document.getElementById('q').addEventListener('input',()=>{secFilter='';limShow=300;show();});
 load();
 '''
-s=re.sub(r"\nfunction show\(\).*?\nload\(\);\n", "\n"+new_js, s, flags=re.S)
+s=re.sub(r"\nfunction show\(\).*?\nload\(\);\n", lambda m:"\n"+new_js, s, flags=re.S)
 # regressao 2026-12-31: 'let view' duplicado (modelo + new_js) = SyntaxError,
 # script inteiro morre e a central fica em "Loading index…" para sempre.
 s=s.replace("let DATA=null,view='all';","let DATA=null;")
