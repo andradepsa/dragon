@@ -1,0 +1,62 @@
+name: Auditoria Dragon History
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/auditoria.yml']
+permissions:
+  contents: read
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Auditar site ao vivo
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, re, json, collections, os
+          B='https://andradepsa.github.io/dragon/'
+          out=[]
+          def get(p):
+              try:
+                  with urllib.request.urlopen(B+p,timeout=60) as r:
+                      return r.status,r.read().decode('utf-8','replace')
+              except Exception as e:
+                  return str(e),''
+          st,central=get('central.html?aud=1')
+          out.append(f'central {st} bytes={len(central)}')
+          strs=sorted(set(re.findall(r"['\"]([^'\"]+\.(?:json|js))[^'\"]*['\"]",central)))
+          out.append('arquivos citados na central: '+repr(strs[:80]))
+          out.append('fetch: '+repr(re.findall(r'fetch\([^)]{0,160}\)',central)[:20]))
+          for kw in ['location.hash','hashchange','Dragonfly-','HISTTOPICS','indice','dados/','chunks','volume']:
+              for m in list(re.finditer(re.escape(kw),central))[:3]:
+                  out.append(kw+': '+central[max(0,m.start()-180):m.start()+260].replace(chr(10),' ')[:440])
+          pages=['index.html','topics.html','biographies.html','curves.html','contador.html','central.html']
+          allhref=collections.Counter(); hashes=[]
+          for p in pages:
+              st,html=get(p+'?aud=1')
+              hrefs=re.findall(r'href=[\"\']([^\"\']+)',html)
+              out.append(f'{p} {st} bytes={len(html)} hrefs={len(hrefs)}')
+              for h in hrefs:
+                  allhref[h.split('#')[0]]+=1
+                  if '#' in h: hashes.append((p,h))
+          out.append('destinos principais: '+repr(allhref.most_common(60)))
+          out.append('hashes amostra: '+repr(hashes[:30]))
+          cand=[s for s in strs if s.endswith('.json')]+['dados/indice.json','indice.json','data/indice.json','assets/indice.json','dados/index.json','index.json','dados/catalogo.json']
+          seen=set()
+          for c in cand:
+              c=c.lstrip('./')
+              if c in seen or c.startswith('http'): continue
+              seen.add(c)
+              st,txt=get(c+'?aud=1')
+              out.append(f'candidato {c} -> {st} bytes={len(txt)} inicio={txt[:300]!r}')
+              if txt and str(st)=='200':
+                  try:
+                      d=json.loads(txt)
+                      out.append(f'  tipo={type(d).__name__} len={len(d) if hasattr(d,"__len__") else "?"}')
+                      if isinstance(d,dict): out.append('  chaves='+repr(list(d)[:30]))
+                      if isinstance(d,list) and d: out.append('  item0='+repr(d[0])[:600])
+                  except Exception as e: out.append('  json erro '+str(e))
+          txt='\n'.join(out)
+          print(txt)
+          open(os.environ['GITHUB_STEP_SUMMARY'],'a').write('## Auditoria\n```\n'+txt[:60000]+'\n```\n')
+          PY
