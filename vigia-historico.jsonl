@@ -51,3 +51,9 @@
 {"quando": "2026-12-31T22:09:41.778797+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "crawl", "sementes": 0, "vistos": 0, "novos": 0}
 {"quando": "2026-12-31T22:09:41.891149+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "varredura", "candidatos": 0, "aprovados": 0, "atualizados": 0, "repetidos": 0, "secoes_aprovadas": {}, "assets_novos": 0, "assets_mudados": 0, "barrados": 0}
 {"quando": "2026-12-31T22:09:42.034310+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "cadastro_resumo", "candidatos": 0, "cadastrados": 0, "atualizados_fora_do_chunk": 0, "barrados": 0, "repetidos": 0, "pendente_registro": 0, "chunk_total": 0, "indice_total": 22216}
+{"quando": "2026-12-31T22:14:54.108967+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "auditoria", "ok": true}
+{"quando": "2026-12-31T22:15:17.203892+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "crawl_falhou", "path": "OtherIndexes/index.html", "erro": "<HTTPError 404: 'Not Found'>"}
+{"quando": "2026-12-31T22:15:19.143589+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "crawl_falhou", "path": "Search/index.html", "erro": "<HTTPError 404: 'Not Found'>"}
+{"quando": "2026-12-31T22:15:24.472766+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "crawl", "sementes": 41, "vistos": 49, "conhecidos_pulados": 8, "novos": 0}
+{"quando": "2026-12-31T22:15:24.586145+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "varredura", "candidatos": 0, "aprovados": 0, "atualizados": 0, "repetidos": 0, "secoes_aprovadas": {}, "assets_novos": 0, "assets_mudados": 0, "barrados": 0}
+{"quando": "2026-12-31T22:15:24.758608+00:00", "responsavel": "andradepsageral@gmail.com", "evento": "cadastro_resumo", "candidatos": 0, "cadastrados": 0, "atualizados_fora_do_chunk": 0, "barrados": 0, "repetidos": 0, "pendente_registro": 0, "chunk_total": 0, "indice_total": 22216}
