@@ -381,40 +381,53 @@ def assets_novos(assets, estado, conhecidos=None):
 
 
 def scan_crawl(url_base, indice, max_fetch=200, historico=None):
-    """Descoberta redundante sem sitemap: sementes = pagina-indice de TODAS
-    as secoes do indice atual (41) + home; segue links internos das sementes
-    e baixa so pagina NOVA. Snapshot ZIP continua sendo a varredura total."""
+    """Sementes: home + Recent/Previous changes (novidades 2026) + indice de
+    TODAS as secoes. Links root-relativos/absolutos da mesma origem entram
+    (bug 2026-12-31: /Biographies/X/ virava Biographies/Biographies/X -> 404
+    -> 0 candidatos). Baixa so pagina NOVA; conhecido pula por id compacto."""
     import posixpath, urllib.parse
-    srcs={i.get("src") for i in indice if i.get("src")}
-    ids={i.get("id") for i in indice if i.get("id")}
+    ids={re.sub(r"[^A-Z0-9]","",i.get("id","")) for i in indice if i.get("id")}
     secoes=set(SECOES)|{i.get("section") for i in indice if i.get("section")}
-    sementes=sorted({s+"/index.html" for s in secoes if s and s!="Home"}|{"index.html"})
-    fila=list(sementes); vistos=set(fila); candidatos=[]; conhecidos=0
-    while fila and len(candidatos)<max_fetch:
-        path=fila.pop(0)
-        try: corpo,_=fetch_retry(url_base.rstrip("/")+"/"+path,historico=historico)
+    sementes=sorted({s+"/index.html" for s in secoes if s and s!="Home"}|
+      {"index.html","Miscellaneous/recent_changes/index.html",
+       "Miscellaneous/Previous-changes/index.html"})
+    prioritarias=["Miscellaneous/recent_changes/index.html",
+      "Miscellaneous/Previous-changes/index.html","index.html"]
+    fila=prioritarias+[x for x in sementes if x not in prioritarias]
+    vistos=set(fila); candidatos=[]; conhecidos=0; buscados=0
+    host=urllib.parse.urlparse(url_base).netloc
+    while fila and len(candidatos)<max_fetch and buscados<max_fetch*4+len(sementes):
+        path=fila.pop(0); buscados+=1
+        fetch_path=path[:-len("index.html")] if path.endswith("/index.html") else path
+        try: corpo,_=fetch_retry(url_base.rstrip("/")+"/"+fetch_path,historico=historico)
         except Exception as e:
             if historico: registrar(historico,{"evento":"crawl_falhou","path":path,"erro":repr(e)[:200]})
             continue
         texto=corpo.decode("utf-8","ignore")
         for href in re.findall(r"<a[^>]+href=(?:[\"']([^\"']+)[\"']|([^\s>]+))",texto,re.I):
             href=htmlmod.unescape(href[0] or href[1]).split("#")[0].split("?")[0]
-            if not href or href.startswith(("http","//","mailto:","javascript:")): continue
-            alvo=posixpath.normpath(posixpath.join(posixpath.dirname(path),href))
-            if alvo.startswith(".."): continue
-            if alvo.endswith("/"): alvo+="index.html"
-            if not alvo.lower().endswith((".html",".htm")) or alvo in vistos: continue
+            if not href or href.startswith(("mailto:","javascript:")): continue
+            u=urllib.parse.urlparse(href)
+            if u.netloc and u.netloc!=host: continue
+            alvo=u.path.lstrip("/") if (u.netloc or href.startswith("/")) else \
+                posixpath.normpath(posixpath.join(posixpath.dirname(path),href))
+            if alvo.startswith("..") or alvo.startswith("static/"): continue
+            if not alvo or alvo.endswith("/"): alvo+="index.html"
+            elif not alvo.lower().endswith((".html",".htm")):
+                if "." in alvo.rsplit("/",1)[-1]: continue
+                alvo+="/index.html"
+            if alvo in vistos: continue
             vistos.add(alvo)
-            if alvo in srcs or id_derivado(alvo) in ids: conhecidos+=1; continue
-            fila.append(alvo)
-        if path not in srcs and path not in sementes:
+            if re.sub(r"[^A-Z0-9]","",id_derivado(alvo)) in ids: conhecidos+=1; continue
+            (fila.insert(0,alvo) if path in prioritarias else fila.append(alvo))
+        if path not in sementes:
             try: candidatos.append(extrair_html(texto,path))
             except Exception as e:
                 if historico: registrar(historico,{"evento":"extracao_falhou","path":path,"erro":repr(e)[:200]})
-        time.sleep(0.2)
+        time.sleep(0.1)
     if historico: registrar(historico,{"evento":"crawl","sementes":len(sementes),
                                        "vistos":len(vistos),"conhecidos_pulados":conhecidos,
-                                       "novos":len(candidatos)})
+                                       "novos":len(candidatos),"buscados":buscados})
     return candidatos,[]
 
 # ---------------- health / auditoria (Vigia Central verifica) ----------------
