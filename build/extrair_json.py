@@ -170,7 +170,7 @@ def item(z, section, typ, path, subtitle=""):
     # sem cortar References/Additional/Honours/Cross-references.
     paras = full_body(s, title)
     links, seen = [], set()
-    for href, txt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', s, re.S):
+    for href, txt in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a\s*>', s, re.S):
         t = clean(txt)
         if t and t.lower() != "show" and href not in seen and not href.startswith("#"):
             seen.add(href); links.append({"title": t, "href": href})

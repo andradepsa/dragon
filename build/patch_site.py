@@ -106,3 +106,8 @@ assert 'class="hero"' in _home and "built mathematics" in _home and _home.count(
 for _n in _main[1:]:
     assert 'class="hero"' not in (site/_n).read_text(encoding="utf-8"), (_n,"hero fora da home")
 print(json.dumps({"audit_asserts": True}))
+# OfTheDay limpo 2026-12-31: sem slug, sem 'Ⓟ' solto, Born/Died em lista,
+# poster linkado, navegacao dia anterior/seguinte, sem Related deslocado
+for _must in ("const ofdBody=it=>","Mathematicians of the Day",'class="daylist"',"posterlink","Whole year","Quotation of the day"):
+    assert _must in central, ("OfTheDay",_must)
+assert "t.startsWith('Ⓟ')" in central and "it.section==='OfTheDay')return ''" in central
