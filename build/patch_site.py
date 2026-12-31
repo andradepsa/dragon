@@ -28,7 +28,7 @@ gerar_contador(site, {"files": len(files) + 2,
                       "words": man.get("words", 15053327),
                       "image_refs": man.get("image_refs", 30382),
                       "unique_images": man.get("unique_image_files", 16464)})
-for nome in ("index.html", "central.html"):
+for nome in ("index.html","biographies.html","biography.html","topics.html","curves.html","search.html","central.html"):
     f = site / nome; t = f.read_text(encoding="utf-8")
     if "contador.html" not in t:
         f.write_text(t.replace("</footer>", ' <a href="contador.html">Upload counter</a></footer>', 1)
@@ -56,3 +56,13 @@ for _f in sorted(site.glob("*.html")):
 assert central.count("let view=") == 1 and "view='all'" not in central
 assert (site / "contador.html").exists()
 print(json.dumps({"patched": True, "files": len(files) + 2}))
+
+# auditoria 2026-12-31: nada de MODEL, links mortos ou busca generica nos cards
+for _f in sorted(site.glob("*.html")):
+    _t=_f.read_text(encoding="utf-8")
+    assert "MODEL" not in _t, (_f.name,"MODEL")
+    assert "section=HistTopics&q=" not in _t and "section=Curves&q=" not in _t, _f.name
+assert "DH-HISTTOPICS-CATEGORY-AFRICAN" in (site/"topics.html").read_text(encoding="utf-8")
+assert "DH-CURVES-ASTROID" in (site/"curves.html").read_text(encoding="utf-8")
+assert "linkHref" in central and "IDSET" in central and 'id="more"' in central
+print(json.dumps({"audit_asserts": True}))

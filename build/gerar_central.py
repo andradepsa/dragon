@@ -17,6 +17,7 @@ let INDEX=[];const cache={};
 const PARAMS=new URLSearchParams(location.search);
 let view=PARAMS.get('section')||'Biographies';
 let letter=(PARAMS.get('letter')||'').toUpperCase();
+let limShow=300;let secFilter=PARAMS.get('section')||'';
 const Q0=PARAMS.get('q')||'';
 async function chunkItems(file){
  if(!cache[file]){const r=await fetch(file);if(!r.ok)throw new Error(file);cache[file]=(await r.json()).items;}
@@ -38,24 +39,25 @@ async function openItem(id){
 function show(){
  const q=document.getElementById('q').value.trim().toLowerCase();
  const app=document.getElementById('app');
- let items=q?INDEX.filter(it=>(it.title+' '+it.id+' '+it.section).toLowerCase().includes(q))
+ let items=q?INDEX.filter(it=>(!secFilter||it.section===secFilter)&&(it.title+' '+it.id+' '+it.section).toLowerCase().includes(q))
             :INDEX.filter(it=>it.section===view);
  if(!q&&letter)items=items.filter(it=>it.id.replace(/^DH-[A-Z]+-/,'').startsWith(letter));
- const total=items.length;const lim=letter?10000:300;items=items.slice(0,lim);
+ const total=items.length;const lim=letter?10000:limShow;items=items.slice(0,lim);
  app.innerHTML=`<p id="status">${total.toLocaleString()} pages${letter&&!q?' — letter '+letter:''}${total>lim?' (showing first '+lim+' — search to narrow)':''}</p>`+
-  (items.length?`<div class="grid">${items.map(card).join('')}</div>`:'<p>No items found.</p>');
+  (items.length?`<div class="grid">${items.map(card).join('')}</div>`:'<p>No items found.</p>')+(total>lim?`<p><button id="more">Show more (${(total-lim).toLocaleString()} remaining)</button></p>`:'');
  app.querySelectorAll('.card').forEach(c=>c.onclick=()=>openItem(c.dataset.id));
+ const mb=document.getElementById('more');if(mb)mb.onclick=()=>{limShow+=1000;show();};
 }
 function tabs(){
- const secs=[...new Set(INDEX.map(i=>i.section))];
+ const secs=[...new Set(INDEX.map(i=>i.section))].filter(v=>!['Home','Search','license','contactus'].includes(v));
  const nav=document.getElementById('tabs');
  nav.innerHTML=secs.map(v=>`<button data-view="${esc(v)}" class="${v===view?'on':''}">${esc(v)}</button>`).join('');
- nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.view;letter='';tabs();show();});
+ nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.view;letter='';limShow=300;document.getElementById('q').value='';secFilter='';tabs();show();});
 }
 async function load(){
  try{
  const r=await fetch('indice.json');if(!r.ok)throw new Error('indice.json '+r.status);
- INDEX=(await r.json()).items;
+ INDEX=(await r.json()).items;IDSET=new Set(INDEX.map(i=>i.id));
  document.getElementById('status').textContent=
   `${INDEX.length.toLocaleString()} pages, ${INDEX.reduce((a,i)=>a+(i.words||0),0).toLocaleString()} words, full text with photos and identifier on every page.`;
  if(!INDEX.some(i=>i.section===view))view='Biographies';
@@ -66,7 +68,7 @@ async function load(){
  }catch(e){document.getElementById('status').innerHTML='Could not load the index — <a href="#" onclick="location.reload();return false">retry</a>';}
 }
 addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&INDEX.length)openItem(h.toUpperCase());});
-document.getElementById('q').addEventListener('input',show);
+document.getElementById('q').addEventListener('input',()=>{secFilter='';limShow=300;show();});
 load();
 '''
 s=re.sub(r"\nfunction show\(\).*?\nload\(\);\n", "\n"+new_js, s, flags=re.S)

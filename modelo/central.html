@@ -28,9 +28,9 @@ footer{background:var(--navy);color:#fbe8c4;padding:28px 5vw;font:14px Arial;lin
 </style></head><body data-dragon-history-id="DH-CENTRAL">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
-<nav id="tabs"></nav></header>
+<nav><a href="index.html">Home</a><a href="biographies.html">Biographies</a><a href="topics.html">History Topics</a><a href="curves.html">Curves</a><a href="search.html">Search</a><a href="contador.html">Upload counter</a></nav><nav id="tabs"></nav></header>
 <main>
-<section class="hero"><span class="badge">DRAGON HISTORY · ONE CENTRAL PAGE · ALL JSON TYPES · MODEL FOR APPROVAL</span><p class="page-id" style="margin:10px 0 6px;font-size:14px;font-weight:700;letter-spacing:.04em;color:#c47b12">Dragon History ID: <code style="color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:6px;padding:2px 8px">DH-CENTRAL</code></p>
+<section class="hero"><span class="badge">DRAGON HISTORY · ONE CENTRAL PAGE · ALL JSON TYPES</span><p class="page-id" style="margin:10px 0 6px;font-size:14px;font-weight:700;letter-spacing:.04em;color:#c47b12">Dragon History ID: <code style="color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:6px;padding:2px 8px">DH-CENTRAL</code></p>
 <h2>One central page, every section as data</h2>
 <p>This single page loads <strong>dados.json</strong> and renders every type — biography, topic, curve, society, obituary and generic — from one generic schema. In production it loads one JSON per section/volume, only when opened.</p>
 <div id="status">Loading dados.json…</div></section>
@@ -3932,9 +3932,18 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 let DATA=null,view='all';
 const metaBox=it=>{const e=Object.entries(it.meta||{});return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>(it.body||[]).map(p=>p.startsWith('## ')?`<h3>${esc(p.slice(3))}</h3>`:`<p>${esc(p)}</p>`).join(''); // texto COMPLETO, todos os paragrafos/referencias
-const linksHtml=it=>(it.links||[]).length?`<h3>Related</h3><ul>${it.links.map(l=>`<li>${esc(l.title)}</li>`).join('')}</ul>`:'';
+let IDSET=new Set();
+const idOfPath=p=>'DH-'+p.replace(/\/index\.html?$/,'').replace(/\.html?$/,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
+function linkHref(it,l){const h=(l.href||'').split('#')[0];if(!h)return '';
+ if(/^https?:\/\//.test(h))return h;
+ let p=h.startsWith('/')?h.slice(1):((it.source_path||'').split('/').slice(0,-1).join('/')+'/'+h);
+ const out=[];p.split('/').forEach(s=>{if(s==='..')out.pop();else if(s&&s!=='.')out.push(s)});
+ const id=idOfPath(out.join('/'));return IDSET.has(id)?'central.html#'+id:'';}
+const linksHtml=it=>{const ls=(it.links||[]).map(l=>[l,linkHref(it,l)]).filter(x=>x[1]);
+ return ls.length?`<h3>Related</h3><ul>${ls.map(([l,u])=>`<li><a href="${esc(u)}"${u.startsWith('http')?' target="_blank" rel="noopener"':''}>${esc((l.title||u).slice(0,140))}</a></li>`).join('')}</ul>`:'';};
 const photo=it=>(it.images&&it.images[0])?`<img class="photo" src="${esc(it.images[0])}" alt="${esc(it.title)}" loading="lazy">`:'';
-const head=it=>photo(it)+`<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h2>${esc(it.title)}</h2><p class="identifier">Dragon History ID: <code>${esc(it.identifier||it.id)}</code> · full text · ${(it.word_count||0).toLocaleString()} words</p>`;
+const gallery=it=>(it.images||[]).length>1?`<div>${it.images.slice(1).map(s=>`<img class="photo" src="${esc(s)}" alt="${esc(it.title||it.id)}" loading="lazy">`).join('')}</div>`:'';
+const head=it=>photo(it)+gallery(it)+`<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h2>${esc(it.title||it.id)}</h2><p class="identifier">Dragon History ID: <code>${esc(it.identifier||it.id)}</code> · full text · ${(it.word_count||0).toLocaleString()} words</p>`;
 // Renderers per type; unknown types fall back to generic, so one page supports every section.
 const RENDER={
  biography:it=>head(it)+metaBox(it)+bodyHtml(it)+linksHtml(it),
@@ -3945,7 +3954,7 @@ const RENDER={
  generic:it=>head(it)+metaBox(it)+bodyHtml(it)+linksHtml(it),
 };
 const renderItem=it=>(RENDER[it.type]||RENDER.generic)(it);
-function card(it){return `<article class="card" data-id="${esc(it.id)}">${photo(it)}<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h3>${esc(it.title)}</h3><p><code>${esc(it.identifier||it.id)}</code></p><p>${esc((it.subtitle||'').slice(0,180))}</p></article>`}
+function card(it){return `<article class="card" data-id="${esc(it.id)}">${photo(it)}<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h3>${esc(it.title||it.id)}</h3><p><code>${esc(it.identifier||it.id)}</code></p><p>${esc((it.subtitle||'').slice(0,180))}</p></article>`}
 function show(){
  const q=document.getElementById('q').value.toLowerCase();
  const app=document.getElementById('app');document.getElementById('detail').hidden=true;

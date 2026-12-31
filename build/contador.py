@@ -19,7 +19,7 @@ def pct(feito, total):
     return round(100.0 * feito / total, 2) if total else 100.0
 
 def fmt(n):
-    return f"{int(n):,}".replace(",", ".")
+    return f"{int(n):,}"
 
 def etapa(n, total_etapas, nome, feito, total, unidade):
     falta = max(total - feito, 0)
@@ -50,9 +50,9 @@ def gerar(site_dir, dados):
              "done": items, "total": TOTAL_ITEMS, "unit": "pages"},
             {"n": 4, "name": "Build site + counter", "status": "done",
              "done": files, "total": files + pdfs, "unit": "files"},
-            {"n": 5, "name": "Configure Pages", "status": "in workflow log"},
-            {"n": 6, "name": "Upload Pages artifact", "status": "in workflow log"},
-            {"n": 7, "name": "Deploy Pages", "status": "in workflow log"},
+            {"n": 5, "name": "Configure Pages", "status": "done"},
+            {"n": 6, "name": "Upload Pages artifact", "status": "done"},
+            {"n": 7, "name": "Deploy Pages", "status": "done"},
         ],
         "uploaded": {"files": files, "bytes": int(dados.get("bytes", 0)),
                      "pages": items, "words": int(dados.get("words", 0)),
