@@ -13,6 +13,13 @@ for f in sorted((BASE / "modelo").glob("*.html")):
 (BASE / "producao/volumes/vol-01").mkdir(parents=True, exist_ok=True)
 subprocess.run([sys.executable, "build/gerar_central.py"], check=True)
 shutil.copy2(BASE / "producao/central.html", site / "central.html")
+# identificador correto padrao dgfly em TODAS as 22.216 (Paulo 2026-12-31):
+# Dragonfly-<12> no indice; DH-... fica so apelido interno/busca
+sys.path.insert(0, str(BASE / "build"))
+from identificador import annotate_indice as _annotate
+_n_id = _annotate(site / "indice.json")
+assert _n_id == 22216, _n_id
+
 sys.path.insert(0, str(BASE / "build"))
 from contador import gerar as gerar_contador
 files = [p for p in site.rglob("*") if p.is_file()]
@@ -61,7 +68,7 @@ assert "linkHref" in central and "IDSET" in central and 'id="more"' in central
 # autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno
 assert "function isolate(on)" in central and "isolate(true)" in central and 'id="sectitle"' in central
 assert "target=\"_blank\"" not in central and "## Quick Info" in central and "class=\"related\"" in central
-assert "if(h)openItem(h.toUpperCase());else show();" in central  # nao monta grade antes do autor
+assert "if(h)openItem(h);else show();" in central  # nao monta grade antes do autor
 # limpo 2026-12-31 (Paulo): sem abas/botoes topo, sem badge/hero, menu so 5 links, cada pagina so o seu
 for _f in sorted(site.glob("*.html")):
     _t=_f.read_text(encoding="utf-8")
@@ -79,7 +86,7 @@ for _f in sorted(site.glob("*.html")):
     for _nav in _re.findall(r"<nav[^>]*>.*?</nav>",_f.read_text(encoding="utf-8"),_re.S):
         assert ">Search</a>" not in _nav and ">Upload counter</a>" not in _nav, (_f.name,"Search/Upload counter no menu")
 _sm=(site/"sitemap.html").read_text(encoding="utf-8")
-assert _sm.count("central.html?section=")==37 and "DH-SITEMAP" in _sm
+assert _sm.count("central.html?section=")==37 and "Dragonfly-5ocodAEyzrQd" in _sm
 # Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so endereco facil
 for _f in sorted(site.glob("*.html")):
     assert "https://andradepsa.github.io/dragon/" in _f.read_text(encoding="utf-8") and "https://fly10.pages.dev/" in _f.read_text(encoding="utf-8"), (_f.name,"Dragon History oficial/facil fora do rodape")
@@ -103,7 +110,7 @@ for _n in _main+("contador.html",):
     assert "<header>" in _t and "<main>" in _t and "<footer>" in _t, (_n,"estrutura")
     assert "@media(max-width:760px)" in _t and "a:focus-visible" in _t, (_n,"responsivo/foco")
 _cont=(site/"contador.html").read_text(encoding="utf-8")
-assert 'class="tablewrap"' in _cont and "Page ID: DH-CONTADOR" in _cont
+assert 'class="tablewrap"' in _cont and "Page ID: Dragonfly-L8UQJ94CQXlH" in _cont
 assert "nav a{color:#fff;padding:11px 16px" in central and "ul.cols{columns:2" in central
 assert 'class="portrait-img"' in (site/"biography.html").read_text(encoding="utf-8")
 assert "on african mathematics" not in (site/"topics.html").read_text(encoding="utf-8")
@@ -136,16 +143,29 @@ for _must in ("function glossaryBody(it)","function initGlossary(anchor)",'class
     assert _must in central, ("Glossary",_must)
 assert "it.section==='Glossary'" in central
 
-# identificador visivel em cada pagina + busca por identificador na home
+# identificador CORRETO padrao dgfly (Paulo 2026-12-31): Dragonfly-<12>,
+# selo no topo abaixo do titulo + Page ID no rodape; DH- so apelido de busca
 for _f in sorted(site.glob("*.html")):
-    assert 'class="foot-id">Page ID: DH-' in _f.read_text(encoding="utf-8"), (_f.name,"Page ID visivel")
-assert 'id="idsearch"' in _home and 'id="idq"' in _home and "DH-BIOGRAPHIES-EULER" in _home and "Identifier not found" in _home
-assert central.count("Dragon History ID:")>=2  # titulo do item + fim do item
+    _t=_f.read_text(encoding="utf-8")
+    assert _re.search(r'class="foot-id">Page ID: Dragonfly-[A-Za-z0-9]{12}<',_t), (_f.name,"Page ID Dragonfly")
+    assert "Page ID: DH-" not in _t, (_f.name,"Page ID DH antigo")
+for _n in _main+("contador.html",):
+    _t=(site/_n).read_text(encoding="utf-8")
+    assert _re.search(r'Identifier: <code>Dragonfly-[A-Za-z0-9]{12}</code>',_t), (_n,"selo topo")
+assert 'id="idsearch"' in _home and 'id="idq"' in _home and "Dragonfly-vs2s5VJ4qnmq" in _home and "Identifier not found" in _home
+assert "permanent identifier" in _home and "shown at the top" in _home
+assert central.count('class="idline">Identifier:')>=2  # abaixo do titulo do item + fim
+assert "x.code==='Dragonfly-'" in central and "it._code=ix.code" in central
+_ind=json.loads((site/"indice.json").read_text(encoding="utf-8"))["items"]
+assert len(_ind)==22216 and len({i["code"] for i in _ind})==22216
+_by={i["id"]:i["code"] for i in _ind}
+assert _by["DH-BIOGRAPHIES-EULER"]=="Dragonfly-vs2s5VJ4qnmq"
+assert _by["DH-BIOGRAPHIES-ABELLANAS"].startswith("Dragonfly-")
 
 # rodape-fonte unico: toda pagina com rodape igual a build/rodape.py
 sys.path.insert(0, str(BASE / "build"))
 from rodape import rodape as _rodape_unico
 for _f in sorted(site.glob("*.html")):
     _t=_f.read_text(encoding="utf-8")
-    _dh=_re.search(r'Page ID: (DH-[A-Z0-9-]+)',_t).group(1)
+    _dh=_re.search(r'Page ID: (Dragonfly-[A-Za-z0-9]{12})',_t).group(1)
     assert _rodape_unico(_dh) in _t, (_f.name,"rodape fora da fonte unica")

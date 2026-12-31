@@ -40,7 +40,7 @@ def gerar(site_dir, dados):
     files = int(dados.get("files", 0)); pdfs = int(dados.get("pdfs_missing", 0))
     items = int(dados.get("items", TOTAL_ITEMS))
     c = {
-        "project": "Dragon History", "id": "DH-CONTADOR",
+        "project": "Dragon History", "id": "Dragonfly-L8UQJ94CQXlH", "alias": "DH-CONTADOR",
         "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "stages": [
             {"n": 1, "name": "Checkout", "status": "done"},
@@ -80,21 +80,21 @@ def gerar(site_dir, dados):
                 _css = _m.group(1); break
     assert _css, "CSS do modelo nao encontrado p/ contador"
     from rodape import rodape as _rodape
-    rodape_html = _rodape('DH-CONTADOR')
+    rodape_html = _rodape('Dragonfly-L8UQJ94CQXlH')
     pagina = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Upload counter — Dragon History | Dragonfly</title>
-<meta name="dragon-history-id" content="DH-CONTADOR">
+<meta name="dragon-history-id" content="Dragonfly-L8UQJ94CQXlH">
 <meta name="description" content="Dragon History upload counter: files, pages, words and images published, and what is still missing.">
 <style>{_css}
 .bar i{{width:{c['percent']['files']}%}}</style></head>
-<body data-dragon-history-id="DH-CONTADOR">
+<body data-dragon-history-id="Dragonfly-L8UQJ94CQXlH">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
 <nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="sitemap.html">Site Map</a></nav></header>
 <main>
 <div class="crumb"><a href="index.html">Home</a> › Upload counter</div>
-<section class="pagehead"><h2>Upload counter</h2>
+<section class="pagehead"><h2>Upload counter</h2><p class="top-id">Identifier: <code>Dragonfly-L8UQJ94CQXlH</code></p>
 <p><strong>{fmt(files)} files uploaded</strong> ({fmt(c['uploaded']['bytes'])} bytes) ·
 <strong>{fmt(items)}/{fmt(TOTAL_ITEMS)} pages</strong> ({c['percent']['pages']}%) ·
 {fmt(c['uploaded']['words'])} words · {fmt(c['uploaded']['unique_images'])} images</p></section>

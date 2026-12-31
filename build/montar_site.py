@@ -40,4 +40,6 @@ gerar_contador(site, {"files": n+2, "bytes": total, "pdfs_missing": pdfs,
 etapa(4,7,"Build site + counter",n,n+pdfs,"files")
 print(json.dumps({"files": n, "bytes": total, "pdfs_deferred": pdfs, "pdf_bytes_deferred": pdf_bytes}))
 assert (site / "index.html").exists() and (site / "central.html").exists()
-assert "DH-HOME" in (site / "index.html").read_text(encoding="utf-8")
+from identificador import annotate_indice as _ann
+assert _ann(site / "indice.json") == 22216
+assert "Dragonfly-yNVBB9TYVoQF" in (site / "index.html").read_text(encoding="utf-8")

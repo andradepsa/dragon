@@ -54,7 +54,8 @@ def main():
         chunks_meta.append({"file":f"dados/{name}","section":cur_section,
                             "items":len(cur),"bytes":p.stat().st_size})
         for it in cur:
-            indice.append({"id":it["identifier"],"title":it["title"],"section":it["section"],
+            from identificador import code_for_alias as _code
+            indice.append({"id":it["identifier"],"code":_code(it["identifier"]),"title":it["title"],"section":it["section"],
                            "type":it["type"],"chunk":f"dados/{name}","words":it["word_count"],
                            "images":len(it["images"])})
         cur,cur_bytes=[],0
