@@ -72,7 +72,7 @@ assert "if(h)openItem(h.toUpperCase());else show();" in central  # nao monta gra
 # limpo 2026-12-31 (Paulo): sem abas/botoes topo, sem badge/hero, menu so 5 links, cada pagina so o seu
 for _f in sorted(site.glob("*.html")):
     _t=_f.read_text(encoding="utf-8")
-    for _bad in ('id="tabs"','function tabs','class="badge"','One central page','class="hero"','FULL ARCHIVE'):
+    for _bad in ('id="tabs"','function tabs','class="badge"','One central page','FULL ARCHIVE'):
         assert _bad not in _t, (_f.name,_bad)
     assert _t.count("<nav")<=1, (_f.name,"nav duplicada")
 assert "Search Dragon History" in central and "let view=PARAMS.get('section')||''" in central
@@ -100,4 +100,9 @@ assert "nav a{color:#fff;padding:11px 16px" in central and "ul.cols{columns:2" i
 assert 'class="portrait-img"' in (site/"biography.html").read_text(encoding="utf-8")
 assert "on african mathematics" not in (site/"topics.html").read_text(encoding="utf-8")
 assert "on astroid" not in (site/"curves.html").read_text(encoding="utf-8")
+# home nova aprovada Paulo 2026-12-31: hero so na home, busca grande, destaques
+_home=(site/"index.html").read_text(encoding="utf-8")
+assert 'class="hero"' in _home and "built mathematics" in _home and _home.count("central.html#DH-BIOGRAPHIES-")>=6
+for _n in _main[1:]:
+    assert 'class="hero"' not in (site/_n).read_text(encoding="utf-8"), (_n,"hero fora da home")
 print(json.dumps({"audit_asserts": True}))
