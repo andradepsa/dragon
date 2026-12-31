@@ -1,0 +1,82 @@
+{
+ "id": "DH-BIOGRAPHIES-HOYRUP",
+ "identifier": "DH-BIOGRAPHIES-HOYRUP",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Jens Egede Høyrup",
+ "subtitle": "Jens Høyrup is a Danish historian of mathematics who worked particularly on ancient Mesopotamian mathematics",
+ "meta": {
+  "Born": "22 October 1943 Copenhagen, Denmark",
+  "Summary": "Jens Høyrup is a Danish historian of mathematics who worked particularly on ancient Mesopotamian mathematics"
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "22 October 1943 Copenhagen, Denmark",
+  "Summary",
+  "Jens Høyrup is a Danish historian of mathematics who worked particularly on ancient Mesopotamian mathematics",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "Other Mathematicians born in Denmark A Poster of Jens Høyrup",
+  "## Additional Resources",
+  "Other websites about Jens Høyrup:",
+  "1. MathSciNet Author profile",
+  "2. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Jens Høyrup",
+  "1. The Kenneth O May Prize 2013",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 111,
+ "links": [
+  {
+   "title": "Copenhagen, Denmark",
+   "href": "../../Map/#Copenhagen"
+  },
+  {
+   "title": "View two larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Hoyrup"
+  },
+  {
+   "title": "Other Mathematicians born in Denmark",
+   "href": "../../Countries/Denmark/"
+  },
+  {
+   "title": "A Poster of Jens Høyrup",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=89015"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:hoyrup.jens"
+  },
+  {
+   "title": "The Kenneth O May Prize 2013",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Hoyrup/index.html",
+ "categories": [],
+ "code": "Dragonfly-JtwROApstADl"
+}

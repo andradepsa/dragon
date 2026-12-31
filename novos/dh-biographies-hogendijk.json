@@ -1,0 +1,83 @@
+{
+ "id": "DH-BIOGRAPHIES-HOGENDIJK",
+ "identifier": "DH-BIOGRAPHIES-HOGENDIJK",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Jan Pieter Hogendijk",
+ "subtitle": "Jan Hogendijk is a Dutch mathematician and historian of science who has contributed to the study of Greek mathematics and mathematics in medieval Islam.",
+ "meta": {
+  "Born": "21 July 1955 Leeuwarden, The Netherlands",
+  "Summary": "Jan Hogendijk is a Dutch mathematician and historian of science who has contributed to the study of Greek mathematics and mathematics in medieval Islam."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "21 July 1955 Leeuwarden, The Netherlands",
+  "Summary",
+  "Jan Hogendijk is a Dutch mathematician and historian of science who has contributed to the study of Greek mathematics and mathematics in medieval Islam.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "A Poster of Jan Hogendijk",
+  "## Additional Resources",
+  "Other websites about Jan Hogendijk:",
+  "1. Mathematical Genealogy Project",
+  "2. MathSciNet Author profile",
+  "3. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Jan Hogendijk",
+  "1. The Kenneth O May Prize 2025",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 120,
+ "links": [
+  {
+   "title": "Leeuwarden, The Netherlands",
+   "href": "../../Map/#Leeuwarden"
+  },
+  {
+   "title": "View three larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Hogendijk"
+  },
+  {
+   "title": "A Poster of Jan Hogendijk",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "Mathematical Genealogy Project",
+   "href": "https://www.mathgenealogy.org/id.php?id=75120"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=87185"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:hogendijk.jan-p"
+  },
+  {
+   "title": "The Kenneth O May Prize 2025",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Hogendijk/index.html",
+ "categories": [],
+ "code": "Dragonfly-7tm2k3QCvcV5"
+}

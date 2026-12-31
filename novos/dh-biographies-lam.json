@@ -1,0 +1,82 @@
+{
+ "id": "DH-BIOGRAPHIES-LAM",
+ "identifier": "DH-BIOGRAPHIES-LAM",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Lam Lay Yong",
+ "subtitle": "Lam Lay Yong is a Singapore born mathematician who wrote on the history of ancient Chinese mathematics.",
+ "meta": {
+  "Born": "12 February 1936 Singapore",
+  "Summary": "Lam Lay Yong is a Singapore born mathematician who wrote on the history of ancient Chinese mathematics."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "12 February 1936 Singapore",
+  "Summary",
+  "Lam Lay Yong is a Singapore born mathematician who wrote on the history of ancient Chinese mathematics.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "Other Mathematicians born in Singapore A Poster of Lam Lay Yong",
+  "## Additional Resources",
+  "Other websites about Lam Lay Yong:",
+  "1. MathSciNet Author profile",
+  "2. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Lam Lay Yong",
+  "1. The Kenneth O May Prize 2001",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 115,
+ "links": [
+  {
+   "title": "Singapore",
+   "href": "../../Map/#Singapore"
+  },
+  {
+   "title": "View three larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Lam"
+  },
+  {
+   "title": "Other Mathematicians born in Singapore",
+   "href": "../../Countries/Singapore/"
+  },
+  {
+   "title": "A Poster of Lam Lay Yong",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=210699"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:lam-lay-yong."
+  },
+  {
+   "title": "The Kenneth O May Prize 2001",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Lam/index.html",
+ "categories": [],
+ "code": "Dragonfly-1NJFZ4scexPI"
+}

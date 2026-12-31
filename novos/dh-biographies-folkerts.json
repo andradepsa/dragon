@@ -1,0 +1,87 @@
+{
+ "id": "DH-BIOGRAPHIES-FOLKERTS",
+ "identifier": "DH-BIOGRAPHIES-FOLKERTS",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Menso Folkerts",
+ "subtitle": "Menso Folkerts is a German mathematical historian who focused mostly on medieval Latin mathematics.",
+ "meta": {
+  "Born": "22 June 1943 Eschwege, Germany",
+  "Summary": "Menso Folkerts is a German mathematical historian who focused mostly on medieval Latin mathematics."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "22 June 1943 Eschwege, Germany",
+  "Summary",
+  "Menso Folkerts is a German mathematical historian who focused mostly on medieval Latin mathematics.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "Other Mathematicians born in Germany A Poster of Menso Folkerts",
+  "## Additional Resources",
+  "Other websites about Menso Folkerts:",
+  "1. Mathematical Genealogy Project",
+  "2. MathSciNet Author profile",
+  "3. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Menso Folkerts",
+  "1. The Kenneth O May Prize 2013",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 114,
+ "links": [
+  {
+   "title": "Eschwege, Germany",
+   "href": "../../Map/#Eschwege"
+  },
+  {
+   "title": "View three larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Folkerts"
+  },
+  {
+   "title": "Other Mathematicians born in Germany",
+   "href": "../../Countries/Germany/"
+  },
+  {
+   "title": "A Poster of Menso Folkerts",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "Mathematical Genealogy Project",
+   "href": "https://www.mathgenealogy.org/id.php?id=24922"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=67880"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:folkerts.menso"
+  },
+  {
+   "title": "The Kenneth O May Prize 2013",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Folkerts/index.html",
+ "categories": [],
+ "code": "Dragonfly-iyoUDQDdWt0I"
+}

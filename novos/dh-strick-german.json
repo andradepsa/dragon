@@ -1,0 +1,1334 @@
+{
+ "id": "DH-STRICK-GERMAN",
+ "identifier": "DH-STRICK-GERMAN",
+ "section": "Strick",
+ "type": "generic",
+ "title": "'Der Mathematische Monatskalender' von Heinz Klaus Strick",
+ "subtitle": "Zwanzig Jahre lang erstellte Heinz Klaus Strick jeden Monat ein mathematisches Kalenderblatt, illustriert mit Briefmarken aus seiner umfangreichen Sammlung. Die…",
+ "meta": {},
+ "body": [
+  "Zwanzig Jahre lang erstellte Heinz Klaus Strick jeden Monat ein mathematisches Kalenderblatt, illustriert mit Briefmarken aus seiner umfangreichen Sammlung. Diese wurden im Online-Magazin Spektrum veröffentlicht. Englische Übersetzungen erschienen später, zunächst bei der Europäischen Mathematischen Gesellschaft und später bei Dragon History.",
+  "Chronologische Liste der Monatskalender finden Sie unter DIESEM LINK.",
+  "Englische Übersetzungen finden Sie unter DIESEM LINK.",
+  "Neuester Eintrag: Pawel Alexandroff",
+  "## Zum Abschnitt springen: E, O",
+  "• Abel, Niels",
+  "• Abu Kamil",
+  "• Abu'l Wafa",
+  "• Agnesi, Maria",
+  "• Al-Biruni",
+  "• Al-Haitham",
+  "• Al-Karaji",
+  "• Al-Kashi",
+  "• Al-Khwarizmi",
+  "• Al-Kindi",
+  "• Al-Samawal",
+  "• Al-Tusi, Nasir",
+  "• Alembert, Jean d'",
+  "• Alexandroff, Pawel",
+  "• Apollonius von Perga",
+  "• Arago, François",
+  "• Archimedes von Syracuse",
+  "• Archytas von Tarentum",
+  "• Artin, Emil",
+  "• Aryabhata I",
+  "• Avicenna",
+  "• Babbage, Charles",
+  "• Bachet, Claude",
+  "• Banach, Stefan",
+  "• Barrow, Isaac",
+  "• Bayes, Thomas",
+  "• Beltrami, Eugenio",
+  "• Bernoulli, Daniel",
+  "• Bernoulli, Jacob",
+  "• Bernoulli, Johann",
+  "• Bertrand, Joseph",
+  "• Bessel, Wilhelm",
+  "• Bhaskara II",
+  "• Bolyai, János",
+  "• Bolzano, Bernard",
+  "• Bombelli, Rafael",
+  "• Boole, George",
+  "• Borel, Émile",
+  "• Boscovich, Ruggero",
+  "• Bougainville, Louis-Antoine",
+  "• Brahmagupta",
+  "• Brouncker, William",
+  "• Brouwer, L E J",
+  "• Buffon, Georges",
+  "• Bürgi, Jost",
+  "• Cantor, Georg",
+  "• Carathéodory, Constantin",
+  "• Cardano, Giralamo",
+  "• Cartwright, Mary",
+  "• Cassini, G D (Cassini I)",
+  "• Catalan, Eugène",
+  "• Cataldi, Pietro",
+  "• Cauchy, Augustin-Louis",
+  "• Cavalieri, Bonaventura",
+  "• Cayley, Arthur",
+  "• Ceva, Giovanni",
+  "• Chasles, Michel",
+  "• Chatelet, Émilie du",
+  "• Chebyshev, Pafnuty",
+  "• Chisholm Young, Grace",
+  "• Chuquet, Nicholas",
+  "• Clairaut, Alexis-Claude",
+  "• Clavius, Christopher",
+  "• Collatz, Lothar",
+  "• Condamine, Charles-Marie de la",
+  "• Condorcet, Nicolas de",
+  "• Conway, John",
+  "• Copernicus, Nicolaus",
+  "• Cotes, Roger",
+  "• Courant, Richard",
+  "• Cramer, Gabriel",
+  "• D'Alembert, Jean",
+  "• Dantzig, George",
+  "• Dedekind, Richard",
+  "• De la Vallée Poussin, C",
+  "• De l'Hôpital, Guillaume",
+  "• De Moivre, Abraham",
+  "• De Morgan, Augustus",
+  "• Desargues, Girard",
+  "• Descartes, René",
+  "• Dieudonné, Jean",
+  "• Diophantus von Alexandria",
+  "• Dirichlet, Lejeune",
+  "• Du Chatelet, Émilie",
+  "• Dürer, Albrecht",
+  "## E (Zurück nach oben)",
+  "• Eisenstein, Gotthold",
+  "• Eratosthenes of Cyrene",
+  "• Erdős, Paul",
+  "• Euklid von Alexandria",
+  "• Eudoxus von Knidos",
+  "• Euler, Leonhard",
+  "• Fagnano, Giulio",
+  "• Fatio, Nicolas",
+  "• Faulhaber, Johann",
+  "• Fermat, Pierre",
+  "• Fibonacci",
+  "• Fisher, Ronald",
+  "• Fourier, Joseph",
+  "• Frénicle de Bessy",
+  "• Galilei, Galileo",
+  "• Galois, Évariste",
+  "• Gauss, Carl Friedrich",
+  "• Geiringer, Hilda",
+  "• Gemma Frisius",
+  "• Germain, Sophie",
+  "• Girard, Albert",
+  "• Gödel, Kurt",
+  "• Goldbach, Christian",
+  "• Grassmann, Hermann",
+  "• Graunt, John",
+  "• Green, George",
+  "• Gregory, James",
+  "• Grothendieck, Alexandre",
+  "• Gumbel, Emil",
+  "• Hadamard, Jacques",
+  "• Haitham, Al-",
+  "• Halley, Edmond",
+  "• Hamilton, William",
+  "• Hardy, G H",
+  "• Harriot, Thomas",
+  "• Hausdorff, Felix",
+  "• Hermite, Charles",
+  "• Heron von Alexandria",
+  "• Hesse, Otto",
+  "• Hilbert, David",
+  "• Hôpital, Guillaume de l'",
+  "• Hurwitz, Adolf",
+  "• Huygens, Christiaan",
+  "• Ibn Qurra, Thabit",
+  "• Ibn Sina",
+  "• Jacobi, Carl",
+  "• Jordan, Camille",
+  "• Karaji, Al-",
+  "• Kashi, Al-",
+  "• Kepler, Johannes",
+  "• Khayyam, Omar",
+  "• Khwarizmi, Al-",
+  "• Kindi, Al-",
+  "• Klein, Felix",
+  "• Kolmogorov, Andrey",
+  "• Kopernikus, Nicolaus",
+  "• Kovalevskaya, Sofia",
+  "• Kronecker, Leopold",
+  "• Kummer, Ernst",
+  "• La Condamine, C-M de",
+  "• La Vallée Poussin, C de",
+  "• Lagrange, Joseph-Louis",
+  "• Lakatos, Imre",
+  "• Lambert, Johann Heinrich",
+  "• Landau, Edmund",
+  "• Laplace, Pierre-Simon",
+  "• Lasker, Emanuel",
+  "• Lebesgue, Henri",
+  "• Legendre, Adrien-Marie",
+  "• Leibniz, Gottfried",
+  "• Leonardo da Vinci",
+  "• Leonardo von Pisa",
+  "• L'Hôpital, Guillaume de",
+  "• Libri, Guglielmo",
+  "• Lie, Sophus",
+  "• Lindemann, Ferdinand von",
+  "• Liouville, Joseph",
+  "• Litvinova, Elizaveta",
+  "• Liu Hui",
+  "• Lobachevsky, Nikolai",
+  "• Lovelace, Ada",
+  "• Lucas, Édouard",
+  "• Lyapunov, Alexander",
+  "• Maclaurin, Colin",
+  "• Markov, Andrei",
+  "• Mascheroni, Lorenzo",
+  "• Maupertuis, Pierre Louis",
+  "• Mengoli, Pietro",
+  "• Mercator, Gerardus",
+  "• Mersenne, Marin",
+  "• Minkowski, Hermann",
+  "• Mirzakhani, Maryam",
+  "• Mises, Richard von",
+  "• Mittag-Leffler, Gösta",
+  "• Möbius, August",
+  "• Mollweide, Karl",
+  "• Monge, Gaspard",
+  "• Montmort, P de Rémond de",
+  "• Montucla, Jean-Étienne",
+  "• Napier, John",
+  "• Narayana Pandita",
+  "• Neugebauer, Otto",
+  "• Neumann, John von",
+  "• Newton, Isaac",
+  "• Neyman, Jerzy",
+  "• Nightingale, Florence",
+  "• Noether, Emmy",
+  "• Nunes, Pedro",
+  "## O (Zurück nach oben)",
+  "• Omar Khayyam",
+  "• Oresme, Nicole",
+  "• Ostrogradski, Michail",
+  "• Oughtred, William",
+  "• Pacioli, Luca",
+  "• Pappus von Alexandria",
+  "• Pascal, Blaise",
+  "• Peano, Guiseppe",
+  "• Pearson, Karl",
+  "• Perron, Oskar",
+  "• Pfaff, Johann",
+  "• Plücker, Julius",
+  "• Poincaré, Henri",
+  "• Poisson, Siméon-Denis",
+  "• Pólya, George",
+  "• Poncelet, Jean-Victor",
+  "• Pringsheim, Alfred",
+  "• Ptolemy, Claudius",
+  "• Pythagoras of Samos",
+  "• Qin Jiushao",
+  "• Quetelet, Adolphe",
+  "• Qurra, Thabit ibn",
+  "• Ramanujan, Srinivasa",
+  "• Recorde, Robert",
+  "• Regiomontanus",
+  "• Rémond, P de Montmort",
+  "• Riccati, Jacopo",
+  "• Ricci, Matteo",
+  "• Riemann, Bernhard",
+  "• Ries, Adam",
+  "• Roberval, Gilles de",
+  "• Robinson, Julia",
+  "• Rolle, Michel",
+  "• Rudolff, Christoff",
+  "• Ruffini, Paolo",
+  "• Russell, Bertrand",
+  "• Saint-Vincent, Gregory",
+  "• Samawal, Al-",
+  "• Schläfli, Ludwig",
+  "• Schooten, Frans van",
+  "• Schwarz, Hermann",
+  "• Scott, Charlotte Angas",
+  "• Segner, Johann Andreas",
+  "• Seki Kowa, Takakazu",
+  "• Sierpinski, Wacław",
+  "• Simpson, Thomas",
+  "• Snell, Willebrord",
+  "• Somerville, Mary",
+  "• Steiner, Jakob",
+  "• Steinhaus, Hugo",
+  "• Stern, Moritz",
+  "• Stevin, Simon",
+  "• Stieltjes, Thomas",
+  "• Stifel, Michael",
+  "• Stirling, James",
+  "• Sturm, Charles-François",
+  "• Sylvester, James",
+  "• Tartaglia, Niccolò",
+  "• Taylor, Brook",
+  "• Thabit ibn Qurrra",
+  "• Thales von Miletus",
+  "• Toeplitz, Otto",
+  "• Torricelli, Evangelista",
+  "• Tschirnhaus, Ehrenfried",
+  "• Turing, Alan",
+  "• Ulam, Stanisław",
+  "• Vallée Poussin, C de la",
+  "• Van Schooten, Frans",
+  "• Van der Waerden, Bartel",
+  "• Vandermonde, Alexandre-Théophile",
+  "• Varignon, Pierre de",
+  "• Vega, Jurij",
+  "• Viète, François",
+  "• Vinci, Leonardo da",
+  "• Volterra, Vito",
+  "• Von Lindemann, Ferdinand",
+  "• Von Mises, Richard",
+  "• Von Neumann, John",
+  "• Waerden, van der Bartel",
+  "• Wallis, John",
+  "• Wantzel, Pierre",
+  "• Waring, Edward",
+  "• Weierstrass, Karl",
+  "• Werner, Johannes",
+  "• Weyl, Hermann",
+  "• Wiener, Norbert",
+  "• Young, Grace Chisholm",
+  "• Zermelo, Ernst",
+  "• Zhu Shijie",
+  "• Zu Chongzhi",
+  "Die Homepage von Heinz Klaus Strick finden Sie unter https://mathematik-ist-schoen.jimdoweb.com/"
+ ],
+ "full_text": true,
+ "word_count": 998,
+ "links": [
+  {
+   "title": "DIESEM LINK",
+   "href": "../chron/"
+  },
+  {
+   "title": "DIESEM LINK",
+   "href": "../"
+  },
+  {
+   "title": "Pawel Alexandroff",
+   "href": "alexandrov_ger.pdf"
+  },
+  {
+   "title": "Abel, Niels",
+   "href": "abel_ger.pdf"
+  },
+  {
+   "title": "Abu Kamil",
+   "href": "abu_kamil_ger.pdf"
+  },
+  {
+   "title": "Abu'l Wafa",
+   "href": "abul_wafa_ger.pdf"
+  },
+  {
+   "title": "Agnesi, Maria",
+   "href": "agnesi_ger.pdf"
+  },
+  {
+   "title": "Al-Biruni",
+   "href": "al_biruni_ger.pdf"
+  },
+  {
+   "title": "Al-Haitham",
+   "href": "al_haitham_ger.pdf"
+  },
+  {
+   "title": "Al-Karaji",
+   "href": "al_karaji_ger.pdf"
+  },
+  {
+   "title": "Al-Kashi",
+   "href": "al_kashi_ger.pdf"
+  },
+  {
+   "title": "Al-Khwarizmi",
+   "href": "al_khwarizmi_ger.pdf"
+  },
+  {
+   "title": "Al-Kindi",
+   "href": "al_kindi_ger.pdf"
+  },
+  {
+   "title": "Al-Tusi, Nasir",
+   "href": "al_tusi_ger.pdf"
+  },
+  {
+   "title": "Alembert, Jean d'",
+   "href": "dalembert_ger.pdf"
+  },
+  {
+   "title": "Apollonius von Perga",
+   "href": "apollonius_ger.pdf"
+  },
+  {
+   "title": "Arago, François",
+   "href": "arago_ger.pdf"
+  },
+  {
+   "title": "Archimedes von Syracuse",
+   "href": "archimedes_ger.pdf"
+  },
+  {
+   "title": "Archytas von Tarentum",
+   "href": "archytas_ger.pdf"
+  },
+  {
+   "title": "Artin, Emil",
+   "href": "artin_ger.pdf"
+  },
+  {
+   "title": "Aryabhata I",
+   "href": "aryabhata_ger.pdf"
+  },
+  {
+   "title": "Avicenna",
+   "href": "avicenna_ger.pdf"
+  },
+  {
+   "title": "Babbage, Charles",
+   "href": "babbage_ger.pdf"
+  },
+  {
+   "title": "Bachet, Claude",
+   "href": "bachet_ger.pdf"
+  },
+  {
+   "title": "Banach, Stefan",
+   "href": "banach_ger.pdf"
+  },
+  {
+   "title": "Barrow, Isaac",
+   "href": "barrow_ger.pdf"
+  },
+  {
+   "title": "Bayes, Thomas",
+   "href": "bayes_ger.pdf"
+  },
+  {
+   "title": "Beltrami, Eugenio",
+   "href": "beltrami_ger.pdf"
+  },
+  {
+   "title": "Bernoulli, Daniel",
+   "href": "bernoulli_daniel_ger.pdf"
+  },
+  {
+   "title": "Bernoulli, Jacob",
+   "href": "bernoulli_jacob_ger.pdf"
+  },
+  {
+   "title": "Bernoulli, Johann",
+   "href": "bernoulli_johann_ger.pdf"
+  },
+  {
+   "title": "Bertrand, Joseph",
+   "href": "bertrand_ger.pdf"
+  },
+  {
+   "title": "Bessel, Wilhelm",
+   "href": "bessel_ger.pdf"
+  },
+  {
+   "title": "Bhaskara II",
+   "href": "bhaskara_ger.pdf"
+  },
+  {
+   "title": "Bolyai, János",
+   "href": "bolyai_ger.pdf"
+  },
+  {
+   "title": "Bolzano, Bernard",
+   "href": "bolzano_ger.pdf"
+  },
+  {
+   "title": "Bombelli, Rafael",
+   "href": "bombelli_ger.pdf"
+  },
+  {
+   "title": "Boole, George",
+   "href": "boole_ger.pdf"
+  },
+  {
+   "title": "Borel, Émile",
+   "href": "borel_ger.pdf"
+  },
+  {
+   "title": "Boscovich, Ruggero",
+   "href": "boscovich_ger.pdf"
+  },
+  {
+   "title": "Bougainville, Louis-Antoine",
+   "href": "bougainville_ger.pdf"
+  },
+  {
+   "title": "Brahmagupta",
+   "href": "brahmagupta_ger.pdf"
+  },
+  {
+   "title": "Brouncker, William",
+   "href": "brouncker_ger.pdf"
+  },
+  {
+   "title": "Brouwer, L E J",
+   "href": "brouwer_ger.pdf"
+  },
+  {
+   "title": "Buffon, Georges",
+   "href": "buffon_ger.pdf"
+  },
+  {
+   "title": "Bürgi, Jost",
+   "href": "burgi_ger.pdf"
+  },
+  {
+   "title": "Cantor, Georg",
+   "href": "cantor_ger.pdf"
+  },
+  {
+   "title": "Carathéodory, Constantin",
+   "href": "caratheodory_ger.pdf"
+  },
+  {
+   "title": "Cardano, Giralamo",
+   "href": "cardano_ger.pdf"
+  },
+  {
+   "title": "Cartwright, Mary",
+   "href": "cartwright_ger.pdf"
+  },
+  {
+   "title": "Cassini, G D ( Cassini I )",
+   "href": "cassini_ger.pdf"
+  },
+  {
+   "title": "Catalan, Eugène",
+   "href": "catalan_ger.pdf"
+  },
+  {
+   "title": "Cataldi, Pietro",
+   "href": "cataldi_ger.pdf"
+  },
+  {
+   "title": "Cauchy, Augustin-Louis",
+   "href": "cauchy_ger.pdf"
+  },
+  {
+   "title": "Cavalieri, Bonaventura",
+   "href": "cavalieri_ger.pdf"
+  },
+  {
+   "title": "Cayley, Arthur",
+   "href": "cayley_ger.pdf"
+  },
+  {
+   "title": "Ceva, Giovanni",
+   "href": "ceva_ger.pdf"
+  },
+  {
+   "title": "Chasles, Michel",
+   "href": "chasles_ger.pdf"
+  },
+  {
+   "title": "Chatelet, Émilie du",
+   "href": "chatelet_ger.pdf"
+  },
+  {
+   "title": "Chebyshev, Pafnuty",
+   "href": "chebyshev_ger.pdf"
+  },
+  {
+   "title": "Chisholm Young, Grace",
+   "href": "chisholm_young_ger.pdf"
+  },
+  {
+   "title": "Chuquet, Nicholas",
+   "href": "chuquet_ger.pdf"
+  },
+  {
+   "title": "Clairaut, Alexis-Claude",
+   "href": "clairaut_ger.pdf"
+  },
+  {
+   "title": "Clavius, Christopher",
+   "href": "clavius_ger.pdf"
+  },
+  {
+   "title": "Collatz, Lothar",
+   "href": "collatz_ger.pdf"
+  },
+  {
+   "title": "Condamine, Charles-Marie de la",
+   "href": "maupertuis_ger.pdf"
+  },
+  {
+   "title": "Condorcet, Nicolas de",
+   "href": "condorcet_ger.pdf"
+  },
+  {
+   "title": "Conway, John",
+   "href": "conway_ger.pdf"
+  },
+  {
+   "title": "Copernicus, Nicolaus",
+   "href": "copernicus_ger.pdf"
+  },
+  {
+   "title": "Cotes, Roger",
+   "href": "cotes_ger.pdf"
+  },
+  {
+   "title": "Courant, Richard",
+   "href": "courant_ger.pdf"
+  },
+  {
+   "title": "Cramer, Gabriel",
+   "href": "cramer_ger.pdf"
+  },
+  {
+   "title": "Dantzig, George",
+   "href": "dantzig_ger.pdf"
+  },
+  {
+   "title": "Dedekind, Richard",
+   "href": "dedekind_ger.pdf"
+  },
+  {
+   "title": "De la Vallée Poussin, C",
+   "href": "vallee_poussin_ger.pdf"
+  },
+  {
+   "title": "De l'Hôpital, Guillaume",
+   "href": "de_lhopital_ger.pdf"
+  },
+  {
+   "title": "De Moivre, Abraham",
+   "href": "de_moivre_ger.pdf"
+  },
+  {
+   "title": "De Morgan, Augustus",
+   "href": "de_morgan_ger.pdf"
+  },
+  {
+   "title": "Desargues, Girard",
+   "href": "desargues_ger.pdf"
+  },
+  {
+   "title": "Descartes, René",
+   "href": "descartes_ger.pdf"
+  },
+  {
+   "title": "Dieudonné, Jean",
+   "href": "dieudonne_ger.pdf"
+  },
+  {
+   "title": "Diophantus von Alexandria",
+   "href": "diophantus_ger.pdf"
+  },
+  {
+   "title": "Dirichlet, Lejeune",
+   "href": "dirichlet_ger.pdf"
+  },
+  {
+   "title": "Dürer, Albrecht",
+   "href": "durer_ger.pdf"
+  },
+  {
+   "title": "Eisenstein, Gotthold",
+   "href": "eisenstein_ger.pdf"
+  },
+  {
+   "title": "Eratosthenes of Cyrene",
+   "href": "eratosthenes_ger.pdf"
+  },
+  {
+   "title": "Erdős, Paul",
+   "href": "erdos_ger.pdf"
+  },
+  {
+   "title": "Euklid von Alexandria",
+   "href": "euclid_ger.pdf"
+  },
+  {
+   "title": "Eudoxus von Knidos",
+   "href": "eudoxus_ger.pdf"
+  },
+  {
+   "title": "Euler, Leonhard",
+   "href": "euler_ger.pdf"
+  },
+  {
+   "title": "Fagnano, Giulio",
+   "href": "fagnano_ger.pdf"
+  },
+  {
+   "title": "Fatio, Nicolas",
+   "href": "fatio_ger.pdf"
+  },
+  {
+   "title": "Faulhaber, Johann",
+   "href": "faulhaber_ger.pdf"
+  },
+  {
+   "title": "Fermat, Pierre",
+   "href": "fermat_ger.pdf"
+  },
+  {
+   "title": "Fibonacci",
+   "href": "fibonacci_ger.pdf"
+  },
+  {
+   "title": "Fisher, Ronald",
+   "href": "fisher_ger.pdf"
+  },
+  {
+   "title": "Fourier, Joseph",
+   "href": "fourier_ger.pdf"
+  },
+  {
+   "title": "Frénicle de Bessy",
+   "href": "frenicle_ger.pdf"
+  },
+  {
+   "title": "Galilei, Galileo",
+   "href": "galilei_ger.pdf"
+  },
+  {
+   "title": "Galois, Évariste",
+   "href": "galois_ger.pdf"
+  },
+  {
+   "title": "Gauss, Carl Friedrich",
+   "href": "gauss_ger.pdf"
+  },
+  {
+   "title": "Geiringer, Hilda",
+   "href": "geiringer_ger.pdf"
+  },
+  {
+   "title": "Gemma Frisius",
+   "href": "gemma_frisius_ger.pdf"
+  },
+  {
+   "title": "Germain, Sophie",
+   "href": "germain_ger.pdf"
+  },
+  {
+   "title": "Girard, Albert",
+   "href": "girard_ger.pdf"
+  },
+  {
+   "title": "Gödel, Kurt",
+   "href": "godel_ger.pdf"
+  },
+  {
+   "title": "Goldbach, Christian",
+   "href": "goldbach_ger.pdf"
+  },
+  {
+   "title": "Grassmann, Hermann",
+   "href": "grassmann_ger.pdf"
+  },
+  {
+   "title": "Graunt, John",
+   "href": "graunt_ger.pdf"
+  },
+  {
+   "title": "Green, George",
+   "href": "green_ger.pdf"
+  },
+  {
+   "title": "Gregory, James",
+   "href": "gregory_ger.pdf"
+  },
+  {
+   "title": "Grothendieck, Alexandre",
+   "href": "grothendieck_ger.pdf"
+  },
+  {
+   "title": "Gumbel, Emil",
+   "href": "gumbel_ger.pdf"
+  },
+  {
+   "title": "Hadamard, Jacques",
+   "href": "hadamard_ger.pdf"
+  },
+  {
+   "title": "Halley, Edmond",
+   "href": "halley_ger.pdf"
+  },
+  {
+   "title": "Hamilton, William",
+   "href": "hamilton_ger.pdf"
+  },
+  {
+   "title": "Hardy, G H",
+   "href": "hardy_ger.pdf"
+  },
+  {
+   "title": "Harriot, Thomas",
+   "href": "harriot_ger.pdf"
+  },
+  {
+   "title": "Hausdorff, Felix",
+   "href": "hausdorff_ger.pdf"
+  },
+  {
+   "title": "Hermite, Charles",
+   "href": "hermite_ger.pdf"
+  },
+  {
+   "title": "Heron von Alexandria",
+   "href": "heron_ger.pdf"
+  },
+  {
+   "title": "Hesse, Otto",
+   "href": "hesse_ger.pdf"
+  },
+  {
+   "title": "Hilbert, David",
+   "href": "hilbert_ger.pdf"
+  },
+  {
+   "title": "Hurwitz, Adolf",
+   "href": "hurwitz_ger.pdf"
+  },
+  {
+   "title": "Huygens, Christiaan",
+   "href": "huygens_ger.pdf"
+  },
+  {
+   "title": "Ibn Qurra, Thabit",
+   "href": "thabit_ger.pdf"
+  },
+  {
+   "title": "Jacobi, Carl",
+   "href": "jacobi_ger.pdf"
+  },
+  {
+   "title": "Jordan, Camille",
+   "href": "jordan_ger.pdf"
+  },
+  {
+   "title": "Kepler, Johannes",
+   "href": "kepler_ger.pdf"
+  },
+  {
+   "title": "Khayyam, Omar",
+   "href": "khayyam_ger.pdf"
+  },
+  {
+   "title": "Klein, Felix",
+   "href": "klein_ger.pdf"
+  },
+  {
+   "title": "Kolmogorov, Andrey",
+   "href": "kolmogorov_ger.pdf"
+  },
+  {
+   "title": "Kovalevskaya, Sofia",
+   "href": "kovalevskaya_ger.pdf"
+  },
+  {
+   "title": "Kronecker, Leopold",
+   "href": "kronecker_ger.pdf"
+  },
+  {
+   "title": "Kummer, Ernst",
+   "href": "kummer_ger.pdf"
+  },
+  {
+   "title": "Lagrange, Joseph-Louis",
+   "href": "lagrange_ger.pdf"
+  },
+  {
+   "title": "Lakatos, Imre",
+   "href": "lakatos_ger.pdf"
+  },
+  {
+   "title": "Lambert, Johann Heinrich",
+   "href": "lambert_ger.pdf"
+  },
+  {
+   "title": "Landau, Edmund",
+   "href": "landau_ger.pdf"
+  },
+  {
+   "title": "Laplace, Pierre-Simon",
+   "href": "laplace_ger.pdf"
+  },
+  {
+   "title": "Lasker, Emanuel",
+   "href": "lasker_ger.pdf"
+  },
+  {
+   "title": "Lebesgue, Henri",
+   "href": "lebesgue_ger.pdf"
+  },
+  {
+   "title": "Legendre, Adrien-Marie",
+   "href": "legendre_ger.pdf"
+  },
+  {
+   "title": "Leibniz, Gottfried",
+   "href": "leibniz_ger.pdf"
+  },
+  {
+   "title": "Leonardo da Vinci",
+   "href": "leonardo_ger.pdf"
+  },
+  {
+   "title": "Libri, Guglielmo",
+   "href": "libri_ger.pdf"
+  },
+  {
+   "title": "Lie, Sophus",
+   "href": "lie_ger.pdf"
+  },
+  {
+   "title": "Lindemann, Ferdinand von",
+   "href": "lindemann_ger.pdf"
+  },
+  {
+   "title": "Liouville, Joseph",
+   "href": "liouville_ger.pdf"
+  },
+  {
+   "title": "Litvinova, Elizaveta",
+   "href": "litvinova_ger.pdf"
+  },
+  {
+   "title": "Liu Hui",
+   "href": "liu_hui_ger.pdf"
+  },
+  {
+   "title": "Lobachevsky, Nikolai",
+   "href": "lobachevsky_ger.pdf"
+  },
+  {
+   "title": "Lovelace, Ada",
+   "href": "lovelace_ger.pdf"
+  },
+  {
+   "title": "Lucas, Édouard",
+   "href": "lucas_ger.pdf"
+  },
+  {
+   "title": "Lyapunov, Alexander",
+   "href": "lyapunov_ger.pdf"
+  },
+  {
+   "title": "Maclaurin, Colin",
+   "href": "maclaurin_ger.pdf"
+  },
+  {
+   "title": "Markov, Andrei",
+   "href": "markov_ger.pdf"
+  },
+  {
+   "title": "Mascheroni, Lorenzo",
+   "href": "mascheroni_ger.pdf"
+  },
+  {
+   "title": "Mengoli, Pietro",
+   "href": "mengoli_ger.pdf"
+  },
+  {
+   "title": "Mercator, Gerardus",
+   "href": "mercator_gerardus_ger.pdf"
+  },
+  {
+   "title": "Mersenne, Marin",
+   "href": "mersenne_ger.pdf"
+  },
+  {
+   "title": "Minkowski, Hermann",
+   "href": "minkowski_ger.pdf"
+  },
+  {
+   "title": "Mirzakhani, Maryam",
+   "href": "mirzakhani_ger.pdf"
+  },
+  {
+   "title": "Mises, Richard von",
+   "href": "mises_ger.pdf"
+  },
+  {
+   "title": "Mittag-Leffler, Gösta",
+   "href": "mittag_leffler_ger.pdf"
+  },
+  {
+   "title": "Möbius, August",
+   "href": "mobius_ger.pdf"
+  },
+  {
+   "title": "Mollweide, Karl",
+   "href": "mollweide_ger.pdf"
+  },
+  {
+   "title": "Monge, Gaspard",
+   "href": "monge_ger.pdf"
+  },
+  {
+   "title": "Montmort, P de Rémond de",
+   "href": "montmort_ger.pdf"
+  },
+  {
+   "title": "Montucla, Jean-Étienne",
+   "href": "montucla_ger.pdf"
+  },
+  {
+   "title": "Napier, John",
+   "href": "napier_ger.pdf"
+  },
+  {
+   "title": "Narayana Pandita",
+   "href": "narayana_ger.pdf"
+  },
+  {
+   "title": "Neugebauer, Otto",
+   "href": "neugebauer_ger.pdf"
+  },
+  {
+   "title": "Neumann, John von",
+   "href": "von_neumann_ger.pdf"
+  },
+  {
+   "title": "Newton, Isaac",
+   "href": "newton_ger.pdf"
+  },
+  {
+   "title": "Neyman, Jerzy",
+   "href": "neyman_ger.pdf"
+  },
+  {
+   "title": "Nightingale, Florence",
+   "href": "nightingale_ger.pdf"
+  },
+  {
+   "title": "Noether, Emmy",
+   "href": "noether_ger.pdf"
+  },
+  {
+   "title": "Nunes, Pedro",
+   "href": "nunes_ger.pdf"
+  },
+  {
+   "title": "Oresme, Nicole",
+   "href": "oresme_ger.pdf"
+  },
+  {
+   "title": "Ostrogradski, Michail",
+   "href": "ostrogradski_ger.pdf"
+  },
+  {
+   "title": "Oughtred, William",
+   "href": "oughtred_ger.pdf"
+  },
+  {
+   "title": "Pacioli, Luca",
+   "href": "pacioli_ger.pdf"
+  },
+  {
+   "title": "Pappus von Alexandria",
+   "href": "pappus_ger.pdf"
+  },
+  {
+   "title": "Pascal, Blaise",
+   "href": "pascal_ger.pdf"
+  },
+  {
+   "title": "Peano, Guiseppe",
+   "href": "peano_ger.pdf"
+  },
+  {
+   "title": "Pearson, Karl",
+   "href": "pearson_ger.pdf"
+  },
+  {
+   "title": "Perron, Oskar",
+   "href": "perron_ger.pdf"
+  },
+  {
+   "title": "Pfaff, Johann",
+   "href": "pfaff_ger.pdf"
+  },
+  {
+   "title": "Plücker, Julius",
+   "href": "plucker_ger.pdf"
+  },
+  {
+   "title": "Poincaré, Henri",
+   "href": "poincare_ger.pdf"
+  },
+  {
+   "title": "Poisson, Siméon-Denis",
+   "href": "poisson_ger.pdf"
+  },
+  {
+   "title": "Pólya, George",
+   "href": "polya_ger.pdf"
+  },
+  {
+   "title": "Poncelet, Jean-Victor",
+   "href": "poncelet_ger.pdf"
+  },
+  {
+   "title": "Pringsheim, Alfred",
+   "href": "pringsheim_ger.pdf"
+  },
+  {
+   "title": "Ptolemy, Claudius",
+   "href": "ptolemy_ger.pdf"
+  },
+  {
+   "title": "Pythagoras of Samos",
+   "href": "pythagoras_ger.pdf"
+  },
+  {
+   "title": "Qin Jiushao",
+   "href": "qin_jiushao_ger.pdf"
+  },
+  {
+   "title": "Quetelet, Adolphe",
+   "href": "quetelet_ger.pdf"
+  },
+  {
+   "title": "Ramanujan, Srinivasa",
+   "href": "ramanujan_ger.pdf"
+  },
+  {
+   "title": "Recorde, Robert",
+   "href": "recorde_ger.pdf"
+  },
+  {
+   "title": "Regiomontanus",
+   "href": "regiomontanus_ger.pdf"
+  },
+  {
+   "title": "Riccati, Jacopo",
+   "href": "riccati_ger.pdf"
+  },
+  {
+   "title": "Ricci, Matteo",
+   "href": "ricci_ger.pdf"
+  },
+  {
+   "title": "Riemann, Bernhard",
+   "href": "riemann_ger.pdf"
+  },
+  {
+   "title": "Ries, Adam",
+   "href": "ries_ger.pdf"
+  },
+  {
+   "title": "Roberval, Gilles de",
+   "href": "roberval_ger.pdf"
+  },
+  {
+   "title": "Robinson, Julia",
+   "href": "robinson_julia_ger.pdf"
+  },
+  {
+   "title": "Rolle, Michel",
+   "href": "rolle_ger.pdf"
+  },
+  {
+   "title": "Rudolff, Christoff",
+   "href": "rudolff_ger.pdf"
+  },
+  {
+   "title": "Ruffini, Paolo",
+   "href": "ruffini_ger.pdf"
+  },
+  {
+   "title": "Russell, Bertrand",
+   "href": "russell_ger.pdf"
+  },
+  {
+   "title": "Saint-Vincent, Gregory",
+   "href": "saint_vincent_ger.pdf"
+  },
+  {
+   "title": "Schläfli, Ludwig",
+   "href": "schlafli_ger.pdf"
+  },
+  {
+   "title": "Schooten, Frans van",
+   "href": "schooten_ger.pdf"
+  },
+  {
+   "title": "Schwarz, Hermann",
+   "href": "schwarz_ger.pdf"
+  },
+  {
+   "title": "Scott, Charlotte Angas",
+   "href": "scott_ger.pdf"
+  },
+  {
+   "title": "Segner, Johann Andreas",
+   "href": "segner_ger.pdf"
+  },
+  {
+   "title": "Seki Kowa, Takakazu",
+   "href": "seki_ger.pdf"
+  },
+  {
+   "title": "Sierpinski, Wacław",
+   "href": "sierpinski_ger.pdf"
+  },
+  {
+   "title": "Simpson, Thomas",
+   "href": "simpson_ger.pdf"
+  },
+  {
+   "title": "Snell, Willebrord",
+   "href": "snell_ger.pdf"
+  },
+  {
+   "title": "Somerville, Mary",
+   "href": "somerville_ger.pdf"
+  },
+  {
+   "title": "Steiner, Jakob",
+   "href": "steiner_ger.pdf"
+  },
+  {
+   "title": "Steinhaus, Hugo",
+   "href": "steinhaus_ger.pdf"
+  },
+  {
+   "title": "Stern, Moritz",
+   "href": "stern_ger.pdf"
+  },
+  {
+   "title": "Stevin, Simon",
+   "href": "stevin_ger.pdf"
+  },
+  {
+   "title": "Stieltjes, Thomas",
+   "href": "stieltjes_ger.pdf"
+  },
+  {
+   "title": "Stifel, Michael",
+   "href": "stifel_ger.pdf"
+  },
+  {
+   "title": "Stirling, James",
+   "href": "stirling_ger.pdf"
+  },
+  {
+   "title": "Sturm, Charles-François",
+   "href": "sturm_ger.pdf"
+  },
+  {
+   "title": "Sylvester, James",
+   "href": "sylvester_ger.pdf"
+  },
+  {
+   "title": "Taylor, Brook",
+   "href": "taylor_ger.pdf"
+  },
+  {
+   "title": "Thales von Miletus",
+   "href": "thales_ger.pdf"
+  },
+  {
+   "title": "Toeplitz, Otto",
+   "href": "toeplitz_ger.pdf"
+  },
+  {
+   "title": "Torricelli, Evangelista",
+   "href": "torricelli_ger.pdf"
+  },
+  {
+   "title": "Tschirnhaus, Ehrenfried",
+   "href": "tschirnhaus_ger.pdf"
+  },
+  {
+   "title": "Turing, Alan",
+   "href": "turing_ger.pdf"
+  },
+  {
+   "title": "Ulam, Stanisław",
+   "href": "ulam_ger.pdf"
+  },
+  {
+   "title": "Van der Waerden, Bartel",
+   "href": "van_der_waerden_ger.pdf"
+  },
+  {
+   "title": "Vandermonde, Alexandre-Théophile",
+   "href": "vandermonde_ger.pdf"
+  },
+  {
+   "title": "Varignon, Pierre de",
+   "href": "varignon_ger.pdf"
+  },
+  {
+   "title": "Vega, Jurij",
+   "href": "vega_ger.pdf"
+  },
+  {
+   "title": "Viète, François",
+   "href": "viete_ger.pdf"
+  },
+  {
+   "title": "Volterra, Vito",
+   "href": "volterra_ger.pdf"
+  },
+  {
+   "title": "Wallis, John",
+   "href": "wallis_ger.pdf"
+  },
+  {
+   "title": "Wantzel, Pierre",
+   "href": "wantzel_ger.pdf"
+  },
+  {
+   "title": "Waring, Edward",
+   "href": "waring_ger.pdf"
+  },
+  {
+   "title": "Weierstrass, Karl",
+   "href": "weierstrass_ger.pdf"
+  },
+  {
+   "title": "Werner, Johannes",
+   "href": "werner_ger.pdf"
+  },
+  {
+   "title": "Weyl, Hermann",
+   "href": "weyl_ger.pdf"
+  },
+  {
+   "title": "Wiener, Norbert",
+   "href": "wiener_ger.pdf"
+  },
+  {
+   "title": "Zermelo, Ernst",
+   "href": "zermelo_ger.pdf"
+  },
+  {
+   "title": "Zhu Shijie",
+   "href": "zhu_shijie_ger.pdf"
+  },
+  {
+   "title": "Zu Chongzhi",
+   "href": "zu_chongzhi_ger.pdf"
+  },
+  {
+   "title": "https://mathematik-ist-schoen.jimdoweb.com/",
+   "href": "https://mathematik-ist-schoen.jimdoweb.com/"
+  }
+ ],
+ "images": [],
+ "source_path": "Strick/German/index.html",
+ "categories": [],
+ "code": "Dragonfly-0wNaPOhoKtpF"
+}

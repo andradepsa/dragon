@@ -1,0 +1,682 @@
+{
+ "id": "DH-COUNTRIES-CZECHIA",
+ "identifier": "DH-COUNTRIES-CZECHIA",
+ "section": "Countries",
+ "type": "generic",
+ "title": "Czechia",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "## Mathematicians Born In Czechia",
+  "• Adams, Edwin (1878 - 1956)",
+  "• Adler, August (1863 - 1923)",
+  "• Babuska, Ivo (1926 - 2023)",
+  "• Berwald, Lugwig (1883 - 1942)",
+  "• Bolzano, Bernard (1781 - 1848)",
+  "• Boruvka, Otakar (1899 - 1995)",
+  "• Brashman, Nikolai (1796 - 1866)",
+  "• Bydžovský, Bohumil (1880 - 1969)",
+  "• Cech, Eduard (1893 - 1960)",
+  "• Czuber, Emanuel (1851 - 1925)",
+  "• Fiedler, Miroslav (1926 - 2015)",
+  "• Frucht, Roberto (1906 - 1997)",
+  "• Gerstner, František Josef (1756 - 1832)",
+  "• Gödel, Kurt (1906 - 1978)",
+  "• Hájek, Jaroslav (1926 - 1974)",
+  "• Herglotz, Gustav (1881 - 1953)",
+  "• Hlavatý, Václav (1894 - 1969)",
+  "• Jarnik, Vojtech (1897 - 1970)",
+  "• Jeřábek, Václav (1845 - 1931)",
+  "• Krejci, Pavel (1954 - )",
+  "• Lerch, Matyáš (1860 - 1922)",
+  "• Loewner, Karl (1893 - 1968)",
+  "• Löwner, Karl (1893 - 1968)",
+  "• Müller, Emil (1861 - 1927)",
+  "• Radon, Johann (1887 - 1956)",
+  "• Rychlik, Karel (1885 - 1968)",
+  "• Skuherský, Rudolf (1828 - 1863)",
+  "• Taussky-Todd, Olga (1906 - 1995)",
+  "• Tichy, Pavel (1936 - 1994)",
+  "• Todd, Olga Taussky- (1906 - 1995)",
+  "• Weyr, Eduard (1852 - 1903)",
+  "• Weyr, Emil (1848 - 1894)",
+  "• Widman, Johannes (1462 - 1498)",
+  "• Winkler, Wilhelm (1884 - 1984)",
+  "• Wolf, Frantisek (1904 - 1989)",
+  "## Countries",
+  "• Algeria",
+  "• Argentina",
+  "• Armenia",
+  "• Australia",
+  "• Austria",
+  "• Azerbaijan",
+  "• Bangladesh",
+  "• Barbados",
+  "• Belarus",
+  "• Belgium",
+  "• Bolivia",
+  "• Bosnia",
+  "• Brazil",
+  "• Bulgaria",
+  "• Burkina Faso",
+  "• Cameroon",
+  "• Canada",
+  "• Channel Islands",
+  "• Chile",
+  "• China",
+  "• Colombia",
+  "• Croatia",
+  "• Cuba",
+  "• Czech Republic",
+  "• Denmark",
+  "• Egypt",
+  "• England",
+  "• Estonia",
+  "• Finland",
+  "• France",
+  "• Georgia",
+  "• Germany",
+  "• Ghana",
+  "• Gibraltar",
+  "• Greece",
+  "• Haiti",
+  "• Hungary",
+  "• Iceland",
+  "• India",
+  "• Indonesia",
+  "• Iran",
+  "• Iraq",
+  "• Ireland",
+  "• Israel",
+  "• Italy",
+  "• Jamaica",
+  "• Japan",
+  "• Jordan",
+  "• Kazakhstan",
+  "• Kenya",
+  "• Kosovo",
+  "• Latvia",
+  "• Lebanon",
+  "• Lesotho",
+  "• Libya",
+  "• Lithuania",
+  "• Luxembourg",
+  "• Macedonia",
+  "• Malta",
+  "• Mexico",
+  "• Moldova",
+  "• Montenegro",
+  "• Morocco",
+  "• Netherlands",
+  "• New Caledonia",
+  "• New Zealand",
+  "• Nigeria",
+  "• North Korea",
+  "• Norway",
+  "• Pakistan",
+  "• Poland",
+  "• Portugal",
+  "• Romania",
+  "• Russia",
+  "• Scotland",
+  "• Serbia",
+  "• Singapore",
+  "• Slovakia",
+  "• Slovenia",
+  "• South Africa",
+  "• South Korea",
+  "• Spain",
+  "• Sweden",
+  "• Switzerland",
+  "• Syria",
+  "• Taiwan",
+  "• Tajikistan",
+  "• Tanzania",
+  "• Tunisia",
+  "• Turkey",
+  "• Ukraine",
+  "• Uruguay",
+  "• USA",
+  "• Uzbekistan",
+  "• Venezuela",
+  "• Vietnam",
+  "• Wales",
+  "• Zimbabwe"
+ ],
+ "full_text": true,
+ "word_count": 423,
+ "links": [
+  {
+   "title": "Adams, Edwin",
+   "href": "../../Biographies/Adams_Edwin/"
+  },
+  {
+   "title": "Adler, August",
+   "href": "../../Biographies/Adler/"
+  },
+  {
+   "title": "Babuska, Ivo",
+   "href": "../../Biographies/Babuska/"
+  },
+  {
+   "title": "Berwald, Lugwig",
+   "href": "../../Biographies/Berwald/"
+  },
+  {
+   "title": "Bolzano, Bernard",
+   "href": "../../Biographies/Bolzano/"
+  },
+  {
+   "title": "Boruvka, Otakar",
+   "href": "../../Biographies/Boruvka/"
+  },
+  {
+   "title": "Brashman, Nikolai",
+   "href": "../../Biographies/Brashman/"
+  },
+  {
+   "title": "Bydžovský, Bohumil",
+   "href": "../../Biographies/Bydzovsky/"
+  },
+  {
+   "title": "Cech, Eduard",
+   "href": "../../Biographies/Cech/"
+  },
+  {
+   "title": "Czuber, Emanuel",
+   "href": "../../Biographies/Czuber/"
+  },
+  {
+   "title": "Fiedler, Miroslav",
+   "href": "../../Biographies/Fiedler/"
+  },
+  {
+   "title": "Frucht, Roberto",
+   "href": "../../Biographies/Frucht/"
+  },
+  {
+   "title": "Gerstner, František Josef",
+   "href": "../../Biographies/Gerstner/"
+  },
+  {
+   "title": "Gödel, Kurt",
+   "href": "../../Biographies/Godel/"
+  },
+  {
+   "title": "Hájek, Jaroslav",
+   "href": "../../Biographies/Hajek/"
+  },
+  {
+   "title": "Herglotz, Gustav",
+   "href": "../../Biographies/Herglotz/"
+  },
+  {
+   "title": "Hlavatý, Václav",
+   "href": "../../Biographies/Hlavaty/"
+  },
+  {
+   "title": "Jarnik, Vojtech",
+   "href": "../../Biographies/Jarnik/"
+  },
+  {
+   "title": "Jeřábek, Václav",
+   "href": "../../Biographies/Jerabek/"
+  },
+  {
+   "title": "Krejci, Pavel",
+   "href": "../../Biographies/Krejci/"
+  },
+  {
+   "title": "Lerch, Matyáš",
+   "href": "../../Biographies/Lerch/"
+  },
+  {
+   "title": "Loewner, Karl",
+   "href": "../../Biographies/Loewner/"
+  },
+  {
+   "title": "Müller, Emil",
+   "href": "../../Biographies/Muller/"
+  },
+  {
+   "title": "Radon, Johann",
+   "href": "../../Biographies/Radon/"
+  },
+  {
+   "title": "Rychlik, Karel",
+   "href": "../../Biographies/Rychlik/"
+  },
+  {
+   "title": "Skuherský, Rudolf",
+   "href": "../../Biographies/Skuhersky/"
+  },
+  {
+   "title": "Taussky-Todd, Olga",
+   "href": "../../Biographies/Taussky-Todd/"
+  },
+  {
+   "title": "Tichy, Pavel",
+   "href": "../../Biographies/Tichy/"
+  },
+  {
+   "title": "Weyr, Eduard",
+   "href": "../../Biographies/Weyr_Eduard/"
+  },
+  {
+   "title": "Weyr, Emil",
+   "href": "../../Biographies/Weyr/"
+  },
+  {
+   "title": "Widman, Johannes",
+   "href": "../../Biographies/Widman/"
+  },
+  {
+   "title": "Winkler, Wilhelm",
+   "href": "../../Biographies/Winkler/"
+  },
+  {
+   "title": "Wolf, Frantisek",
+   "href": "../../Biographies/Wolf_Frantisek/"
+  },
+  {
+   "title": "Algeria",
+   "href": "../Algeria/"
+  },
+  {
+   "title": "Argentina",
+   "href": "../Argentina/"
+  },
+  {
+   "title": "Armenia",
+   "href": "../Armenia/"
+  },
+  {
+   "title": "Australia",
+   "href": "../Australia/"
+  },
+  {
+   "title": "Austria",
+   "href": "../Austria/"
+  },
+  {
+   "title": "Azerbaijan",
+   "href": "../Azerbaijan/"
+  },
+  {
+   "title": "Bangladesh",
+   "href": "../Bangladesh/"
+  },
+  {
+   "title": "Barbados",
+   "href": "../Barbados/"
+  },
+  {
+   "title": "Belarus",
+   "href": "../Belarus/"
+  },
+  {
+   "title": "Belgium",
+   "href": "../Belgium/"
+  },
+  {
+   "title": "Bolivia",
+   "href": "../Bolivia/"
+  },
+  {
+   "title": "Bosnia",
+   "href": "../Bosnia/"
+  },
+  {
+   "title": "Brazil",
+   "href": "../Brazil/"
+  },
+  {
+   "title": "Bulgaria",
+   "href": "../Bulgaria/"
+  },
+  {
+   "title": "Burkina Faso",
+   "href": "../Burkina Faso/"
+  },
+  {
+   "title": "Cameroon",
+   "href": "../Cameroon/"
+  },
+  {
+   "title": "Canada",
+   "href": "../Canada/"
+  },
+  {
+   "title": "Channel Islands",
+   "href": "../Channel_Islands/"
+  },
+  {
+   "title": "Chile",
+   "href": "../Chile/"
+  },
+  {
+   "title": "China",
+   "href": "../China/"
+  },
+  {
+   "title": "Colombia",
+   "href": "../Colombia/"
+  },
+  {
+   "title": "Croatia",
+   "href": "../Croatia/"
+  },
+  {
+   "title": "Cuba",
+   "href": "../Cuba/"
+  },
+  {
+   "title": "Czech Republic",
+   "href": "../Czech Republic/"
+  },
+  {
+   "title": "Czechia",
+   "href": "./"
+  },
+  {
+   "title": "Denmark",
+   "href": "../Denmark/"
+  },
+  {
+   "title": "Egypt",
+   "href": "../Egypt/"
+  },
+  {
+   "title": "England",
+   "href": "../England/"
+  },
+  {
+   "title": "Estonia",
+   "href": "../Estonia/"
+  },
+  {
+   "title": "Finland",
+   "href": "../Finland/"
+  },
+  {
+   "title": "France",
+   "href": "../France/"
+  },
+  {
+   "title": "Georgia",
+   "href": "../Georgia/"
+  },
+  {
+   "title": "Germany",
+   "href": "../Germany/"
+  },
+  {
+   "title": "Ghana",
+   "href": "../Ghana/"
+  },
+  {
+   "title": "Gibraltar",
+   "href": "../Gibraltar/"
+  },
+  {
+   "title": "Greece",
+   "href": "../Greece/"
+  },
+  {
+   "title": "Haiti",
+   "href": "../Haiti/"
+  },
+  {
+   "title": "Hungary",
+   "href": "../Hungary/"
+  },
+  {
+   "title": "Iceland",
+   "href": "../Iceland/"
+  },
+  {
+   "title": "India",
+   "href": "../India/"
+  },
+  {
+   "title": "Indonesia",
+   "href": "../Indonesia/"
+  },
+  {
+   "title": "Iran",
+   "href": "../Iran/"
+  },
+  {
+   "title": "Iraq",
+   "href": "../Iraq/"
+  },
+  {
+   "title": "Ireland",
+   "href": "../Ireland/"
+  },
+  {
+   "title": "Israel",
+   "href": "../Israel/"
+  },
+  {
+   "title": "Italy",
+   "href": "../Italy/"
+  },
+  {
+   "title": "Jamaica",
+   "href": "../Jamaica/"
+  },
+  {
+   "title": "Japan",
+   "href": "../Japan/"
+  },
+  {
+   "title": "Jordan",
+   "href": "../Jordan/"
+  },
+  {
+   "title": "Kazakhstan",
+   "href": "../Kazakhstan/"
+  },
+  {
+   "title": "Kenya",
+   "href": "../Kenya/"
+  },
+  {
+   "title": "Kosovo",
+   "href": "../Kosovo/"
+  },
+  {
+   "title": "Latvia",
+   "href": "../Latvia/"
+  },
+  {
+   "title": "Lebanon",
+   "href": "../Lebanon/"
+  },
+  {
+   "title": "Lesotho",
+   "href": "../Lesotho/"
+  },
+  {
+   "title": "Libya",
+   "href": "../Libya/"
+  },
+  {
+   "title": "Lithuania",
+   "href": "../Lithuania/"
+  },
+  {
+   "title": "Luxembourg",
+   "href": "../Luxembourg/"
+  },
+  {
+   "title": "Macedonia",
+   "href": "../Macedonia/"
+  },
+  {
+   "title": "Malta",
+   "href": "../Malta/"
+  },
+  {
+   "title": "Mexico",
+   "href": "../Mexico/"
+  },
+  {
+   "title": "Moldova",
+   "href": "../Moldova/"
+  },
+  {
+   "title": "Montenegro",
+   "href": "../Montenegro/"
+  },
+  {
+   "title": "Morocco",
+   "href": "../Morocco/"
+  },
+  {
+   "title": "Netherlands",
+   "href": "../Netherlands/"
+  },
+  {
+   "title": "New Caledonia",
+   "href": "../New-Caledonia/"
+  },
+  {
+   "title": "New Zealand",
+   "href": "../New Zealand/"
+  },
+  {
+   "title": "Nigeria",
+   "href": "../Nigeria/"
+  },
+  {
+   "title": "North Korea",
+   "href": "../North Korea/"
+  },
+  {
+   "title": "Norway",
+   "href": "../Norway/"
+  },
+  {
+   "title": "Pakistan",
+   "href": "../Pakistan/"
+  },
+  {
+   "title": "Poland",
+   "href": "../Poland/"
+  },
+  {
+   "title": "Portugal",
+   "href": "../Portugal/"
+  },
+  {
+   "title": "Romania",
+   "href": "../Romania/"
+  },
+  {
+   "title": "Russia",
+   "href": "../Russia/"
+  },
+  {
+   "title": "Scotland",
+   "href": "../Scotland/"
+  },
+  {
+   "title": "Serbia",
+   "href": "../Serbia/"
+  },
+  {
+   "title": "Singapore",
+   "href": "../Singapore/"
+  },
+  {
+   "title": "Slovakia",
+   "href": "../Slovakia/"
+  },
+  {
+   "title": "Slovenia",
+   "href": "../Slovenia/"
+  },
+  {
+   "title": "South Africa",
+   "href": "../South Africa/"
+  },
+  {
+   "title": "South Korea",
+   "href": "../South_Korea/"
+  },
+  {
+   "title": "Spain",
+   "href": "../Spain/"
+  },
+  {
+   "title": "Sweden",
+   "href": "../Sweden/"
+  },
+  {
+   "title": "Switzerland",
+   "href": "../Switzerland/"
+  },
+  {
+   "title": "Syria",
+   "href": "../Syria/"
+  },
+  {
+   "title": "Taiwan",
+   "href": "../Taiwan/"
+  },
+  {
+   "title": "Tajikistan",
+   "href": "../Tajikistan/"
+  },
+  {
+   "title": "Tanzania",
+   "href": "../Tanzania/"
+  },
+  {
+   "title": "Tunisia",
+   "href": "../Tunisia/"
+  },
+  {
+   "title": "Turkey",
+   "href": "../Turkey/"
+  },
+  {
+   "title": "Ukraine",
+   "href": "../Ukraine/"
+  },
+  {
+   "title": "Uruguay",
+   "href": "../Uruguay/"
+  },
+  {
+   "title": "USA",
+   "href": "../USA/"
+  },
+  {
+   "title": "Uzbekistan",
+   "href": "../Uzbekistan/"
+  },
+  {
+   "title": "Venezuela",
+   "href": "../Venezuela/"
+  },
+  {
+   "title": "Vietnam",
+   "href": "../Vietnam/"
+  },
+  {
+   "title": "Wales",
+   "href": "../Wales/"
+  },
+  {
+   "title": "Zimbabwe",
+   "href": "../Zimbabwe/"
+  }
+ ],
+ "images": [],
+ "source_path": "Countries/Czechia/index.html",
+ "categories": [],
+ "code": "Dragonfly-SWao7BfasTFm"
+}

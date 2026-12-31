@@ -1,0 +1,86 @@
+{
+ "id": "DH-BIOGRAPHIES-DAMBROSIO",
+ "identifier": "DH-BIOGRAPHIES-DAMBROSIO",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Ubiratan D'Ambrosio",
+ "subtitle": "Ubiratan D'Ambrosio was a Brazilian historian of mathematics who is best known for popularising the study of Ethnomathematics.",
+ "meta": {
+  "Born": "8 December 1932 São Paulo, Brazil",
+  "Died": "12 May 2021 São Paulo, Brazil",
+  "Summary": "Ubiratan D'Ambrosio was a Brazilian historian of mathematics who is best known for popularising the study of Ethnomathematics."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "8 December 1932 São Paulo, Brazil",
+  "Died",
+  "12 May 2021 São Paulo, Brazil",
+  "Summary",
+  "Ubiratan D'Ambrosio was a Brazilian historian of mathematics who is best known for popularising the study of Ethnomathematics.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "A Poster of Ubiratan D'Ambrosio",
+  "## Additional Resources",
+  "Other websites about Ubiratan D'Ambrosio:",
+  "1. Mathematical Genealogy Project",
+  "2. MathSciNet Author profile",
+  "3. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Ubiratan D'Ambrosio",
+  "1. The Kenneth O May Prize 2001",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 121,
+ "links": [
+  {
+   "title": "São Paulo, Brazil",
+   "href": "../../Map/#Sao_Paulo"
+  },
+  {
+   "title": "View five larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#DAmbrosio"
+  },
+  {
+   "title": "A Poster of Ubiratan D'Ambrosio",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "Mathematical Genealogy Project",
+   "href": "https://www.mathgenealogy.org/id.php?id=42705"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=53750"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:dambrosio.ubiratan"
+  },
+  {
+   "title": "The Kenneth O May Prize 2001",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/DAmbrosio/index.html",
+ "categories": [],
+ "code": "Dragonfly-wl55pRN4eGFr"
+}

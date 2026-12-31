@@ -1,0 +1,87 @@
+{
+ "id": "DH-BIOGRAPHIES-RASHED",
+ "identifier": "DH-BIOGRAPHIES-RASHED",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Roshdi Rashed",
+ "subtitle": "Roshdi Rashed is a mathematician and historian of science who specialises the medieval Arab world.",
+ "meta": {
+  "Born": "5 April 1936 Cairo, Egypt",
+  "Summary": "Roshdi Rashed is a mathematician and historian of science who specialises the medieval Arab world."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "5 April 1936 Cairo, Egypt",
+  "Summary",
+  "Roshdi Rashed is a mathematician and historian of science who specialises the medieval Arab world.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "Other Mathematicians born in Egypt A Poster of Roshdi Rashed",
+  "## Additional Resources",
+  "Other websites about Roshdi Rashed:",
+  "1. Mathematical Genealogy Project",
+  "2. MathSciNet Author profile",
+  "3. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Roshdi Rashed",
+  "1. The Kenneth O May Prize 2017",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 115,
+ "links": [
+  {
+   "title": "Cairo, Egypt",
+   "href": "../../Map/#Cairo"
+  },
+  {
+   "title": "View four larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Rashed"
+  },
+  {
+   "title": "Other Mathematicians born in Egypt",
+   "href": "../../Countries/Egypt/"
+  },
+  {
+   "title": "A Poster of Roshdi Rashed",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "Mathematical Genealogy Project",
+   "href": "https://www.mathgenealogy.org/id.php?id=89853"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=145080"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:rashed.roshdi"
+  },
+  {
+   "title": "The Kenneth O May Prize 2017",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Rashed/index.html",
+ "categories": [],
+ "code": "Dragonfly-VzUiPDdxYc8i"
+}

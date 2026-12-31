@@ -1,0 +1,90 @@
+{
+ "id": "DH-BIOGRAPHIES-BOS",
+ "identifier": "DH-BIOGRAPHIES-BOS",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Hendrik Jan Maarten Bos",
+ "subtitle": "Henk Bos was a Dutch historian of mathematics who contributed to the study of René Descartes.",
+ "meta": {
+  "Born": "17 July 1940 Enschede, The Netherlands",
+  "Died": "12 February 2024 Amsterdam, The Netherlands",
+  "Summary": "Henk Bos was a Dutch historian of mathematics who contributed to the study of René Descartes."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "17 July 1940 Enschede, The Netherlands",
+  "Died",
+  "12 February 2024 Amsterdam, The Netherlands",
+  "Summary",
+  "Henk Bos was a Dutch historian of mathematics who contributed to the study of René Descartes.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "Other Mathematicians born in Netherlands A Poster of Henk Bos",
+  "## Additional Resources",
+  "Other websites about Henk Bos:",
+  "1. Mathematical Genealogy Project",
+  "2. MathSciNet Author profile",
+  "3. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Henk Bos",
+  "1. The Kenneth O May Prize 2005",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 124,
+ "links": [
+  {
+   "title": "Enschede, The Netherlands",
+   "href": "../../Map/#Enschede"
+  },
+  {
+   "title": "View four larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Bos"
+  },
+  {
+   "title": "Other Mathematicians born in Netherlands",
+   "href": "../../Countries/Netherlands/"
+  },
+  {
+   "title": "A Poster of Henk Bos",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "Mathematical Genealogy Project",
+   "href": "https://www.mathgenealogy.org/id.php?id=46988"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=39860"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:bos.henk-j-m"
+  },
+  {
+   "title": "The Kenneth O May Prize 2005",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Bos/index.html",
+ "categories": [],
+ "code": "Dragonfly-zxv5vUdG9TvB"
+}

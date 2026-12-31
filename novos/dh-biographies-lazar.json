@@ -1,0 +1,160 @@
+{
+ "id": "DH-BIOGRAPHIES-LAZAR",
+ "identifier": "DH-BIOGRAPHIES-LAZAR",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Dezső Lázár",
+ "subtitle": "Dezső Lázár was a Jewish Hungarian mathematician who lived through extremely difficult times. He died before he was able to make the contributions for which he had the potential.",
+ "meta": {
+  "Born": "14 March 1913 Pesterzsébet, Budapest, Hungary",
+  "Died": "Winter 1942-43 Probably in Ukraine",
+  "Summary": "Dezső Lázár was a Jewish Hungarian mathematician who lived through extremely difficult times. He died before he was able to make the contributions for which he had the potential."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "14 March 1913 Pesterzsébet, Budapest, Hungary",
+  "Died",
+  "Winter 1942-43 Probably in Ukraine",
+  "Summary",
+  "Dezső Lázár was a Jewish Hungarian mathematician who lived through extremely difficult times. He died before he was able to make the contributions for which he had the potential.",
+  "## Biography",
+  "Dezső Lázár was the son of György Lázár and Róza Weszel. György Lázár was a woodworker who worked in Pesterzsébet, a district of Budapest to the southeast of the city centre. The family were Jewish and this would have a major impact on Dezső Lázár's education, career and his death at the age of 29.",
+  "Dezső Lázár studied at the Eötvös József Gimnázium in Budapest. This school, founded in the 1850s, had taken the name of the Eötvös József, the Hungarian statesman, writer, and educational reformer, in 1921. The school had a mathematics club and Lázár was an enthusiastic contributor. He was also a prolific contributor to KöMaL (Középiskolai Matematikai és Fizikai Lapok), a prestigious mathematical journal for secondary school students that helped launch the mathematical careers of many Hungarians. KöMaL had been forced to stop publication during World War I but had restarted in 1925. Two years earlier, in 1923, the Országos Középiskolai Tanulmányi Verseny (OKTV) school competitions for mathematics had restarted and the enthusiasts for the KöMaL problems were soon winning the top OKTV awards. Lázár became one of the most diligent problem-solvers joining a collection of outstanding fellow students.",
+  "There were several remarkably able young mathematics students in Budapest when Lázár was studying there, although they attending different secondary schools. Pál Erdős was almost exactly the same age as Lázár, both being born in March 1913, while Pál Turán and Géza Grünwald were about three years older. Eszter Klein and György Szekeres were about two years older than Lázár while László Fejes Tóth was about two years younger. All these, and many other students interested in mathematics, formed the Anonymous Group, comprising mostly, but not entirely, of Jewish students. They met regularly in the City Park in Budapest, their usual place being in the courtyard of Vajdahunyad Castle beside the statue of 'Anonymus', a 12th century chronicler whose identity is unknown. In fact they were following a tradition that had been started by Manó Beke, Lipót Fejér and János Neumann. The group took their name, of course, from the 'Anonymus' statue where they met, but the choice of name may well indicate the feelings of the young Jewish students whose education in Hungary at this time was made difficult through anti-Semitic legislation. In addition to their meetings in the City Park, members of the group went hiking together of Sundays in the Buda hills. John von Neumann (we gave him his Hungarian name above) left Budapest in 1926 but often returned and would meet up with members of the group.",
+  "Members of the Anonymous Group were all excellent mathematicians but, mostly being Jewish, had problems entering university. Hungary had introduced the numerus clausus in 1920 which, although the text did not mentions Jews explicitly, was widely believed at aiming to restrict the attendance of Jews at university. The numerus clausus law restricted the proportion of minorities at university to their proportion in the Hungarian population. The proportion of Jews in the Hungarian population in 1920 was about 6% but in the universities about 15% of students were Jewish. Lázár had excellent qualifications so he was allowed to begin his studies of mathematics at the Pázmány Péter University (now Eötvös Loránd University) in 1930. After one year of study, however, the numerus clausus forced Lázár to leave the Pázmány Péter University in Budapest and continue his studies of mathematics at the University of Szeged.",
+  "Géza Grünwald had graduated from the Szent István Gimnázium in Budapest in 1929. He had been taught there by Lajos Erdős, Paul Erdős's father. He was an outstanding student but being Jewish, was not allowed to study at the Pázmány Péter University because of the numerus clausus. He tried to study in Italy but suffered great hardship and, in 1931, Lajos Erdős suggested to Alfréd Haar that Grünwald be allowed to study at University of Szeged. He was admitted and joined his friend Lázár who also began his studies in Szeged in 1931. It was in Szeged that Lázár met the girl he would marry. They had two children.",
+  "While at university in Szeged, Lázár kept in contact with members of the Anonymous Group and on one occasion when he was back in Budapest he showed Erdős a result he had proved generalising a theorem proved by his friend Géza Grünwald. Erdős thought the result was important and when John von Neumann next visited Budapest, Erdős showed him Lázár's result. Von Neumann suggested that Lázár write up his result and send it to Compositio Mathematica. Lázár wrote the result up as a one-page article and sent it to Compositio Mathematica in October 1934. It was published in 1936 with the title On a problem in the theory of aggregates; we give the complete text which Lázár wrote in English [7]:-",
+  "The problem dealt with in this paper has been raised by P Turán. To every point of the interval $0 ≤ x ≤ 1$ we adjoin a finite number of points of the same interval. This means that we define a function $y = \\phi(x)$ for $0 ≤ x ≤ 1$ where $0 ≤ y ≤ 1$ , $\\phi(x)$ takes a finite number of values for every x, and the equation $x = \\phi(x)$ is impossible. Two points $x$ and $y$ are called independent if neither of the two equations $y = \\phi(x)$ and $x = \\phi(y)$ holds.",
+  "I am going to prove the following theorem. We can find a set of points in the interval $0 ≤ x ≤ 1$ with the power of the continuum, so that any pair of its points is independent. The theorem, that there exist countably many points with the above property, has been proved by Mr G Grünwald in a quite elementary way, using a theorem of Ramsey (in the paper 'On a problem of formal logic').",
+  "To every point $x$ we adjoin an interval containing $x$ and having endpoints with rational coordinates, in such a manner that all values of $\\phi(x)$ are situated outside of this interval. We assert that there is an interval which is adjoined to a set of points of the power of the continuum. This assertion follows immediately from the fact that intervals with rational endpoints are countably many, and from G König's theorem, which states that the power of the continuum cannot be the sum of countably many smaller powers. The points to which this interval belongs are evidently independent, for the adjoined values are all outside the interval.",
+  "We see that we did not make use of the fact that $\\phi(x)$ has only a finite number of values for every $x$ , but only of the fact that $x$ is not a condensation point of the values of $\\phi(x)$ .",
+  "After Lázár graduated from the University of Szeged, because he was Jewish he could not get a teaching position and worked as an apprentice carpenter. Márk Antal was a Hungarian Jewish mathematician who had been at secondary school with Lipót Fejér. He moved to Cluj in 1919 when it was part of Hungary, remained in Cluj when it became Cluj-Napoca in Romania in 1920, and became a key figure in the Hungarian and Jewish intellectual life of Transylvania. He had been appointed as principal of both the Jewish Boys' High School and the Jewish Girls' High School in Cluj-Napoca in 1920. These were closed in 1927 but reopened in 1940 with Márk Antal as principal when Cluj was returned to Hungary. Antal advertised for teaching positions and, out of the large number of applicants, he found Dezső Lázár, then a carpenter-apprentice, the most suitable for the position of mathematics teacher at the Jewish Girls' High School. Lázár took up this position in 1940.",
+  "When László Fejes Tóth was appointed as an assistant professor at the Institute of Geometry of the Ferenc József University of Cluj in 1941 he met Dezső Lázár who was teaching mathematics in the Jewish High School. Lázár asked Fejes Tóth an interesting question. How do you place $n$ points on a surface in such a way that the minimum distance between them is maximum? It was a hard question but one which fascinated Fejes Tóth. In fact this question by Lázár turned out to be the starting point of Fejes Tóth's outstanding research on problems of this type.",
+  "Being Jewish, Lázár was prohibited from serving in the Hungarian armed forces by laws passed by the government. Hungarian Jews were made to undertake forced labour. In June 1941 Germany attacked the Soviet Union and Hungary sent units of Jewish forced labourers into Ukraine. One of the tasks assigned to these forced labour units was to require the men to march into areas thought to have been mined by the Soviets and clear them so that the German troops could advance. In 1942 Lázár was called up and we learn of his fate recounted by László Fejes Tóth [2]:-",
+  "About Dezső Lázár I would like to say that when I moved to Cluj, he was there, working as a teacher in the Jewish Gimnázium. Later, he was called upon for forced labour service. He was made to detect mines, was wounded in the thigh [when a mine exploded], and left to bleed to death. While he was in the forced labour service, we [László Fejes Tóth and his wife] kept in close contact with his family. We often visited his wife and two small children. We learned about what happened to him from his wife. I don't remember exactly when this happened, because the years have become blurred in my memory. His wife was a refined, beautiful lady and the thought horrifies me to this day that [in 1944] she was dragged away in a box-car and after a lot of suffering they murdered her with her two small children in the gas chambers of Auschwitz.",
+  "While he had been in Cluj, Lázár had continued to undertake research. Following his death his friends, having some manuscripts written by Lázár, decided to publish a short paper with these results. The paper, written in French and published by the University of Szeged, was Sur l'approximation des courbes convexes par des polygones (1947). The paper was reviewed by Erdős for Mathematical Reviews. He writes [1]:-",
+  "The author proves the following theorem. To every closed convex curve there exists an inscribed n-sided polygon of area $t_{n}$ and a circumscribed $n$ -sided polygon of area $T_{n}$ so that $\\Large \\frac {T_n - t_n}{T_n}\\normalsize ≤ sin^2 \\Large \\frac{\\pi}{n}$ .",
+  "Although Dezső Lázár died before he could make a name for himself as an excellent problem setter and problem solver, he is remembered today. For example, Filep László writes in [5]:-",
+  "The memory of Dezső Lázár did not go to waste thanks to the former memorial committee of the János Bolyai Mathematical Society. The committee, at the suggestion of Rózsa Péter, initiated in 1974 that secondary school mathematics clubs undertake to cherish the memory of a mathematician who died during the Second World War. The club leader of the Teleki Blanka High School in Székesfehérvár, Hugó Láng, chose Dezső Lázár from the list of names offered. During the research, Hugó Láng also wrote a letter to Pál Erdős, who wrote the following in his reply:",
+  "Wouldn't it be good to establish a small prize in memory of Lázár, which the best member of the class would receive every year or every second year. If you would consider this a good idea, I would be happy to cover the financial costs.",
+  "Thus, the Dezső Lázár Prize was established at the school, which is awarded to two students annually. The 1977 prizes were presented by Pál Erdős himself at the school.",
+  "István Hargittai writes in [4]:-",
+  "There are few memorials in public places remembering the hundreds of thousands of victims of the Hungarian Holocaust and yet fewer, remembering individuals. There is a memorial plaque at the Rényi Institute of Mathematics in Budapest with two sets of names of martyrs. One is for \"Our Greats\" and the other for those who had just \"Embarked on the Road of Creating.\" Dezső Lázár's name is carved into this second list.",
+  "Other Mathematicians born in Hungary A Poster of Dezső Lázár",
+  "## References",
+  "1. P Erdős, Review: Sur l'approximation des courbes convexes par des polygones, by D Lázár, Mathematical Reviews MR0022078 (9,155b).",
+  "2. I Hargittai, Interview of László Fejes Tóth, Hungarian Science (3) (2005), 318.",
+  "https://web.archive.org/web/20070607151642/http://www.matud.iif.hu/05mar/08.html",
+  "3. I Hargittai, Unaccounted For. Scientist Martyrs of Hungary in the Horthy Era and the Holocaust, in J Kenyeres, M Lojkó, T Magyarics and E E Szabó (eds.), At the Crossroads of Human Fate and History (Eötvös Loránd Tudományegyetem, 2018), 171-200.",
+  "4. I Hargittai, László Fejes Tóth, in Mosaic of a Scientific Life (Springer, 2020), 25-26.",
+  "5. P László, Magyar matematika Erdélyben a két világháború között, Hungarian Science (5) (2001), 603-610.",
+  "6. D Lázár, Sur l'approximation des courbes convexes par des polygones, Acta Universitatis Szegediensis. Sectio Scientiarum Mathematicarum 11 (1947) 129-132.",
+  "7. D Lázár, On a problem in the theory of aggregates, Compositio Mathematica 3 (1936), 304.",
+  "8. Lázár Dezső, Wikipédiából (2025).",
+  "https://hu.wikipedia.org/wiki/L%C3%A1z%C3%A1r_Dezs%C5%91",
+  "## Additional Resources",
+  "Other websites about Dezső Lázár:",
+  "1. zbMATH entry",
+  "## Cross-references",
+  "1. Other: Previous changes: up to July 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update March 2026"
+ ],
+ "full_text": true,
+ "word_count": 2260,
+ "links": [
+  {
+   "title": "Pesterzsébet, Budapest, Hungary",
+   "href": "../../Map/#Budapest"
+  },
+  {
+   "title": "View one larger picture",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Pál Erdős",
+   "href": "../Erdos/"
+  },
+  {
+   "title": "Pál Turán",
+   "href": "../Turan/"
+  },
+  {
+   "title": "György Szekeres",
+   "href": "../Szekeres/"
+  },
+  {
+   "title": "László Fejes Tóth",
+   "href": "../Toth/"
+  },
+  {
+   "title": "Lipót Fejér",
+   "href": "../Fejer/"
+  },
+  {
+   "title": "János Neumann",
+   "href": "../Von_Neumann/"
+  },
+  {
+   "title": "Eötvös Loránd",
+   "href": "../Eotvos/"
+  },
+  {
+   "title": "Alfréd Haar",
+   "href": "../Haar/"
+  },
+  {
+   "title": "Ramsey",
+   "href": "../Ramsey/"
+  },
+  {
+   "title": "G König",
+   "href": "../Konig_Julius/"
+  },
+  {
+   "title": "Márk Antal",
+   "href": "../Antal/"
+  },
+  {
+   "title": "János Bolyai Mathematical Society",
+   "href": "../../Societies/Bolyai/"
+  },
+  {
+   "title": "Rózsa Péter",
+   "href": "../Peter/"
+  },
+  {
+   "title": "Rényi",
+   "href": "../Renyi/"
+  },
+  {
+   "title": "Other Mathematicians born in Hungary",
+   "href": "../../Countries/Hungary/"
+  },
+  {
+   "title": "A Poster of Dezső Lázár",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "https://web.archive.org/web/ 20070607151642 /http://www.matud.iif.hu/ 05 mar/ 08 .html",
+   "href": "https://web.archive.org/web/20070607151642/http://www.matud.iif.hu/05mar/08.html"
+  },
+  {
+   "title": "https://hu.wikipedia.org/wiki/L%C 3 %A 1 z%C 3 %A 1 r_Dezs%C 5 % 91",
+   "href": "https://hu.wikipedia.org/wiki/L%C3%A1z%C3%A1r_Dezs%C5%91"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:ai:lazar.deszo"
+  },
+  {
+   "title": "Other: Previous changes: up to July 2026",
+   "href": "../../Miscellaneous/Previous-changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Lazar/index.html",
+ "categories": [],
+ "code": "Dragonfly-ptKB6Gb85gIH"
+}

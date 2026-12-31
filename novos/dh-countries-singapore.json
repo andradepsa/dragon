@@ -1,0 +1,520 @@
+{
+ "id": "DH-COUNTRIES-SINGAPORE",
+ "identifier": "DH-COUNTRIES-SINGAPORE",
+ "section": "Countries",
+ "type": "generic",
+ "title": "Singapore",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "## Mathematicians Born In Singapore",
+  "• Lam Lay Yong (1936 - )",
+  "## Countries",
+  "• Algeria",
+  "• Argentina",
+  "• Armenia",
+  "• Australia",
+  "• Austria",
+  "• Azerbaijan",
+  "• Bangladesh",
+  "• Barbados",
+  "• Belarus",
+  "• Belgium",
+  "• Bolivia",
+  "• Bosnia",
+  "• Brazil",
+  "• Bulgaria",
+  "• Burkina Faso",
+  "• Cameroon",
+  "• Canada",
+  "• Channel Islands",
+  "• Chile",
+  "• China",
+  "• Colombia",
+  "• Croatia",
+  "• Cuba",
+  "• Czech Republic",
+  "• Czechia",
+  "• Denmark",
+  "• Egypt",
+  "• England",
+  "• Estonia",
+  "• Finland",
+  "• France",
+  "• Georgia",
+  "• Germany",
+  "• Ghana",
+  "• Gibraltar",
+  "• Greece",
+  "• Haiti",
+  "• Hungary",
+  "• Iceland",
+  "• India",
+  "• Indonesia",
+  "• Iran",
+  "• Iraq",
+  "• Ireland",
+  "• Israel",
+  "• Italy",
+  "• Jamaica",
+  "• Japan",
+  "• Jordan",
+  "• Kazakhstan",
+  "• Kenya",
+  "• Kosovo",
+  "• Latvia",
+  "• Lebanon",
+  "• Lesotho",
+  "• Libya",
+  "• Lithuania",
+  "• Luxembourg",
+  "• Macedonia",
+  "• Malta",
+  "• Mexico",
+  "• Moldova",
+  "• Montenegro",
+  "• Morocco",
+  "• Netherlands",
+  "• New Caledonia",
+  "• New Zealand",
+  "• Nigeria",
+  "• North Korea",
+  "• Norway",
+  "• Pakistan",
+  "• Poland",
+  "• Portugal",
+  "• Romania",
+  "• Russia",
+  "• Scotland",
+  "• Serbia",
+  "• Slovakia",
+  "• Slovenia",
+  "• South Africa",
+  "• South Korea",
+  "• Spain",
+  "• Sweden",
+  "• Switzerland",
+  "• Syria",
+  "• Taiwan",
+  "• Tajikistan",
+  "• Tanzania",
+  "• Tunisia",
+  "• Turkey",
+  "• Ukraine",
+  "• Uruguay",
+  "• USA",
+  "• Uzbekistan",
+  "• Venezuela",
+  "• Vietnam",
+  "• Wales",
+  "• Zimbabwe"
+ ],
+ "full_text": true,
+ "word_count": 218,
+ "links": [
+  {
+   "title": "Lam Lay Yong",
+   "href": "../../Biographies/Lam/"
+  },
+  {
+   "title": "Algeria",
+   "href": "../Algeria/"
+  },
+  {
+   "title": "Argentina",
+   "href": "../Argentina/"
+  },
+  {
+   "title": "Armenia",
+   "href": "../Armenia/"
+  },
+  {
+   "title": "Australia",
+   "href": "../Australia/"
+  },
+  {
+   "title": "Austria",
+   "href": "../Austria/"
+  },
+  {
+   "title": "Azerbaijan",
+   "href": "../Azerbaijan/"
+  },
+  {
+   "title": "Bangladesh",
+   "href": "../Bangladesh/"
+  },
+  {
+   "title": "Barbados",
+   "href": "../Barbados/"
+  },
+  {
+   "title": "Belarus",
+   "href": "../Belarus/"
+  },
+  {
+   "title": "Belgium",
+   "href": "../Belgium/"
+  },
+  {
+   "title": "Bolivia",
+   "href": "../Bolivia/"
+  },
+  {
+   "title": "Bosnia",
+   "href": "../Bosnia/"
+  },
+  {
+   "title": "Brazil",
+   "href": "../Brazil/"
+  },
+  {
+   "title": "Bulgaria",
+   "href": "../Bulgaria/"
+  },
+  {
+   "title": "Burkina Faso",
+   "href": "../Burkina Faso/"
+  },
+  {
+   "title": "Cameroon",
+   "href": "../Cameroon/"
+  },
+  {
+   "title": "Canada",
+   "href": "../Canada/"
+  },
+  {
+   "title": "Channel Islands",
+   "href": "../Channel_Islands/"
+  },
+  {
+   "title": "Chile",
+   "href": "../Chile/"
+  },
+  {
+   "title": "China",
+   "href": "../China/"
+  },
+  {
+   "title": "Colombia",
+   "href": "../Colombia/"
+  },
+  {
+   "title": "Croatia",
+   "href": "../Croatia/"
+  },
+  {
+   "title": "Cuba",
+   "href": "../Cuba/"
+  },
+  {
+   "title": "Czech Republic",
+   "href": "../Czech Republic/"
+  },
+  {
+   "title": "Czechia",
+   "href": "../Czechia/"
+  },
+  {
+   "title": "Denmark",
+   "href": "../Denmark/"
+  },
+  {
+   "title": "Egypt",
+   "href": "../Egypt/"
+  },
+  {
+   "title": "England",
+   "href": "../England/"
+  },
+  {
+   "title": "Estonia",
+   "href": "../Estonia/"
+  },
+  {
+   "title": "Finland",
+   "href": "../Finland/"
+  },
+  {
+   "title": "France",
+   "href": "../France/"
+  },
+  {
+   "title": "Georgia",
+   "href": "../Georgia/"
+  },
+  {
+   "title": "Germany",
+   "href": "../Germany/"
+  },
+  {
+   "title": "Ghana",
+   "href": "../Ghana/"
+  },
+  {
+   "title": "Gibraltar",
+   "href": "../Gibraltar/"
+  },
+  {
+   "title": "Greece",
+   "href": "../Greece/"
+  },
+  {
+   "title": "Haiti",
+   "href": "../Haiti/"
+  },
+  {
+   "title": "Hungary",
+   "href": "../Hungary/"
+  },
+  {
+   "title": "Iceland",
+   "href": "../Iceland/"
+  },
+  {
+   "title": "India",
+   "href": "../India/"
+  },
+  {
+   "title": "Indonesia",
+   "href": "../Indonesia/"
+  },
+  {
+   "title": "Iran",
+   "href": "../Iran/"
+  },
+  {
+   "title": "Iraq",
+   "href": "../Iraq/"
+  },
+  {
+   "title": "Ireland",
+   "href": "../Ireland/"
+  },
+  {
+   "title": "Israel",
+   "href": "../Israel/"
+  },
+  {
+   "title": "Italy",
+   "href": "../Italy/"
+  },
+  {
+   "title": "Jamaica",
+   "href": "../Jamaica/"
+  },
+  {
+   "title": "Japan",
+   "href": "../Japan/"
+  },
+  {
+   "title": "Jordan",
+   "href": "../Jordan/"
+  },
+  {
+   "title": "Kazakhstan",
+   "href": "../Kazakhstan/"
+  },
+  {
+   "title": "Kenya",
+   "href": "../Kenya/"
+  },
+  {
+   "title": "Kosovo",
+   "href": "../Kosovo/"
+  },
+  {
+   "title": "Latvia",
+   "href": "../Latvia/"
+  },
+  {
+   "title": "Lebanon",
+   "href": "../Lebanon/"
+  },
+  {
+   "title": "Lesotho",
+   "href": "../Lesotho/"
+  },
+  {
+   "title": "Libya",
+   "href": "../Libya/"
+  },
+  {
+   "title": "Lithuania",
+   "href": "../Lithuania/"
+  },
+  {
+   "title": "Luxembourg",
+   "href": "../Luxembourg/"
+  },
+  {
+   "title": "Macedonia",
+   "href": "../Macedonia/"
+  },
+  {
+   "title": "Malta",
+   "href": "../Malta/"
+  },
+  {
+   "title": "Mexico",
+   "href": "../Mexico/"
+  },
+  {
+   "title": "Moldova",
+   "href": "../Moldova/"
+  },
+  {
+   "title": "Montenegro",
+   "href": "../Montenegro/"
+  },
+  {
+   "title": "Morocco",
+   "href": "../Morocco/"
+  },
+  {
+   "title": "Netherlands",
+   "href": "../Netherlands/"
+  },
+  {
+   "title": "New Caledonia",
+   "href": "../New-Caledonia/"
+  },
+  {
+   "title": "New Zealand",
+   "href": "../New Zealand/"
+  },
+  {
+   "title": "Nigeria",
+   "href": "../Nigeria/"
+  },
+  {
+   "title": "North Korea",
+   "href": "../North Korea/"
+  },
+  {
+   "title": "Norway",
+   "href": "../Norway/"
+  },
+  {
+   "title": "Pakistan",
+   "href": "../Pakistan/"
+  },
+  {
+   "title": "Poland",
+   "href": "../Poland/"
+  },
+  {
+   "title": "Portugal",
+   "href": "../Portugal/"
+  },
+  {
+   "title": "Romania",
+   "href": "../Romania/"
+  },
+  {
+   "title": "Russia",
+   "href": "../Russia/"
+  },
+  {
+   "title": "Scotland",
+   "href": "../Scotland/"
+  },
+  {
+   "title": "Serbia",
+   "href": "../Serbia/"
+  },
+  {
+   "title": "Singapore",
+   "href": "./"
+  },
+  {
+   "title": "Slovakia",
+   "href": "../Slovakia/"
+  },
+  {
+   "title": "Slovenia",
+   "href": "../Slovenia/"
+  },
+  {
+   "title": "South Africa",
+   "href": "../South Africa/"
+  },
+  {
+   "title": "South Korea",
+   "href": "../South_Korea/"
+  },
+  {
+   "title": "Spain",
+   "href": "../Spain/"
+  },
+  {
+   "title": "Sweden",
+   "href": "../Sweden/"
+  },
+  {
+   "title": "Switzerland",
+   "href": "../Switzerland/"
+  },
+  {
+   "title": "Syria",
+   "href": "../Syria/"
+  },
+  {
+   "title": "Taiwan",
+   "href": "../Taiwan/"
+  },
+  {
+   "title": "Tajikistan",
+   "href": "../Tajikistan/"
+  },
+  {
+   "title": "Tanzania",
+   "href": "../Tanzania/"
+  },
+  {
+   "title": "Tunisia",
+   "href": "../Tunisia/"
+  },
+  {
+   "title": "Turkey",
+   "href": "../Turkey/"
+  },
+  {
+   "title": "Ukraine",
+   "href": "../Ukraine/"
+  },
+  {
+   "title": "Uruguay",
+   "href": "../Uruguay/"
+  },
+  {
+   "title": "USA",
+   "href": "../USA/"
+  },
+  {
+   "title": "Uzbekistan",
+   "href": "../Uzbekistan/"
+  },
+  {
+   "title": "Venezuela",
+   "href": "../Venezuela/"
+  },
+  {
+   "title": "Vietnam",
+   "href": "../Vietnam/"
+  },
+  {
+   "title": "Wales",
+   "href": "../Wales/"
+  },
+  {
+   "title": "Zimbabwe",
+   "href": "../Zimbabwe/"
+  }
+ ],
+ "images": [],
+ "source_path": "Countries/Singapore/index.html",
+ "categories": [],
+ "code": "Dragonfly-U3i3oIHnHG88"
+}

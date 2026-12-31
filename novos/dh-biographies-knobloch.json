@@ -1,0 +1,87 @@
+{
+ "id": "DH-BIOGRAPHIES-KNOBLOCH",
+ "identifier": "DH-BIOGRAPHIES-KNOBLOCH",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Eberhard Knobloch",
+ "subtitle": "Eberhard Knobloch is a German historian of science and mathematics who did important work on Euler.",
+ "meta": {
+  "Born": "6 November 1943 Görlitz, Saxony, Germany",
+  "Summary": "Eberhard Knobloch is a German historian of science and mathematics who did important work on Euler."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "6 November 1943 Görlitz, Saxony, Germany",
+  "Summary",
+  "Eberhard Knobloch is a German historian of science and mathematics who did important work on Euler.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "Other Mathematicians born in Germany A Poster of Eberhard Knobloch",
+  "## Additional Resources",
+  "Other websites about Eberhard Knobloch:",
+  "1. Mathematical Genealogy Project",
+  "2. MathSciNet Author profile",
+  "3. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Eberhard Knobloch",
+  "1. The Kenneth O May Prize 2017",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 117,
+ "links": [
+  {
+   "title": "Görlitz, Saxony, Germany",
+   "href": "../../Map/#Gorlitz"
+  },
+  {
+   "title": "View three larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Knobloch"
+  },
+  {
+   "title": "Other Mathematicians born in Germany",
+   "href": "../../Countries/Germany/"
+  },
+  {
+   "title": "A Poster of Eberhard Knobloch",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "Mathematical Genealogy Project",
+   "href": "https://www.mathgenealogy.org/id.php?id=21062"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=199089"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:knobloch.eberhard"
+  },
+  {
+   "title": "The Kenneth O May Prize 2017",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Knobloch/index.html",
+ "categories": [],
+ "code": "Dragonfly-any0T5O50AnR"
+}

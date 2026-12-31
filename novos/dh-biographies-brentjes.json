@@ -1,0 +1,83 @@
+{
+ "id": "DH-BIOGRAPHIES-BRENTJES",
+ "identifier": "DH-BIOGRAPHIES-BRENTJES",
+ "section": "Biographies",
+ "type": "biography",
+ "title": "Sonja Brentjes",
+ "subtitle": "Sonja Brentjes is a German historian of science, mathematics and cartography known for her work on medieval Islam.",
+ "meta": {
+  "Born": "1951 Halle, German Democratic Republic (now Germany)",
+  "Summary": "Sonja Brentjes is a German historian of science, mathematics and cartography known for her work on medieval Islam."
+ },
+ "body": [
+  "## Quick Info",
+  "Born",
+  "1951 Halle, German Democratic Republic (now Germany)",
+  "Summary",
+  "Sonja Brentjes is a German historian of science, mathematics and cartography known for her work on medieval Islam.",
+  "## Biography",
+  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
+  "To see them press THIS LINK.",
+  "A Poster of Sonja Brentjes",
+  "## Additional Resources",
+  "Other websites about Sonja Brentjes:",
+  "1. Mathematical Genealogy Project",
+  "2. MathSciNet Author profile",
+  "3. zbMATH entry",
+  "## Honours",
+  "Honours awarded to Sonja Brentjes",
+  "1. The Kenneth O May Prize 2021",
+  "## Cross-references",
+  "1. Other: Recent Changes — up to October 2026",
+  "Written by J J O'Connor and E F Robertson",
+  "Last Update October 2026"
+ ],
+ "full_text": true,
+ "word_count": 115,
+ "links": [
+  {
+   "title": "Halle, German Democratic Republic (now Germany)",
+   "href": "../../Map/#Halle"
+  },
+  {
+   "title": "View four larger pictures",
+   "href": "pictdisplay/"
+  },
+  {
+   "title": "Kenneth O May",
+   "href": "../May/"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "../../Honours/May_Prize/#Brentjes"
+  },
+  {
+   "title": "A Poster of Sonja Brentjes",
+   "href": "poster/lived/"
+  },
+  {
+   "title": "Mathematical Genealogy Project",
+   "href": "https://www.mathgenealogy.org/id.php?id=90240"
+  },
+  {
+   "title": "MathSciNet Author profile",
+   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=209797"
+  },
+  {
+   "title": "zbMATH entry",
+   "href": "https://zbmath.org/authors/?q=ai:brentjes.sonja"
+  },
+  {
+   "title": "The Kenneth O May Prize 2021",
+   "href": "../../Honours/May_Prize/"
+  },
+  {
+   "title": "Other: Recent Changes — up to October 2026",
+   "href": "../../Miscellaneous/recent_changes/"
+  }
+ ],
+ "images": [],
+ "source_path": "Biographies/Brentjes/index.html",
+ "categories": [],
+ "code": "Dragonfly-tHm6ZqnsSa7H"
+}
