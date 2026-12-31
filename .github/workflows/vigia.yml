@@ -7,7 +7,8 @@ on:
   schedule:
     - cron: "17 6 * * *"   # diario, sequencial, sem sobrecarregar a fonte
 permissions:
-  contents: write          # so vigia-status/historico/estado (historico obrigatorio)
+  contents: write          # status/historico/estado/novos/codigos
+  actions: write           # aprovado publica sozinho: dispara quick patch
 concurrency:
   group: vigia-mactutor
   cancel-in-progress: false
@@ -44,9 +45,8 @@ jobs:
             --indice indice-publicado.json --registrar \
             --historico vigia-historico.jsonl || test $? -eq 1
           # exit 1 = houve barrado/colisao (nao entra, fica no historico)
-          # novos/<id>.json + build/codigos.json commitados abaixo sao a
-          # fonte; chunk/indice publicados entram na subida unica (build
-          # precisa consumir novos/ - ver erros-corrigidos.md)
+          # novos/<id>.json + build/codigos.json commitados abaixo; passo final
+          # dispara quick patch (patch_site consome novos/) = publica sozinho
       - name: Guardar aprovados/historico (artefato, nada some)
         uses: actions/upload-artifact@v4
         with:
@@ -58,9 +58,18 @@ jobs:
             vigia-status.json
           if-no-files-found: ignore
       - name: Historico/status no repo (Vigia Central verifica daqui)
+        id: commit
         run: |
           git config user.name "Dragon History Vigia"
           git config user.email "andradepsageral@gmail.com"
           for f in vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos build/codigos.json; do [ -e "$f" ] && git add "$f" || true; done
-          git diff --cached --quiet || git commit -m "Vigia MacTutor: status/historico/cadastro novos [skip ci]"
-          git push || echo "push falhou: historico fica no artefato desta rodada"
+          if git diff --cached --quiet; then echo "sem mudanca"; exit 0; fi
+          NOVOS=$(git diff --cached --name-only -- novos build/codigos.json | wc -l)
+          git commit -m "Vigia MacTutor: status/historico/cadastro novos [skip ci]"
+          git push
+          echo "novos_alterados=$NOVOS" >> "$GITHUB_OUTPUT"
+      - name: Aprovado publica sozinho (quick patch consome novos/, sem autorizacao manual)
+        if: steps.commit.outputs.novos_alterados != '0' && steps.commit.outputs.novos_alterados != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run patch.yml --ref main
