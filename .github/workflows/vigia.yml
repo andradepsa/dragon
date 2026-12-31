@@ -61,6 +61,6 @@ jobs:
         run: |
           git config user.name "Dragon History Vigia"
           git config user.email "andradepsageral@gmail.com"
-          git add vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos build/codigos.json 2>/dev/null || true
+          for f in vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos build/codigos.json; do [ -e "$f" ] && git add "$f" || true; done
           git diff --cached --quiet || git commit -m "Vigia MacTutor: status/historico/cadastro novos [skip ci]"
           git push || echo "push falhou: historico fica no artefato desta rodada"
