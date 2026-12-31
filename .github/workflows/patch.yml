@@ -12,28 +12,61 @@ concurrency:
 jobs:
   patch-deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Download previous Pages artifact (already published site)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api repos/andradepsa/dragon/actions/artifacts/18339424747/zip > artifact.zip
-          unzip -q artifact.zip
+          ok=""
+          for attempt in 1 2 3 4 5; do
+            if gh api repos/andradepsa/dragon/actions/artifacts/18339424747/zip > artifact.zip && unzip -tq artifact.zip >/dev/null && unzip -oq artifact.zip && test -s artifact.tar && tar -tf artifact.tar >/dev/null; then ok=1; break; fi
+            echo "::warning::Pinned artifact attempt $attempt failed; retrying"
+            sleep 5
+          done
+          if [ -z "$ok" ]; then
+            echo "::warning::Pinned artifact unavailable; falling back to latest github-pages artifact"
+            latest=$(gh api "repos/andradepsa/dragon/actions/artifacts?per_page=100" --jq '[.artifacts[] | select(.expired==false and (.name|startswith("github-pages")))][0].id // empty')
+            test -n "$latest"
+            for attempt in 1 2 3 4 5; do
+              if gh api "repos/andradepsa/dragon/actions/artifacts/$latest/zip" > artifact.zip && unzip -oq artifact.zip && test -s artifact.tar && tar -tf artifact.tar >/dev/null; then ok=1; break; fi
+              sleep 5
+            done
+          fi
+          test -n "$ok"
+          test -s artifact.tar
+          unzip -oq artifact.zip
           mkdir -p _site
           tar -xf artifact.tar -C _site
+          test -s _site/index.html
+          test -s _site/indice.json
           find _site -type f | wc -l; du -sh _site
       - name: Apply changed pages + counter (quick)
         run: |
           python3 build/patch_site.py
           ls -l _site/index.html _site/biographies.html _site/central.html _site/contador.html
-          grep -c 'data-letter=' _site/index.html _site/biographies.html
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+          grep -c 'data-letter=' _site/biographies.html
+          grep -q 'Identifier: <code>Dragonfly-' _site/index.html
+          grep -q 'Dragonfly-vs2s5VJ4qnmq' _site/index.html
+          grep -q 'id="idsearch"' _site/index.html
+          test -s _site/indice.json
+          python3 -m json.tool _site/indice.json > /dev/null
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: _site
+          include-hidden-files: true
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - id: deployment-retry
+        if: failure() && steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
