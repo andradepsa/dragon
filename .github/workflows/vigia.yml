@@ -1,0 +1,66 @@
+name: Dragon History - vigia MacTutor (todas categorias)
+# Paulo 2026-12-31: primeiro terminar correcoes atuais, DEPOIS ligar este
+# workflow (subir arquivo + disparar + provar). Nao publicar antes disso.
+# Responsavel: andradepsageral@gmail.com. Ganho R$ 0.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"   # diario, sequencial, sem sobrecarregar a fonte
+permissions:
+  contents: write          # so vigia-status/historico/estado (historico obrigatorio)
+concurrency:
+  group: vigia-mactutor
+  cancel-in-progress: false
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Indice publicado (fonte da verdade do que ja tem)
+        run: |
+          curl -L --fail --retry 3 -o indice-publicado.json \
+            https://andradepsa.github.io/dragon/indice.json
+          python3 -c "import json;d=json.load(open('indice-publicado.json'));print('itens',len(d['items']))"
+      - name: Health + auditoria (Vigia Central le vigia-status.json)
+        run: |
+          python3 build/test_vigia_mactutor.py
+          python3 build/test_adicionar_novos.py
+          python3 build/vigia_mactutor.py --auditoria \
+            --indice indice-publicado.json \
+            --historico vigia-historico.jsonl --alerta vigia-alerta.json \
+            --status vigia-status.json
+      - name: Varredura novidades todas categorias (so baixa pagina nova)
+        run: |
+          python3 build/vigia_mactutor.py --crawl \
+            --url-base https://mathshistory.st-andrews.ac.uk \
+            --max-fetch 200 --indice indice-publicado.json \
+            --historico vigia-historico.jsonl --estado vigia-estado.json \
+            --alerta vigia-alerta.json --saida vigia-aprovados.json || test $? -eq 1
+          # exit 1 = houve barrado (nao entra, fica no historico/alerta)
+      - name: Cadastro automatico (aprovado -> novos/ + identifier real; barrado nao entra)
+        run: |
+          python3 build/adicionar_novos.py --vigia vigia-aprovados.json \
+            --indice indice-publicado.json --registrar \
+            --historico vigia-historico.jsonl || test $? -eq 1
+          # exit 1 = houve barrado/colisao (nao entra, fica no historico)
+          # novos/<id>.json + build/codigos.json commitados abaixo sao a
+          # fonte; chunk/indice publicados entram na subida unica (build
+          # precisa consumir novos/ - ver erros-corrigidos.md)
+      - name: Guardar aprovados/historico (artefato, nada some)
+        uses: actions/upload-artifact@v4
+        with:
+          name: vigia-mactutor-${{ github.run_id }}
+          path: |
+            vigia-aprovados.json
+            vigia-historico.jsonl
+            vigia-alerta.json
+            vigia-status.json
+          if-no-files-found: ignore
+      - name: Historico/status no repo (Vigia Central verifica daqui)
+        run: |
+          git config user.name "Dragon History Vigia"
+          git config user.email "andradepsageral@gmail.com"
+          git add vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos build/codigos.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Vigia MacTutor: status/historico/cadastro novos [skip ci]"
+          git push || echo "push falhou: historico fica no artefato desta rodada"
