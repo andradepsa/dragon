@@ -10,7 +10,7 @@ nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}nav 
 main{max-width:1150px;margin:0 auto;padding:34px 5vw 50px}.pagehead{padding:10px 0 2px}
 .pagehead h2{margin:0 0 12px;font-size:32px;color:var(--navy)}.pagehead p{font-size:19px;line-height:1.65;color:#4c5a6e}
 .stats{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0}.stat{flex:1;min-width:170px;background:var(--navy);color:#fff;border-radius:12px;padding:18px;text-align:center}.stat b{display:block;font:700 32px Arial;color:var(--gold)}.stat span{font:14px Arial;color:#fbe8c4}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px;margin-top:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 3px 16px rgba(22,35,63,.07)}.card h3{margin:0 0 8px;color:var(--navy);font-size:22px}.card p{color:var(--mut);line-height:1.55}.card a{font:700 15px Arial}
 .alpha{font:700 19px Arial;letter-spacing:3px;line-height:2;background:var(--card);border-radius:14px;padding:20px 24px;margin-top:22px}
 h2.sec{color:var(--navy);margin:34px 0 6px}ul.cols{columns:2;line-height:1.9;font-size:17px}
@@ -22,9 +22,22 @@ footer{background:var(--navy);color:#fbe8c4;padding:28px 5vw;font:14px Arial;lin
 .portrait{background:linear-gradient(160deg,var(--navy),#33465e);color:#fbe8c4;border-radius:14px;padding:26px;text-align:center}.portrait .ini{font:700 72px Georgia;color:var(--gold)}.portrait dl{text-align:left;font:15px Arial;line-height:1.8}
 article p{font-size:18px;line-height:1.75}article h3{color:var(--navy);font-size:24px;margin-top:28px}
 .tag{display:inline-block;background:var(--soft);border:1px solid var(--goldline);border-radius:18px;padding:5px 12px;margin:3px;font:600 13px Arial}
+
+img{max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--goldline);outline-offset:2px}
+.card{display:flex;flex-direction:column}.card a{margin-top:auto}
+.alpha{border:1px solid var(--line);box-shadow:0 3px 16px rgba(22,35,63,.07)}
+ul.cols{column-gap:36px;padding-left:22px;margin:10px 0 0}
+.searchbox{margin-top:20px}.searchbox input{min-width:0}
+.dates{font:600 16px Arial;color:var(--mut);margin:2px 0 14px}
+.portrait-img{width:min(260px,100%);border-radius:12px;border:1px solid var(--goldline)}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;background:#fff;font:15px Arial}th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}th{background:var(--navy);color:#fff}
+.bar{background:#e8e6df;height:18px;border-radius:9px;overflow:hidden;max-width:640px;margin:18px 0 8px}.bar i{display:block;height:100%;background:var(--gold)}
+@media(max-width:760px){header{padding:16px 5vw 0}.logo{width:52px;height:52px;font-size:24px}.brand p{font-size:12px;line-height:1.5}nav a{padding:9px 11px;font-size:14px}main{padding:26px 5vw 42px}.pagehead h2{font-size:27px}.pagehead p{font-size:17px}ul.cols{columns:1}.alpha{letter-spacing:2px;padding:16px 18px}.grid{grid-template-columns:1fr}}
 </style></head><body data-dragon-history-id="DH-SEARCH">
 <header><div class="top"><div class="logo">DH</div><div class="brand"><h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
-<nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="on" href="search.html">Search</a><a class="" href="contador.html">Upload counter</a><a class="" href="sitemap.html">Site Map</a></nav></header><main>
+<nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="on" aria-current="page" href="search.html">Search</a><a class="" href="contador.html">Upload counter</a><a class="" href="sitemap.html">Site Map</a></nav></header><main>
 <div class="crumb"><a href="index.html">Home</a> › Search</div>
 <section class="pagehead"><h2>Search Dragon History</h2>
 <p>Find a mathematician, a history topic, a famous curve or a place in the whole archive.</p>

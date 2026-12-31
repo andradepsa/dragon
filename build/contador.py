@@ -69,25 +69,43 @@ def gerar(site_dir, dados):
         f"<tr><td>{s['n']}/7</td><td>{html.escape(s['name'])}</td><td>{html.escape(str(s['status']))}</td>"
         f"<td>{fmt(s['done']) + '/' + fmt(s['total']) + ' ' + s['unit'] if 'done' in s else '-'}</td></tr>"
         for s in c["stages"])
+    # mesma formatacao das paginas principais: CSS lido do modelo (home)
+    import re as _re
+    _css = ""
+    for _cand in (pathlib.Path.cwd() / "modelo/index.html",
+                  pathlib.Path(__file__).resolve().parent.parent / "modelo/index.html"):
+        if _cand.exists():
+            _m = _re.search(r"<style>(.*?)</style>", _cand.read_text(encoding="utf-8"), _re.S)
+            if _m:
+                _css = _m.group(1); break
+    assert _css, "CSS do modelo nao encontrado p/ contador"
     pagina = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Upload counter — Dragon History</title>
+<title>Upload counter — Dragon History | Dragonfly</title>
 <meta name="dragon-history-id" content="DH-CONTADOR">
-<style>body{{font-family:Arial,sans-serif;background:#fbfbf9;color:#16233f;margin:0;padding:28px 5vw}}
-a{{color:#c47b12}}table{{border-collapse:collapse;background:#fff}}td,th{{border:1px solid #e8e6df;padding:8px 12px;text-align:left}}
-.bar{{background:#e8e6df;height:18px;border-radius:9px;overflow:hidden;max-width:640px}}
-.bar i{{display:block;height:100%;background:#c47b12;width:{c['percent']['files']}%}}</style></head>
-<body data-dragon-history-id="DH-CONTADOR"><p><a href="index.html">Home</a> · <a href="biographies.html">Biographies</a> · <a href="topics.html">History Topics</a> · <a href="curves.html">Curves</a> · <a href="search.html">Search</a> · <a href="contador.html">Upload counter</a> · <a href="sitemap.html">Site Map</a></p>
-<h1>Upload counter</h1><p>Dragon History ID: <code>DH-CONTADOR</code></p>
+<meta name="description" content="Dragon History upload counter: files, pages, words and images published, and what is still missing.">
+<style>{_css}
+.bar i{{width:{c['percent']['files']}%}}</style></head>
+<body data-dragon-history-id="DH-CONTADOR">
+<header><div class="top"><div class="logo">DH</div><div class="brand">
+<h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
+<nav><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="search.html">Search</a><a class="on" aria-current="page" href="contador.html">Upload counter</a><a class="" href="sitemap.html">Site Map</a></nav></header>
+<main>
+<div class="crumb"><a href="index.html">Home</a> › Upload counter</div>
+<section class="pagehead"><h2>Upload counter</h2>
 <p><strong>{fmt(files)} files uploaded</strong> ({fmt(c['uploaded']['bytes'])} bytes) ·
 <strong>{fmt(items)}/{fmt(TOTAL_ITEMS)} pages</strong> ({c['percent']['pages']}%) ·
-{fmt(c['uploaded']['words'])} words · {fmt(c['uploaded']['unique_images'])} images</p>
+{fmt(c['uploaded']['words'])} words · {fmt(c['uploaded']['unique_images'])} images</p></section>
 <div class="bar"><i></i></div><p>{c['percent']['files']}% of files</p>
 <p><strong>Still missing:</strong> {fmt(pdfs)} PDF files ({fmt(c['missing']['pdf_bytes'])} bytes),
 deferred to the next volume (Pages 1 GB limit). Missing pages: {fmt(c['missing']['pages'])}.</p>
-<table><tr><th>Stage</th><th>Name</th><th>Status</th><th>Done / total</th></tr>{linhas}</table>
+<div class="tablewrap"><table><tr><th>Stage</th><th>Name</th><th>Status</th><th>Done / total</th></tr>{linhas}</table></div>
 <p>During an upload, live progress is in the GitHub Actions log and step summary;
 this page shows the final count of the published site. Data: <a href="contador.json">contador.json</a></p>
+</main>
+<footer><strong style="color:#fff">Dragon History</strong> — History of Mathematics, part of the Dragonfly project<br>
+ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> · <a href="https://andradepsa.github.io/MATEMATICO10/">Matematico 10</a> · <a href="https://andradepsa.github.io/fly/stats.html">Dragonfly Statistics</a> · <a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Lattes</a><br>
+<span style="opacity:.75">Source text adapted from the MacTutor History of Mathematics Archive (J. J. O'Connor &amp; E. F. Robertson), licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images and Extras pages may carry separate rights.</span></footer>
 </body></html>"""
     (site / "contador.html").write_text(pagina, encoding="utf-8")
     print(f"[contador] site: {fmt(files)} arquivos, {fmt(items)}/{fmt(TOTAL_ITEMS)} paginas "

@@ -7,9 +7,8 @@
 a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
 header{background:linear-gradient(135deg,#0b0e17,var(--navy) 65%,#33465e);color:#fff;padding:18px 5vw 0}
 .top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.logo{width:64px;height:64px;border:3px solid var(--goldline);border-radius:50%;display:grid;place-items:center;font:700 30px Arial;color:var(--gold);background:rgba(255,255,255,.06)}
-.brand h1{margin:0;font-size:clamp(26px,4vw,44px)}.brand p{margin:4px 0 0;color:#fbe8c4;font:15px Arial}
-nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}
-.mainnav{margin-top:14px;gap:2px}.mainnav a{color:#fbe8c4;padding:8px 12px;border-radius:8px}.mainnav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.brand h1{margin:0;font-size:clamp(26px,4vw,44px);letter-spacing:.5px}.brand p{margin:4px 0 0;color:#fbe8c4;font:15px Arial}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}nav a{color:#fff;padding:11px 16px;border-radius:10px 10px 0 0;background:rgba(255,255,255,.10)}nav a.on{background:var(--bg);color:var(--navy)}
 .crumb{font:14px Arial;color:var(--mut);margin:0 0 8px}.crumb a{color:var(--gold)}
 .lead{font-size:19px;line-height:1.65;color:#33465e}
 .dates{font:600 16px Arial;color:var(--mut);margin:2px 0 14px}
@@ -23,10 +22,10 @@ nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}
 @media(max-width:640px){.related ul{columns:1}#detail{padding:20px}#detail img.photo{float:none;width:100%;margin:0 0 16px}}nav button{color:#fff;padding:11px 16px;border:0;border-radius:10px 10px 0 0;background:rgba(255,255,255,.10);cursor:pointer;font:inherit}nav button.on{background:var(--bg);color:var(--navy)}
 main{max-width:1150px;margin:0 auto;padding:34px 5vw 50px}
 .pagehead{padding:10px 0 2px}
-.pagehead h2{margin:0 0 10px;font-size:30px;color:var(--navy)}.pagehead p{font-size:18px;line-height:1.6;color:var(--mut)}
+.pagehead h2{margin:0 0 12px;font-size:32px;color:var(--navy)}.pagehead p{font-size:19px;line-height:1.65;color:var(--mut)}
 
 #q{width:100%;padding:13px 16px;margin:22px 0 6px;border:1px solid var(--goldline);border-radius:10px;font:16px Arial;background:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px;margin-top:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 3px 16px rgba(22,35,63,.07);cursor:pointer}
 .card h3{margin:0 0 8px;color:var(--navy);font-size:22px}.card p{color:var(--mut);line-height:1.55}
 .card img.photo{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:10px;margin-bottom:14px;background:var(--soft)}
@@ -39,6 +38,20 @@ table{width:100%;border-collapse:collapse;background:#fff;font:15px Arial}th,td{
 #detail h2{color:var(--navy);margin:.2em 0}.meta{background:var(--soft);border:1px solid var(--goldline);border-radius:10px;padding:12px 16px;font:15px Arial;line-height:1.65;margin:0 0 18px;max-width:640px}
 #status{font:14px Arial;color:var(--mut);margin-top:10px}
 footer{background:var(--navy);color:#fbe8c4;padding:28px 5vw;font:14px Arial;line-height:1.7}footer a{color:var(--gold)}
+
+img{max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--goldline);outline-offset:2px}
+.card{display:flex;flex-direction:column}.card a{margin-top:auto}
+.alpha{border:1px solid var(--line);box-shadow:0 3px 16px rgba(22,35,63,.07)}
+ul.cols{column-gap:36px;padding-left:22px;margin:10px 0 0}
+.searchbox{margin-top:20px}.searchbox input{min-width:0}
+.dates{font:600 16px Arial;color:var(--mut);margin:2px 0 14px}
+.portrait-img{width:min(260px,100%);border-radius:12px;border:1px solid var(--goldline)}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;background:#fff;font:15px Arial}th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}th{background:var(--navy);color:#fff}
+.bar{background:#e8e6df;height:18px;border-radius:9px;overflow:hidden;max-width:640px;margin:18px 0 8px}.bar i{display:block;height:100%;background:var(--gold)}
+@media(max-width:760px){header{padding:16px 5vw 0}.logo{width:52px;height:52px;font-size:24px}.brand p{font-size:12px;line-height:1.5}nav a{padding:9px 11px;font-size:14px}main{padding:26px 5vw 42px}.pagehead h2{font-size:27px}.pagehead p{font-size:17px}ul.cols{columns:1}.alpha{letter-spacing:2px;padding:16px 18px}.grid{grid-template-columns:1fr}}
+ul.cols{columns:2;line-height:1.9;font-size:17px}
 </style></head><body data-dragon-history-id="DH-CENTRAL">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>

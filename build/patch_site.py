@@ -84,4 +84,20 @@ for _f in sorted(site.glob("*.html")):
 _sm=(site/"sitemap.html").read_text(encoding="utf-8")
 assert _sm.count("central.html?section=")==37 and "DH-SITEMAP" in _sm
 assert "text-align:justify" in central and "const linkify=" in central
+# formatacao paginas principais 2026-12-31: CSS unico, menu em abas igual,
+# contador no mesmo padrao (header/nav/main/footer), responsivo, foco visivel
+_main=("index.html","biographies.html","topics.html","curves.html","search.html","sitemap.html","biography.html")
+_css={_re.search(r"<style>(.*?)</style>",(site/_n).read_text(encoding="utf-8"),_re.S).group(1) for _n in _main}
+assert len(_css)==1, "CSS das paginas principais divergiu"
+for _n in _main+("contador.html",):
+    _t=(site/_n).read_text(encoding="utf-8")
+    assert _t.count('aria-current="page"')==1, (_n,"aria-current")
+    assert "<header>" in _t and "<main>" in _t and "<footer>" in _t, (_n,"estrutura")
+    assert "@media(max-width:760px)" in _t and "a:focus-visible" in _t, (_n,"responsivo/foco")
+_cont=(site/"contador.html").read_text(encoding="utf-8")
+assert 'class="tablewrap"' in _cont and "Dragon History ID:" not in _cont
+assert "nav a{color:#fff;padding:11px 16px" in central and "ul.cols{columns:2" in central
+assert 'class="portrait-img"' in (site/"biography.html").read_text(encoding="utf-8")
+assert "on african mathematics" not in (site/"topics.html").read_text(encoding="utf-8")
+assert "on astroid" not in (site/"curves.html").read_text(encoding="utf-8")
 print(json.dumps({"audit_asserts": True}))
