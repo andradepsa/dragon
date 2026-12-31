@@ -14,6 +14,10 @@ nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}
 .lead{font-size:19px;line-height:1.65;color:#33465e}
 .dates{font:600 16px Arial;color:var(--mut);margin:2px 0 14px}
 .idline{font:12px Arial;color:#8a93a3;margin-top:26px;border-top:1px solid var(--line);padding-top:10px}
+#detail h3{color:var(--navy);border-bottom:1px solid var(--goldline);padding-bottom:6px;margin:30px 0 12px}
+.refs{padding-left:24px;line-height:1.65;font-size:16px}.refs li{margin:0 0 10px;text-align:justify;hyphens:auto}
+.refurl{font:13px Arial;word-break:break-all;margin:-6px 0 12px 24px}
+.byline{font:14px Arial;color:var(--mut);text-align:left!important}
 .related{margin-top:30px;border-top:2px solid var(--goldline);padding-top:6px}.related ul{columns:2;column-gap:36px;padding-left:18px;line-height:1.9;font-size:16px}
 .gallery{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}.gallery img{width:170px;height:170px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--goldline)}
 @media(max-width:640px){.related ul{columns:1}#detail{padding:20px}#detail img.photo{float:none;width:100%;margin:0 0 16px}}nav button{color:#fff;padding:11px 16px;border:0;border-radius:10px 10px 0 0;background:rgba(255,255,255,.10);cursor:pointer;font:inherit}nav button.on{background:var(--bg);color:var(--navy)}
@@ -3950,8 +3954,17 @@ const bodyHtml=it=>{let skip=false;
  links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
  const linkify=txt=>{let h=esc(txt);for(const [t,u] of links){if(used.has(t))continue;const e=esc(t);
    if(h.includes(e)){h=h.replace(e,`<a href="${esc(u)}">${e}</a>`);used.add(t);}}return h;};
- return (it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip})
-  .map(p=>p.startsWith('## ')?`<h3>${esc(p.slice(3))}</h3>`:`<p>${linkify(p)}</p>`).join('')}; // texto COMPLETO justificado, links internos no texto, sem duplicar Quick Info
+ const paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
+ let sec='',out='',inRefs=false;
+ for(const p of paras){
+  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);out+=`<h3>${esc(sec)}</h3>`;continue}
+  if(/^(Written by|Last Update)/.test(p)){if(inRefs){out+='</ol>';inRefs=false}out+=`<p class="byline">${esc(p)}</p>`;continue}
+  if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
+  if(/^https?:\/\/\S+$/.test(p.trim())){out+=`<p class="refurl"><a href="${esc(p.trim())}" rel="noopener">${esc(p.trim())}</a></p>`;continue}
+  if(inRefs&&!/^References/.test(sec)){out+='</ol>';inRefs=false}
+  out+=`<p>${linkify(p)}</p>`;}
+ if(inRefs)out+='</ol>';
+ return out}; // texto COMPLETO justificado, referencias em lista, links internos no texto
 let IDSET=new Set();
 const idOfPath=p=>'DH-'+p.replace(/\/index\.html?$/,'').replace(/\.html?$/,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
 function linkHref(it,l){const h=(l.href||'').split('#')[0];if(!h)return '';
