@@ -8,7 +8,15 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
 header{background:linear-gradient(135deg,#0b0e17,var(--navy) 65%,#33465e);color:#fff;padding:18px 5vw 0}
 .top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.logo{width:64px;height:64px;border:3px solid var(--goldline);border-radius:50%;display:grid;place-items:center;font:700 30px Arial;color:var(--gold);background:rgba(255,255,255,.06)}
 .brand h1{margin:0;font-size:clamp(26px,4vw,44px)}.brand p{margin:4px 0 0;color:#fbe8c4;font:15px Arial}
-nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}nav button{color:#fff;padding:11px 16px;border:0;border-radius:10px 10px 0 0;background:rgba(255,255,255,.10);cursor:pointer;font:inherit}nav button.on{background:var(--bg);color:var(--navy)}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}
+.mainnav{margin-top:14px;gap:2px}.mainnav a{color:#fbe8c4;padding:8px 12px;border-radius:8px}.mainnav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.crumb{font:14px Arial;color:var(--mut);margin:0 0 8px}.crumb a{color:var(--gold)}
+.lead{font-size:19px;line-height:1.65;color:#33465e}
+.dates{font:600 16px Arial;color:var(--mut);margin:2px 0 14px}
+.idline{font:12px Arial;color:#8a93a3;margin-top:26px;border-top:1px solid var(--line);padding-top:10px}
+.related{margin-top:30px;border-top:2px solid var(--goldline);padding-top:6px}.related ul{columns:2;column-gap:36px;padding-left:18px;line-height:1.9;font-size:16px}
+.gallery{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}.gallery img{width:170px;height:170px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--goldline)}
+@media(max-width:640px){.related ul{columns:1}#detail{padding:20px}#detail img.photo{float:none;width:100%;margin:0 0 16px}}nav button{color:#fff;padding:11px 16px;border:0;border-radius:10px 10px 0 0;background:rgba(255,255,255,.10);cursor:pointer;font:inherit}nav button.on{background:var(--bg);color:var(--navy)}
 main{max-width:1150px;margin:0 auto;padding:34px 5vw 50px}
 .hero{background:var(--soft);border:1px solid var(--goldline);border-top:5px solid var(--gold);border-radius:14px;padding:26px}
 .hero h2{margin:0 0 10px;font-size:30px;color:var(--navy)}.hero p{font-size:18px;line-height:1.6;color:var(--mut)}
@@ -18,19 +26,21 @@ main{max-width:1150px;margin:0 auto;padding:34px 5vw 50px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 3px 16px rgba(22,35,63,.07);cursor:pointer}
 .card h3{margin:0 0 8px;color:var(--navy);font-size:22px}.card p{color:var(--mut);line-height:1.55}
 .card img.photo{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:10px;margin-bottom:14px;background:var(--soft)}
-#detail img.photo{float:right;width:min(300px,45%);border-radius:12px;margin:0 0 16px 22px;border:1px solid var(--goldline)}
+#detail img.photo{float:right;width:min(260px,42%);border-radius:12px;margin:0 0 16px 22px;border:1px solid var(--goldline)}
 .tag{font:700 12px Arial;color:var(--gold);letter-spacing:.6px;text-transform:uppercase}
 table{width:100%;border-collapse:collapse;background:#fff;font:15px Arial}th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}th{background:var(--navy);color:#fff}
 #detail{background:#fff;border:1px solid var(--goldline);border-radius:14px;padding:28px;margin-top:18px;line-height:1.75;font-size:18px}
-#detail h2{color:var(--navy);margin:.2em 0}.meta{background:var(--soft);border:1px solid var(--goldline);border-radius:10px;padding:14px 18px;font:15px Arial;line-height:1.7}
+#detail p{text-align:justify;hyphens:auto;overflow-wrap:break-word}
+#detail .crumb,#detail .dates,#detail .idline{text-align:left}
+#detail h2{color:var(--navy);margin:.2em 0}.meta{background:var(--soft);border:1px solid var(--goldline);border-radius:10px;padding:12px 16px;font:15px Arial;line-height:1.65;margin:0 0 18px;max-width:640px}
 #status{font:14px Arial;color:var(--mut);margin-top:10px}
 footer{background:var(--navy);color:#fbe8c4;padding:28px 5vw;font:14px Arial;line-height:1.7}footer a{color:var(--gold)}
 </style></head><body data-dragon-history-id="DH-CENTRAL">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
-<nav><a href="index.html">Home</a><a href="biographies.html">Biographies</a><a href="topics.html">History Topics</a><a href="curves.html">Curves</a><a href="search.html">Search</a><a href="contador.html">Upload counter</a></nav><nav id="tabs"></nav></header>
+<nav class="mainnav"><a href="index.html">Home</a><a href="biographies.html">Biographies</a><a href="topics.html">History Topics</a><a href="curves.html">Curves</a><a href="search.html">Search</a><a href="contador.html">Upload counter</a></nav><nav id="tabs"></nav></header>
 <main>
-<section class="hero"><span class="badge">DRAGON HISTORY · ONE CENTRAL PAGE · ALL JSON TYPES</span><p class="page-id" style="margin:10px 0 6px;font-size:14px;font-weight:700;letter-spacing:.04em;color:#c47b12">Dragon History ID: <code style="color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:6px;padding:2px 8px">DH-CENTRAL</code></p>
+<section class="hero" id="hero"><span class="badge">DRAGON HISTORY · ONE CENTRAL PAGE · ALL JSON TYPES</span><p class="page-id" style="margin:10px 0 6px;font-size:14px;font-weight:700;letter-spacing:.04em;color:#c47b12">Dragon History ID: <code style="color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:6px;padding:2px 8px">DH-CENTRAL</code></p>
 <h2>One central page, every section as data</h2>
 <p>This single page loads <strong>dados.json</strong> and renders every type — biography, topic, curve, society, obituary and generic — from one generic schema. In production it loads one JSON per section/volume, only when opened.</p>
 <div id="status">Loading dados.json…</div></section>
@@ -3930,8 +3940,18 @@ ORCID <a href="https://orcid.org/0009-0007-6299-2008">0009-0007-6299-2008</a> ·
 <script>
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let DATA=null,view='all';
-const metaBox=it=>{const e=Object.entries(it.meta||{});return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
-const bodyHtml=it=>(it.body||[]).map(p=>p.startsWith('## ')?`<h3>${esc(p.slice(3))}</h3>`:`<p>${esc(p)}</p>`).join(''); // texto COMPLETO, todos os paragrafos/referencias
+const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k])=>!['Summary','Born','Died'].includes(k));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
+const bodyHtml=it=>{let skip=false;
+ const seen=new Set(),links=[];
+ for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||u.startsWith('http'))continue;
+  const t=(l.title||'').replace(/\s+/g,' ').trim();
+  if(!t||t.length<4||t.length>60||/^\d+$/.test(t)||seen.has(t)||u==='central.html#'+(it.identifier||it.id))continue;
+  seen.add(t);links.push([t,u]);}
+ links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
+ const linkify=txt=>{let h=esc(txt);for(const [t,u] of links){if(used.has(t))continue;const e=esc(t);
+   if(h.includes(e)){h=h.replace(e,`<a href="${esc(u)}">${e}</a>`);used.add(t);}}return h;};
+ return (it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip})
+  .map(p=>p.startsWith('## ')?`<h3>${esc(p.slice(3))}</h3>`:`<p>${linkify(p)}</p>`).join('')}; // texto COMPLETO justificado, links internos no texto, sem duplicar Quick Info
 let IDSET=new Set();
 const idOfPath=p=>'DH-'+p.replace(/\/index\.html?$/,'').replace(/\.html?$/,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
 function linkHref(it,l){const h=(l.href||'').split('#')[0];if(!h)return '';
@@ -3939,19 +3959,25 @@ function linkHref(it,l){const h=(l.href||'').split('#')[0];if(!h)return '';
  let p=h.startsWith('/')?h.slice(1):((it.source_path||'').split('/').slice(0,-1).join('/')+'/'+h);
  const out=[];p.split('/').forEach(s=>{if(s==='..')out.pop();else if(s&&s!=='.')out.push(s)});
  const id=idOfPath(out.join('/'));return IDSET.has(id)?'central.html#'+id:'';}
-const linksHtml=it=>{const ls=(it.links||[]).map(l=>[l,linkHref(it,l)]).filter(x=>x[1]);
- return ls.length?`<h3>Related</h3><ul>${ls.map(([l,u])=>`<li><a href="${esc(u)}"${u.startsWith('http')?' target="_blank" rel="noopener"':''}>${esc((l.title||u).slice(0,140))}</a></li>`).join('')}</ul>`:'';};
+const linksHtml=it=>{const seen=new Set(),ls=[];
+ for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||u.startsWith('http'))continue;
+  let t=(l.title||'').replace(/\s+/g,' ').trim().replace(/^(History Topics|Other|Biographies):\s*/,'');
+  if(!t||t.length>80||/^\d+$/.test(t)||/View one larger|Previous changes/i.test(t))continue;
+  if(seen.has(u)||u==='central.html#'+(it.identifier||it.id))continue;seen.add(u);ls.push([t,u]);}
+ return ls.length?`<div class="related"><h3>Related</h3><ul>${ls.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></div>`:''};
 const photo=it=>(it.images&&it.images[0])?`<img class="photo" src="${esc(it.images[0])}" alt="${esc(it.title)}" loading="lazy">`:'';
-const gallery=it=>(it.images||[]).length>1?`<div>${it.images.slice(1).map(s=>`<img class="photo" src="${esc(s)}" alt="${esc(it.title||it.id)}" loading="lazy">`).join('')}</div>`:'';
-const head=it=>photo(it)+gallery(it)+`<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h2>${esc(it.title||it.id)}</h2><p class="identifier">Dragon History ID: <code>${esc(it.identifier||it.id)}</code> · full text · ${(it.word_count||0).toLocaleString()} words</p>`;
+const gallery=it=>(it.images||[]).length>1?`<div class="gallery">${it.images.slice(1).map(s=>`<img src="${esc(s)}" alt="${esc(it.title||it.id)}" loading="lazy">`).join('')}</div>`:'';
+const secPage={'Biographies':'biographies.html','HistTopics':'topics.html','Curves':'curves.html'};
+const head=it=>`<p class="crumb"><a href="index.html">Home</a> / ${secPage[it.section]?`<a href="${secPage[it.section]}">${esc(it.section)}</a>`:`<a href="central.html?section=${encodeURIComponent(it.section)}">${esc(it.section)}</a>`} / ${esc(it.title||it.id)}</p>`+photo(it)+`<h2>${esc(it.title||it.id)}</h2>`+((it.meta&&(it.meta.Born||it.meta.Died))?`<p class="dates">${esc(it.meta.Born||'')}${it.meta.Born&&it.meta.Died?' — ':''}${esc(it.meta.Died||'')}</p>`:'')+(((it.meta&&it.meta.Summary)||it.subtitle)?`<p class="lead">${esc((it.meta&&it.meta.Summary)||it.subtitle)}</p>`:'');
+const idFoot=it=>`<p class="idline">Dragon History ID: <code>${esc(it.identifier||it.id)}</code> · ${(it.word_count||0).toLocaleString()} words</p>`;
 // Renderers per type; unknown types fall back to generic, so one page supports every section.
 const RENDER={
- biography:it=>head(it)+metaBox(it)+bodyHtml(it)+linksHtml(it),
- topic:it=>head(it)+`<p><em>${esc(it.subtitle)}</em></p>`+bodyHtml(it)+linksHtml(it),
- curve:it=>head(it)+metaBox(it)+bodyHtml(it)+linksHtml(it),
- society:it=>head(it)+bodyHtml(it)+linksHtml(it),
- obituary:it=>head(it)+`<p><em>Obituary</em></p>`+bodyHtml(it)+linksHtml(it),
- generic:it=>head(it)+metaBox(it)+bodyHtml(it)+linksHtml(it),
+ biography:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
+ topic:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
+ curve:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
+ society:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
+ obituary:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
+ generic:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
 };
 const renderItem=it=>(RENDER[it.type]||RENDER.generic)(it);
 function card(it){return `<article class="card" data-id="${esc(it.id)}">${photo(it)}<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h3>${esc(it.title||it.id)}</h3><p><code>${esc(it.identifier||it.id)}</code></p><p>${esc((it.subtitle||'').slice(0,180))}</p></article>`}

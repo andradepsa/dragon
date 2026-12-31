@@ -65,4 +65,9 @@ for _f in sorted(site.glob("*.html")):
 assert "DH-HISTTOPICS-CATEGORY-AFRICAN" in (site/"topics.html").read_text(encoding="utf-8")
 assert "DH-CURVES-ASTROID" in (site/"curves.html").read_text(encoding="utf-8")
 assert "linkHref" in central and "IDSET" in central and 'id="more"' in central
+# autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno
+assert "function isolate(on)" in central and "isolate(true)" in central and 'id="hero"' in central
+assert "target=\"_blank\"" not in central and "## Quick Info" in central and "class=\"related\"" in central
+assert "tabs();if(h)openItem" in central  # nao monta grade antes do autor
+assert "text-align:justify" in central and "const linkify=" in central
 print(json.dumps({"audit_asserts": True}))

@@ -23,20 +23,26 @@ async function chunkItems(file){
  if(!cache[file]){const r=await fetch(file);if(!r.ok)throw new Error(file);cache[file]=(await r.json()).items;}
  return cache[file];
 }
+function isolate(on){ // pagina do autor limpa: sem hero, busca, abas nem cartoes antes
+ for(const id of ['hero','q','app','tabs']){const e=document.getElementById(id);if(e)e.hidden=on;}
+ document.getElementById('detail').hidden=!on;
+ if(!on)document.title='Dragon History — History of Mathematics | Dragonfly';}
 async function openItem(id){
- const d=document.getElementById('detail');d.hidden=false;
+ isolate(true);
+ const d=document.getElementById('detail');
  const ix=INDEX.find(x=>x.id===id);
  if(!ix){d.innerHTML='<p>Not found: '+esc(id)+'</p>';return;}
  d.innerHTML='<p>Loading full text…</p>';
  try{
   const items=await chunkItems(ix.chunk);
   const it=items.find(x=>x.identifier===id||x.id===id);
-  d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';
+  d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';if(it)document.title=(it.title||id)+' — Dragon History';
  }catch(e){d.innerHTML='<p>Could not load '+esc(ix.chunk)+' — <a href="#" onclick="location.reload();return false">retry</a></p>';return;}
  history.replaceState(null,'','#'+encodeURIComponent(id));
- d.scrollIntoView({behavior:'smooth'});
+ window.scrollTo({top:0});
 }
 function show(){
+ isolate(false);
  const q=document.getElementById('q').value.trim().toLowerCase();
  const app=document.getElementById('app');
  let items=q?INDEX.filter(it=>(!secFilter||it.section===secFilter)&&(it.title+' '+it.id+' '+it.section).toLowerCase().includes(q))
@@ -52,7 +58,7 @@ function tabs(){
  const secs=[...new Set(INDEX.map(i=>i.section))].filter(v=>!['Home','Search','license','contactus'].includes(v));
  const nav=document.getElementById('tabs');
  nav.innerHTML=secs.map(v=>`<button data-view="${esc(v)}" class="${v===view?'on':''}">${esc(v)}</button>`).join('');
- nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.view;letter='';limShow=300;document.getElementById('q').value='';secFilter='';tabs();show();});
+ nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{history.replaceState(null,'',location.pathname);view=b.dataset.view;letter='';limShow=300;document.getElementById('q').value='';secFilter='';tabs();show();});
 }
 async function load(){
  try{
@@ -62,12 +68,11 @@ async function load(){
   `${INDEX.length.toLocaleString()} pages, ${INDEX.reduce((a,i)=>a+(i.words||0),0).toLocaleString()} words, full text with photos and identifier on every page.`;
  if(!INDEX.some(i=>i.section===view))view='Biographies';
  if(Q0)document.getElementById('q').value=Q0;
- tabs();show();
  const h=decodeURIComponent(location.hash.slice(1));
- if(h)openItem(h.toUpperCase());
+ tabs();if(h)openItem(h.toUpperCase());else show();
  }catch(e){document.getElementById('status').innerHTML='Could not load the index — <a href="#" onclick="location.reload();return false">retry</a>';}
 }
-addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&INDEX.length)openItem(h.toUpperCase());});
+addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(!INDEX.length)return;if(h)openItem(h.toUpperCase());else show();});
 document.getElementById('q').addEventListener('input',()=>{secFilter='';limShow=300;show();});
 load();
 '''
