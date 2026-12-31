@@ -1,0 +1,47 @@
+name: Dragon History - historical PDFs to Release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pdfs-release
+  cancel-in-progress: false
+jobs:
+  pdfs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download source ZIP (public Archive.org upload)
+        run: |
+          curl -L --fail --retry 3 -o "MacTutor 2025.zip" \
+            "https://archive.org/download/mac-tutor-2025/MacTutor%202025.zip"
+          echo "091f62615c476ed8491b370f79458f8923b4f6cc51cc49083b252e2932edbc21  MacTutor 2025.zip" | sha256sum -c -
+      - name: Upload missing historical PDFs (574) to Release, verified
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, zipfile, hashlib, subprocess, os
+          man=json.load(open("build/pdfs-manifest.json"))["pdfs"]
+          assert len(man)==574
+          out=subprocess.run(["gh","release","view","pdfs-historicos-v1","--repo","andradepsa/dragon","--json","assets"],capture_output=True,text=True)
+          done=set()
+          if out.returncode==0:
+              done={a["name"] for a in json.loads(out.stdout)["assets"]}
+          else:
+              subprocess.run(["gh","release","create","pdfs-historicos-v1","--repo","andradepsa/dragon","--title","Dragon History - historical PDFs","--notes","574 historical PDFs."],check=True)
+          print("existentes",len(done))
+          z=zipfile.ZipFile("MacTutor 2025.zip"); os.makedirs("pdfs-out",exist_ok=True); n=0
+          for p in man:
+              if p["asset"] in done: continue
+              data=z.read("MacTutor 2025/"+p["path"])
+              assert hashlib.sha256(data).hexdigest()==p["sha256"], p["asset"]
+              fp="pdfs-out/"+p["asset"]; open(fp,"wb").write(data)
+              subprocess.run(["gh","release","upload","pdfs-historicos-v1",fp,"--repo","andradepsa/dragon"],check=True)
+              os.remove(fp); n+=1
+              if n%50==0: print("subidos",n,flush=True)
+          out=subprocess.run(["gh","release","view","pdfs-historicos-v1","--repo","andradepsa/dragon","--json","assets"],capture_output=True,text=True,check=True)
+          total=len(json.loads(out.stdout)["assets"]); print("assets total",total)
+          assert total==574, total
+          PY
