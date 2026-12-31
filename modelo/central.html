@@ -22,9 +22,9 @@ nav{display:flex;gap:4px;flex-wrap:wrap;margin-top:18px;font:600 15px Arial}
 .gallery{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}.gallery img{width:170px;height:170px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--goldline)}
 @media(max-width:640px){.related ul{columns:1}#detail{padding:20px}#detail img.photo{float:none;width:100%;margin:0 0 16px}}nav button{color:#fff;padding:11px 16px;border:0;border-radius:10px 10px 0 0;background:rgba(255,255,255,.10);cursor:pointer;font:inherit}nav button.on{background:var(--bg);color:var(--navy)}
 main{max-width:1150px;margin:0 auto;padding:34px 5vw 50px}
-.hero{background:var(--soft);border:1px solid var(--goldline);border-top:5px solid var(--gold);border-radius:14px;padding:26px}
-.hero h2{margin:0 0 10px;font-size:30px;color:var(--navy)}.hero p{font-size:18px;line-height:1.6;color:var(--mut)}
-.badge{display:inline-block;background:var(--gold);color:#fff;font:700 12px Arial;padding:4px 10px;border-radius:20px;letter-spacing:1px}
+.pagehead{padding:10px 0 2px}
+.pagehead h2{margin:0 0 10px;font-size:30px;color:var(--navy)}.pagehead p{font-size:18px;line-height:1.6;color:var(--mut)}
+
 #q{width:100%;padding:13px 16px;margin:22px 0 6px;border:1px solid var(--goldline);border-radius:10px;font:16px Arial;background:#fff}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 3px 16px rgba(22,35,63,.07);cursor:pointer}
@@ -42,12 +42,9 @@ footer{background:var(--navy);color:#fbe8c4;padding:28px 5vw;font:14px Arial;lin
 </style></head><body data-dragon-history-id="DH-CENTRAL">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
-<nav class="mainnav"><a href="index.html">Home</a><a href="biographies.html">Biographies</a><a href="topics.html">History Topics</a><a href="curves.html">Curves</a><a href="search.html">Search</a><a href="contador.html">Upload counter</a></nav><nav id="tabs"></nav></header>
+<nav class="mainnav"><a href="index.html">Home</a><a href="biographies.html">Biographies</a><a href="topics.html">History Topics</a><a href="curves.html">Curves</a><a href="search.html">Search</a></nav></header>
 <main>
-<section class="hero" id="hero"><span class="badge">DRAGON HISTORY · ONE CENTRAL PAGE · ALL JSON TYPES</span><p class="page-id" style="margin:10px 0 6px;font-size:14px;font-weight:700;letter-spacing:.04em;color:#c47b12">Dragon History ID: <code style="color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:6px;padding:2px 8px">DH-CENTRAL</code></p>
-<h2>One central page, every section as data</h2>
-<p>This single page loads <strong>dados.json</strong> and renders every type — biography, topic, curve, society, obituary and generic — from one generic schema. In production it loads one JSON per section/volume, only when opened.</p>
-<div id="status">Loading dados.json…</div></section>
+<section class="pagehead"><h2 id="sectitle">Search Dragon History</h2><div id="status"></div></section>
 <input id="q" type="search" placeholder="Search all loaded JSON…">
 <div id="app"></div>
 <div id="detail" hidden></div>
@@ -3997,10 +3994,6 @@ function card(it){return `<article class="card" data-id="${esc(it.id)}">${photo(
 function show(){
  const q=document.getElementById('q').value.toLowerCase();
  const app=document.getElementById('app');document.getElementById('detail').hidden=true;
- if(view==='sections'&&!q){
-  app.innerHTML='<div style="overflow:auto;margin-top:18px"><table><tr><th>Section</th><th>Type</th><th>Mode</th><th>Files</th><th>HTML</th><th>MB</th></tr>'+
-   DATA.sections.map(s=>`<tr><td>${esc(s.label)}</td><td>${esc(s.type)}</td><td>${esc(s.mode)}</td><td>${s.files}</td><td>${s.html}</td><td>${s.mb}</td></tr>`).join('')+'</table></div>';return;
- }
  let items=DATA.items.filter(it=>view==='all'||it.type===view||it.section===view);
  if(q)items=DATA.items.filter(it=>JSON.stringify(it).toLowerCase().includes(q));
  app.innerHTML=items.length?`<div class="grid">${items.map(card).join('')}</div>`:'<p>No items found.</p>';
@@ -4008,19 +4001,12 @@ function show(){
   const it=DATA.items.find(x=>x.id===c.dataset.id),d=document.getElementById('detail');
   d.innerHTML=renderItem(it);d.hidden=false;d.scrollIntoView({behavior:'smooth'});});
 }
-function tabs(){
- const types=[...new Set(DATA.items.map(i=>i.type))];
- const defs=[['all','All'],...types.map(t=>[t,t[0].toUpperCase()+t.slice(1)]),['sections','All Sections']];
- const nav=document.getElementById('tabs');
- nav.innerHTML=defs.map(([v,l])=>`<button data-view="${v}" class="${v===view?'on':''}">${l}</button>`).join('');
- nav.querySelectorAll('button').forEach(b=>b.onclick=()=>{view=b.dataset.view;tabs();show();});
-}
 async function load(){
  try{const r=await fetch('dados.json');if(!r.ok)throw 0;DATA=await r.json();}
  catch(e){DATA=JSON.parse(document.getElementById('fallback').textContent);}
  document.getElementById('status').textContent=
   `Loaded ${DATA.items.length} sample items (full text, ${DATA.items.reduce((a,i)=>a+(i.word_count||0),0).toLocaleString()} words), ${new Set(DATA.items.map(i=>i.type)).size} types, ${DATA.sections.length} sections planned.`;
- tabs();show();
+ show();
 }
 document.getElementById('q').addEventListener('input',show);
 load();
