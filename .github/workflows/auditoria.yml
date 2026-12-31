@@ -9,54 +9,97 @@ jobs:
   auditar:
     runs-on: ubuntu-latest
     steps:
-      - name: Auditar site ao vivo
+      - name: Auditar todos os itens e links principais
         shell: bash
         run: |
           python3 - <<'PY'
-          import urllib.request, re, json, collections, os
+          import urllib.request, re, json, collections, os, concurrent.futures
           B='https://andradepsa.github.io/dragon/'
           out=[]
           def get(p):
               try:
-                  with urllib.request.urlopen(B+p,timeout=60) as r:
+                  req=urllib.request.Request(B+p,headers={'Cache-Control':'no-cache'})
+                  with urllib.request.urlopen(req,timeout=90) as r:
                       return r.status,r.read().decode('utf-8','replace')
               except Exception as e:
                   return str(e),''
-          st,central=get('central.html?aud=1')
-          out.append(f'central {st} bytes={len(central)}')
-          strs=sorted(set(re.findall(r"['\"]([^'\"]+\.(?:json|js))[^'\"]*['\"]",central)))
-          out.append('arquivos citados na central: '+repr(strs[:80]))
-          out.append('fetch: '+repr(re.findall(r'fetch\([^)]{0,160}\)',central)[:20]))
-          for kw in ['location.hash','hashchange','Dragonfly-','HISTTOPICS','indice','dados/','chunks','volume']:
-              for m in list(re.finditer(re.escape(kw),central))[:3]:
-                  out.append(kw+': '+central[max(0,m.start()-180):m.start()+260].replace(chr(10),' ')[:440])
-          pages=['index.html','topics.html','biographies.html','curves.html','contador.html','central.html']
-          allhref=collections.Counter(); hashes=[]
-          for p in pages:
-              st,html=get(p+'?aud=1')
+          st,txt=get('indice.json?aud=2')
+          items=json.loads(txt)
+          out.append(f'indice {st} itens={len(items)}')
+          out.append('secoes='+repr(collections.Counter(i.get('section') for i in items)))
+          out.append('tipos='+repr(collections.Counter(i.get('type') for i in items)))
+          for campo in ['id','code']:
+              c=collections.Counter(i.get(campo) for i in items)
+              dup=[k for k,v in c.items() if v>1]
+              out.append(f'duplicados {campo}={len(dup)} amostra={dup[:10]}')
+          ex=[i for i in items if i.get('id')=='Dragonfly-EtEI89PGGJgl']
+          out.append('exemplo='+repr(ex))
+          chunks=sorted(set(i.get('chunk') for i in items if i.get('chunk')))
+          out.append(f'chunks={len(chunks)} amostra={chunks[:10]}')
+          def fetch_chunk(c):
+              st,t=get(c+'?aud=2')
+              try: d=json.loads(t)
+              except Exception: d=None
+              return c,st,d,len(t)
+          dados={}
+          with concurrent.futures.ThreadPoolExecutor(16) as exx:
+              for c,st,d,n in exx.map(fetch_chunk,chunks):
+                  dados[c]=(st,d,n)
+          badchunk=[c for c,(st,d,n) in dados.items() if str(st)!='200' or d is None]
+          out.append(f'chunks ruins={len(badchunk)} {badchunk[:20]}')
+          # estrutura de um chunk
+          for c in chunks[:2]:
+              d=dados[c][1]
+              out.append(f'chunk {c} tipo={type(d).__name__} len={len(d) if hasattr(d,"__len__") else "?"}')
+              if isinstance(d,dict): out.append(' chaves='+repr(list(d)[:10]))
+              if isinstance(d,list) and d: out.append(' item chaves='+repr(list(d[0]) if isinstance(d[0],dict) else type(d[0])))
+          def chunk_list(d):
+              if isinstance(d,list): return d
+              if isinstance(d,dict):
+                  for v in d.values():
+                      if isinstance(v,list): return v
+                  return list(d.values())
+              return []
+          mapas={}
+          for c,(st,d,n) in dados.items():
+              lst=chunk_list(d)
+              m={}
+              for it in lst:
+                  if isinstance(it,dict):
+                      for k in ['id','code']:
+                          if it.get(k): m[it[k]]=it
+              mapas[c]=m
+          faltam=[]; semhtml=[]; pdfs=collections.Counter()
+          for i in items:
+              m=mapas.get(i.get('chunk'),{})
+              it=m.get(i.get('id')) or m.get(i.get('code'))
+              if not it: faltam.append(i)
+              else:
+                  h=str(it.get('html') or it.get('content') or it.get('body') or '')
+                  if len(h)<20: semhtml.append((i.get('section'),i.get('id'),i.get('title'),list(it)[:12],len(h)))
+                  for href in re.findall(r'href=[\"\']([^\"\']+\.pdf[^\"\']*)',h,re.I): pdfs[href]+=1
+          out.append(f'itens sem correspondencia no chunk={len(faltam)}')
+          out.append('faltam por secao='+repr(collections.Counter(i.get('section') for i in faltam)))
+          for i in faltam[:60]: out.append(' FALTA '+repr(i)[:300])
+          out.append(f'itens sem html={len(semhtml)} amostra={semhtml[:20]}')
+          out.append(f'links pdf distintos no conteudo={len(pdfs)} total={sum(pdfs.values())} amostra={pdfs.most_common(15)}')
+          ids=set(i.get('id') for i in items)|set(i.get('code') for i in items)
+          for p in ['index.html','topics.html','biographies.html','curves.html','contador.html','central.html','search.html','timeline.html','sitemap.html','mapa.html']:
+              st,html=get(p+'?aud=2')
               hrefs=re.findall(r'href=[\"\']([^\"\']+)',html)
-              out.append(f'{p} {st} bytes={len(html)} hrefs={len(hrefs)}')
-              for h in hrefs:
-                  allhref[h.split('#')[0]]+=1
-                  if '#' in h: hashes.append((p,h))
-          out.append('destinos principais: '+repr(allhref.most_common(60)))
-          out.append('hashes amostra: '+repr(hashes[:30]))
-          cand=[s for s in strs if s.endswith('.json')]+['dados/indice.json','indice.json','data/indice.json','assets/indice.json','dados/index.json','index.json','dados/catalogo.json']
-          seen=set()
-          for c in cand:
-              c=c.lstrip('./')
-              if c in seen or c.startswith('http'): continue
-              seen.add(c)
-              st,txt=get(c+'?aud=1')
-              out.append(f'candidato {c} -> {st} bytes={len(txt)} inicio={txt[:300]!r}')
-              if txt and str(st)=='200':
-                  try:
-                      d=json.loads(txt)
-                      out.append(f'  tipo={type(d).__name__} len={len(d) if hasattr(d,"__len__") else "?"}')
-                      if isinstance(d,dict): out.append('  chaves='+repr(list(d)[:30]))
-                      if isinstance(d,list) and d: out.append('  item0='+repr(d[0])[:600])
-                  except Exception as e: out.append('  json erro '+str(e))
+              hashes=[h.split('#',1)[1] for h in hrefs if '#' in h]
+              ruins=[h for h in hashes if h and h not in ids and not h.startswith('DH-')]
+              dh=[h for h in hashes if h.startswith('DH-')]
+              out.append(f'{p} {st} hrefs={len(hrefs)} hashes={len(hashes)} dh={len(dh)} hashes_fora_indice={len(ruins)} amostra={ruins[:15]}')
+              out.append(' destinos='+repr(collections.Counter(h.split('#')[0] for h in hrefs).most_common(25)))
+          st,central=get('central.html?aud=2')
+          # funcoes de roteamento em linhas curtas
+          for nome in ['async function show','function show','chunkItems','route','hashchange']:
+              pos=central.find(nome)
+              if pos>=0:
+                  seg=central[pos:pos+2600].replace(chr(10),' ')
+                  for j in range(0,len(seg),240): out.append(f'JS {nome} {j//240}: '+seg[j:j+240])
           txt='\n'.join(out)
           print(txt)
-          open(os.environ['GITHUB_STEP_SUMMARY'],'a').write('## Auditoria\n```\n'+txt[:60000]+'\n```\n')
+          open(os.environ['GITHUB_STEP_SUMMARY'],'a').write('## Auditoria completa\n```\n'+txt[:90000]+'\n```\n')
           PY
