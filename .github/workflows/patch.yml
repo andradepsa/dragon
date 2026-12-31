@@ -1,0 +1,39 @@
+name: Dragon History - quick patch (no ZIP download)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  patch-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download previous Pages artifact (already published site)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/andradepsa/dragon/actions/artifacts/18339424747/zip > artifact.zip
+          unzip -q artifact.zip
+          mkdir -p _site
+          tar -xf artifact.tar -C _site
+          find _site -type f | wc -l; du -sh _site
+      - name: Apply changed pages + counter (quick)
+        run: |
+          python3 build/patch_site.py
+          ls -l _site/index.html _site/biographies.html _site/central.html _site/contador.html
+          grep -c 'data-letter=' _site/index.html _site/biographies.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
