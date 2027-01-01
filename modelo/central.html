@@ -72,7 +72,7 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 .top-id{color:#4c5a6e;font-size:13px;margin:6px auto 14px}.top-id code{font-family:monospace;color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:999px;padding:2px 10px}.idlink{font:12px Arial;margin:2px 0 10px}.idlink a{color:#c47b12}
 </style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script></head><body data-dragon-history-id="Dragonfly-4oGbexGM5Mo7">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
-<h1>Dragon History</h1><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
+<h1>Dragon History</h1><p class="top-id">Identifier: <code>Dragonfly-4oGbexGM5Mo7</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
 <nav class="mainnav"><a class="" href="index.html">Home</a><a class="" href="biographies.html">Biographies</a><a class="" href="topics.html">History Topics</a><a class="" href="curves.html">Curves</a><a class="" href="sitemap.html">Site Map</a></nav></header>
 <main>
 <section class="pagehead"><h2 id="sectitle">Search Dragon History</h2><div id="status"></div></section>
@@ -86,7 +86,7 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 <div class="foot-links"><a href="https://orcid.org/0009-0007-6299-2008">ORCID</a><a href="https://andradepsa.github.io/MATEMATICO10/">Matemático 10</a><a href="https://andradepsa.github.io/fly/stats.html">Dragonfly Statistics</a><a href="https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458">Lattes</a><a href="https://andradepsa.github.io/dragon/">Dragon History</a></div>
 <div class="foot-id">Page ID: Dragonfly-4oGbexGM5Mo7</div>
 <div class="foot-easy">Easy address: <a href="https://fly10.pages.dev/">fly10.pages.dev</a></div>
-<p class="foot-credit">Source text adapted from the MacTutor History of Mathematics Archive, by J. J. O'Connor &amp; E. F. Robertson, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images and Extras pages may carry separate rights.</p>
+<p class="foot-credit">Source text adapted from the MacTutor History of Mathematics Archive (J. J. O'Connor &amp; E. F. Robertson), licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Images and Extras pages may carry separate rights.</p>
 </footer>
 <script type="application/json" id="fallback">{
  "project": "Dragon History",
@@ -4026,11 +4026,9 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
  let sec='',out='',inRefs=false,tableRows=[];const flushTable=()=>{if(!tableRows.length)return;const w=Math.max(...tableRows.map(r=>r.length));out+='<div class="tablewrap"><table>'+tableRows.map((r,i)=>'<tr>'+Array.from({length:w},(_,j)=>`<${i?'td':'th'}>${linkify(r[j]||'',true)}</${i?'td':'th'}>`).join('')+'</tr>').join('')+'</table></div>';tableRows=[]};
  for(const p of paras){
-  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} · <a href="#" data-jump="top">Back to top</a></h3>`:`<h3>${esc(sec)}</h3>`;continue}
-  const jump=p.trim().match(/^([A-Za-z0-9]+),?$/); // Jump inline, nao vertical (Paulo 2027-01-01)
-  if(jump&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){out+=`<span class="jumpitem"><a href="#" data-jump="${esc(jump[1])}">${esc(jump[1])}</a>, </span>`;continue}
-  const alpha=p.trim().match(/^[A-Z]$/); // alfabeto solto clicavel (Paulo 2027-01-01)
-  if(alpha){const l=(it.links||[]).find(x=>(x.title||'').trim()===alpha[0]&&/letter-/.test(x.href||''));const u=l?linkHref(it,l):'';out+=u?`<span class="jumpitem"><a href="${esc(u)}">${alpha[0]}</a> </span>`:`<span class="jumpitem">${alpha[0]} </span>`;continue}
+  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} (<a href="#" data-jump="top">Back to top</a>)</h3>`:`<h3>${esc(sec)}</h3>`;continue}
+  const jump=p.trim().match(/^([A-Za-z0-9]+),?$/); // Jump to year/section: data/letra sem nada na frente (Paulo 2027-01-01)
+  if(jump&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){out+=`<p><a href="#" data-jump="${esc(jump[1])}">${esc(jump[1])}</a>${p.trim().endsWith(',')?',':''}</p>`;continue}
   if(/^(Written by|Last Update)/.test(p)){if(inRefs){out+='</ol>';inRefs=false}out+=`<p class="byline">${esc(p)}</p>`;continue}
   if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
   if(/^https?:\/\/\S+$/.test(p.trim())){out+=`<p class="refurl"><a href="${esc(p.trim())}" rel="noopener">${esc(p.trim())}</a></p>`;continue}
@@ -4039,14 +4037,12 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
    const cur=(it.source_path||'').match(/mathword\/([a-z])\//);const self=cur?cur[1].toUpperCase():'';
    out+=`<p class="alphabet">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L=>lm[L]?`<a href="${esc(lm[L])}">${L}</a>`:(L===self?`<strong>${L}</strong>`:L)).join(' - ')}</p>`;continue}
   if(p.includes(' | ')){tableRows.push(p.split(' | '));continue} flushTable();
-  p=p.replace(/\((\d{3,4}) - \)/g,'(born $1)'); // data aberta vivo (Paulo 2027-01-01)
   out+=`<p>${linkify(p,/^\s*(•|\d{4}\b|\d+\.)\s/.test(p))}</p>`;}
  flushTable();
  if(inRefs)out+='</ol>';
  // pagina vazia na fonte (3: EMS minutes/Parismaps/Search): nunca branco,
  // mostra caminho clicavel p/ secao (Paulo 2027-01-01 verificador vazias)
  if(!out.trim())return `<p><a href="central.html?section=${encodeURIComponent(it.section)}">Browse ${esc(secName(it.section))}</a> · <a href="search.html">Search Dragon History</a> · <a href="sitemap.html">Site Map</a></p>`;
- out=out.replace(/(<span class="jumpitem">[\s\S]*?<\/span>)+/g,m=>'<p class="jumps">'+m.replace(/, <\/span>$/, '<\/span>')+'</p>');
  return out}; // texto COMPLETO justificado, referencias em lista, links internos no texto
 let IDSET=new Set();
 const idOfPath=p=>'DH-'+p.replace(/\/index\.html?$/,'').replace(/\.html?$/,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
@@ -4086,9 +4082,9 @@ const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),l
   if(seen.has(u)||u==='central.html#'+(it.identifier||it.id))continue;
   if(it.section==='Countries'&&u.startsWith('central.html#DH-COUNTRIES'))continue; // Related sem repetir a navegacao de paises
   if(/CURVESAPPLET|-(CATEGORY|LETTER)-/.test(u)||/interactive version/i.test(t))continue; // hub 3 niveis: applet/navegacao nao e Related
+  if(ls.length>=60)continue; // Related gigante = navegacao repetida
   seen.add(u);ls.push([t,u]);}
- if(!ls.length)return '';const items=ls.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
- return ls.length>60?`<div class="related"><details><summary>Related — ${ls.length.toLocaleString()} links</summary><ul>${items}</ul></details></div>`:`<div class="related"><h3>Related</h3><ul>${items}</ul></div>`}; // Related sem truncar (Paulo 2027-01-01)
+ return ls.length?`<div class="related"><h3>Related</h3><ul>${ls.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></div>`:''};
 const imgBig=it=>{const m={};for(const p of (it.image_links||[]))if(p.thumb&&p.href)m[p.thumb]=p.href;return m;};
 const imgTag=(it,s,cls)=>{const big=imgBig(it)[s];const img=`<img${cls?` class="${cls}"`:''} src="${esc(s)}" alt="${esc(displayTitle(it))}" loading="lazy">`;
  return big?`<a href="${esc(big)}">${img}</a>`:img;};
@@ -4096,7 +4092,7 @@ const photo=it=>(it.images&&it.images[0])?imgTag(it,it.images[0],'photo'):'';
 const gallery=it=>(it.images||[]).length>1?`<div class="gallery">${it.images.slice(1).map(s=>imgTag(it,s,'')).join('')}</div>`:'';
 const secPage={'Biographies':'biographies.html','HistTopics':'topics.html','Curves':'curves.html'};
 const head=it=>`<p class="crumb"><a href="index.html">Home</a> / ${secPage[it.section]?`<a href="${secPage[it.section]}">${esc(secName(it.section))}</a>`:`<a href="central.html?section=${encodeURIComponent(it.section)}">${esc(secName(it.section))}</a>`} / ${esc(displayTitle(it))}</p>`+photo(it)+`<h2>${esc(displayTitle(it))}</h2><p class="idline">Identifier: <code>${esc(it._code||it.identifier||it.id)}</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p class="pdfslot"></p>`+((it.meta&&(it.meta.Born||it.meta.Died))?`<p class="dates">${esc(it.meta.Born||'')}${it.meta.Born&&it.meta.Died?' — ':''}${esc(it.meta.Died||'')}</p>`:'')+(it.section==='OfTheDay'?`<p class="lead">Mathematicians of the Day</p>`:(()=>{const L=(it.meta&&it.meta.Summary)||it.subtitle||'';return L&&!(it.body||[]).some(x=>x.startsWith(L.replace(/…$/,'').slice(0,60)))?`<p class="lead">${esc(L)}</p>`:''})());
-const idFoot=it=>`<p class="idline">${(it.word_count||0).toLocaleString()} words</p>`; // sem 2o ID duplicado (Paulo 2027-01-01)
+const idFoot=it=>`<p class="idline">Identifier: <code>${esc(it._code||it.identifier||it.id)}</code> · ${(it.word_count||0).toLocaleString()} words</p>`;
 
 // Mathematicians of the Day (OfTheDay) limpo 2026-12-31: titulo era slug
 // (oftheday-01-24), Born/Died com 'Ⓟ' solto em paragrafo proprio, links

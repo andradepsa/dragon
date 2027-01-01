@@ -193,70 +193,6 @@ def full_body(s, title):
             out.append(b)
     return out
 
-def _meta_years(z,path):
-    try: s=main_html(z,path)
-    except Exception: return None,None
-    out=[]
-    for k in ("Born","Died"):
-        m=re.search(k+r"\s*</dt>\s*<dd[^>]*>(.*?)</dd>",s,re.S|re.I)
-        y=re.search(r"(\d{3,4})",clean(m.group(1))) if m else None
-        out.append(int(y.group(1)) if y else None)
-    return out[0],out[1]
-
-def fix_chronological(z,path,paras,links):
-    # Chronological (Paulo 2027-01-01 clicando): Bogdan sem datas fora de
-    # lugar (1931-2018 entre antigos) + datas abertas "(1931 - )" de mortos.
-    # Padrao site inteiro: lista cronologica de bullets com datas; enriquece
-    # pela biografia ligada (meta Born/Died), vivo vira "(born YYYY)",
-    # reordena por nascimento dentro da secao ## ano certa.
-    dated=[p for p in paras if re.match(r"• \(\d+ (BC )?-",p)]
-    if len(dated)<50: return paras
-    import posixpath as pp
-    by_title={}
-    for l in links:
-        href=(l.get("href") or "").split("#")[0]
-        if href and not href.startswith(("http","mailto:")):
-            by_title.setdefault(l["title"].strip(),pp.normpath(pp.join(pp.dirname(path),href)))
-    def parse(p):
-        m=re.match(r"• \((\d+) (BC )?-\s*(\d*)\) (.+)$",p)
-        if m: return (-int(m.group(1)) if m.group(2) else int(m.group(1))), (int(m.group(3)) if m.group(3) else None), m.group(4).strip(), bool(m.group(2))
-        m=re.match(r"• (.+)$",p)
-        return None,None,(m.group(1).strip() if m else p),False
-    entries=[]
-    for p in paras:
-        if not p.startswith("• "): continue
-        born,died,name,bc=parse(p)
-        if not bc and (born is None or died is None) and name in by_title:
-            b,d=_meta_years(z,by_title[name])
-            born=born if born is not None else b
-            died=died if died is not None else d
-        if born is None: txt=p
-        elif bc: txt=f"• ({-born} BC - {died} BC) {name}" if died else f"• ({-born} BC - ) {name}"
-        elif died: txt=f"• ({born} - {died}) {name}"
-        else: txt=f"• (born {born}) {name}"
-        entries.append((born if born is not None else 10**9,name.lower(),txt))
-    heads=[p for p in paras if re.match(r"## \d+ \(Back to top\)$",p)]
-    years=[int(re.match(r"## (\d+)",h).group(1)) for h in heads]
-    def section_of(born):
-        sec=-1
-        for i,y in enumerate(years):
-            if born>=y: sec=i
-        return sec
-    buckets={i:[] for i in range(-1,len(heads))}
-    for e in entries: buckets[section_of(e[0])].append(e)
-    out=[]; inserted=False
-    for p in paras:
-        if p.startswith("• "):
-            if not inserted:
-                out += [t for _,_,t in sorted(buckets[-1])]; inserted=True
-            continue
-        out.append(p)
-        m=re.match(r"## (\d+) \(Back to top\)$",p)
-        if m:
-            i=years.index(int(m.group(1)))
-            out += [t for _,_,t in sorted(buckets[i])]
-    return out
-
 def item(z, section, typ, path, subtitle=""):
     """Extrai qualquer pagina padrao para o schema generico."""
     s = main_html(z, path)
@@ -321,7 +257,6 @@ def item(z, section, typ, path, subtitle=""):
             pair={"thumb":thumb,"href":big}
             if pair not in image_links: image_links.append(pair)
     images = SAMPLE_IMAGES.get(path, images)
-    paras = fix_chronological(z, path, paras, links)
     if not subtitle:
         first = next((p for p in paras if not p.startswith(("##", "•"))
                       and not re.match(r"\d+\. ", p) and len(p) > 30 and "$" not in p and not p.endswith(":")), "")
