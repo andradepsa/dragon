@@ -106,7 +106,11 @@ def main():
         # (Map/Quotations/Poster sem link); extrator DOM, trava aqui.
         for l in links:
             _lt = (l.get("title") or "").strip()
-            if len(_lt) > 80 or re.search(r"\(\s|\s\)|\b\d\s+(?:st|nd|rd|th)\b", _lt):
+            if (len(_lt) > 80 and not _lt.startswith("http")
+                    and re.search(r"\bDied\b.*\bSummary\b", _lt)) \
+                    or not (l.get("href") or "").strip() \
+                    or re.search(r"[<>]", l.get("href") or "") \
+                    or re.search(r"\(\s|\s\)|\b\d\s+(?:st|nd|rd|th)\b", _lt):
                 achados["LINK_TITULO_GIGANTE"].append([it["id"], len(_lt), _lt[:80]])
         # outros padroes lista (Paulo: procurar nao vistos) - inventario, sem trava
         for _k, _rx in (("PADRAO_BULLET_CURTO", r"^•\s+[^.,;]{3,70}$"),

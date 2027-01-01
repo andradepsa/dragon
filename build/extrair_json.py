@@ -21,6 +21,11 @@ def clean(s):
     s = re.sub(r"<br\s*/?>", " ", s, flags=re.I)
     s = html.unescape(re.sub(r"<[^>]+>", " ", s))
     s = re.sub(r"\s+", " ", s).strip()
+    # Euler 2027-01-01: spans inline viravam "( Calculus )", "8 th",
+    # "1707-1783 :" e titulo do link nao casava com o corpo (sem link).
+    s = re.sub(r"\(\s+", "(", s); s = re.sub(r"\s+\)", ")", s)
+    s = re.sub(r"\s+([.,;:!?%])", r"\1", s)
+    s = re.sub(r"\b(\d)\s+(st|nd|rd|th)\b", r"\1\2", s)
     s = re.sub(r"([a-z0-9])\.([A-Z])", r"\1. \2", s)  # frase colada 1923.The
     s = s.replace(chr(92)+chr(39), chr(39)).replace(chr(92)+chr(34), chr(34))
     # apostrofo quebrado da fonte (Miller P): 'sWORD's = 'WORD'; d's/qu's = d'/qu'
@@ -211,13 +216,21 @@ def item(z, section, typ, path, subtitle=""):
     # vazio e era descartado; THIS LINK repetido tambem se perdia no dedup e
     # desalinhava corpo x destino. Link so-imagem entra como "View image"
     # (ou alt), THIS LINK entra TODA ocorrencia, na ordem do corpo.
-    for _q, _u, txt in re.findall(r"<a[^>]+href=(?:[\"']([^\"']+)[\"']|([^\s>]+))[^>]*>(.*?)</a\s*>", s, re.S):
-        href = html.unescape(_q or _u).strip()
-        t = clean(txt)
-        if not t and re.search(r"<img\b", txt, re.I):
-            _alt = re.search(r"alt=(?:[\"']([^\"']*)[\"']|([^\s>]+))", txt, re.I)
-            t = clean(_alt.group(1) or _alt.group(2)) if _alt else ""
-            t = t or "View image"
+    # Euler 2027-01-01: regex de <a> casava com <a> dentro de data-popup
+    # (atributo) e o titulo virava texto gigante ate o proximo </a>:
+    # Map/Quotations/Poster sem link, 2.296 titulos >80 na amostra.
+    # DOM: atributo nao e filho, ancora e so a ancora de verdade.
+    for _a in walk(_dom.root):
+        if not isinstance(_a, Node) or _a.tag != "a":
+            continue
+        href = html.unescape(_a.attrs.get("href") or "").strip().replace(" ", "%20")
+        if not href or re.search(r"[<>]", href):
+            continue  # ancora de destino (name/id) ou href quebrado na fonte
+        t = clean(node_text(_a))
+        if not t:
+            _img = next((d for d in walk(_a) if isinstance(d, Node) and d.tag == "img"), None)
+            t = clean(_img.attrs.get("alt") or "") if _img is not None else ""
+            t = t or ("View image" if _img is not None else "")
         if (t and t.lower() != "show" and not href.startswith(("#", "javascript:"))
                 and (t == "THIS LINK" or (href, t) not in seen)):
             seen.add((href, t)); links.append({"title": t, "href": href})
