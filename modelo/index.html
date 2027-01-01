@@ -116,6 +116,9 @@ document.getElementById('idsearch').addEventListener('submit',async function(e){
  if(!code&&!/^DH-[A-Z0-9]+(-[A-Z0-9]+)*$/.test(alias)){msg.textContent='Identifier not found. Example: Dragonfly-vs2s5VJ4qnmq';return;}
  msg.textContent='Searching '+(code||alias)+'…';
  try{var r=await fetch('indice.json');var d=await r.json();
+  try{var dr=await fetch('https://raw.githubusercontent.com/andradepsa/dragon/main/delta/indice.json',{cache:'no-cache'});
+   if(dr.ok){var dd=await dr.json();var by={};d.items.forEach(function(i){by[i.id]=i});
+    dd.items.forEach(function(i){by[i.id]=i});d.items=Object.values(by);}}catch(e2){}
   var hit=d.items.find(function(i){return code?i.code===code:i.id===alias});
   if(hit){location.href='central.html#'+(hit.code||hit.id);}
   else msg.textContent='Identifier not found: '+(code||alias)+'. Check it and try again.';

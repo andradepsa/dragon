@@ -3971,17 +3971,21 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 }</script>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const linkFirst=(h,e,u)=>{let i=h.indexOf(e);const word=/[A-Za-zÀ-ÖØ-öø-ÿ]/;
- while(i>=0){const b=i>0?h[i-1]:'',a=h[i+e.length]||'';
-  if(!word.test(b)&&!word.test(a))return h.slice(0,i)+`<a href="${esc(u)}">${e}</a>`+h.slice(i+e.length);
-  i=h.indexOf(e,i+1);}return null;}; // sem quebrar palavra (hyper|elliptic)
+const linkFirst=(h,e,u)=>{const word=/[A-Za-zÀ-ÖØ-öø-ÿ]/;
+ const parts=h.split(/(<[^>]*>)/g); // so texto, nunca dentro de tag/href (link dentro de link quebrava a linha)
+ for(let k=0;k<parts.length;k++){if(parts[k].startsWith('<'))continue;
+  let i=parts[k].indexOf(e);
+  while(i>=0){const b=i>0?parts[k][i-1]:'',a=parts[k][i+e.length]||'';
+   if(!word.test(b)&&!word.test(a)){parts[k]=parts[k].slice(0,i)+`<a href="${esc(u)}">${e}</a>`+parts[k].slice(i+e.length);return parts.join('');}
+   i=parts[k].indexOf(e,i+1);}}
+ return null;}; // sem quebrar palavra (hyper|elliptic)
 let DATA=null,view='all';
 const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k])=>!['Summary','Born','Died'].includes(k));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false;
  const seen=new Set(),links=[];
  for(const l of (it.links||[])){const t=(l.title||'').replace(/\s+/g,' ').trim();
   if(t==='THIS LINK'||t==='View image')continue;
-  const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
+  const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
   if(!t||t.length<4||t.length>60||/^\d+$/.test(t)||seen.has(t)||u==='central.html#'+(it.identifier||it.id))continue;
   seen.add(t);links.push([t,u]);}
  links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
@@ -4030,7 +4034,7 @@ function resolveThisUrl(it,l){const u=linkHref(it,l);if(u)return u;
  const path=normHrefPath(it,(l.href||'').split('#')[0]).replace(/\/+$/,'');
  return path||('central.html#'+(it._code||it.identifier||it.id));}
 const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),ls=[];
- for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
+ for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
   let t=(l.title||'').replace(/\s+/g,' ').trim().replace(/^(History Topics|Other|Biographies):\s*/,'');
   if(!t||t.length>80||/^\d+$/.test(t)||t.startsWith('Ⓟ')||t==='THIS LINK'||t==='View image'||/View one larger|Previous changes/i.test(t))continue;
   if(seen.has(u)||u==='central.html#'+(it.identifier||it.id))continue;seen.add(u);ls.push([t,u]);}
