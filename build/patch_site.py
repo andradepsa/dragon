@@ -59,6 +59,12 @@ gerar_contador(site, {"files": len(files) + 2,
 for nome in ("biographies.html",):
     t = (site / nome).read_text(encoding="utf-8")
     assert t.count("data-letter=") == 26 and 'id="letter-list"' in t, nome
+    # Biographies (Paulo 2027-01-01): resultado da letra logo abaixo do
+    # alfabeto (clique nao parece pagina vazia), delta mesclado (pagina
+    # nova entra na lista) e navegacao fora da lista de pessoas
+    assert t.index('id="letter-list"') < t.index("Featured biography"), nome
+    assert "delta/indice.json" in t and "navegacao nao e pessoa" in t, nome
+    assert "No biographies under" in t, nome
 central = (site / "central.html").read_text(encoding="utf-8")
 assert "URLSearchParams" in central
 # trava anti-regressao 2026-12-31: JS com declaracao duplicada morre inteiro
