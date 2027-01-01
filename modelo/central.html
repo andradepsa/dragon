@@ -4024,10 +4024,13 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   // repetia os 97 paises no corpo): titulo == secao, item nao e o indice
   if(p.startsWith('## ')&&p.slice(3).trim()===it.section&&(it.identifier||it.id)!=='DH-'+it.section.toUpperCase()){skip=true;return false}
   if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
- let sec='',out='',inRefs=false,tableRows=[];const flushTable=()=>{if(!tableRows.length)return;const w=Math.max(...tableRows.map(r=>r.length));out+='<div class="tablewrap"><table>'+tableRows.map((r,i)=>'<tr>'+Array.from({length:w},(_,j)=>`<${i?'td':'th'}>${linkify(r[j]||'',true)}</${i?'td':'th'}>`).join('')+'</tr>').join('')+'</table></div>';tableRows=[]};
+ let sec='',out='',inRefs=false,tableRows=[],jumpBuf=[];const flushTable=()=>{if(!tableRows.length)return;const w=Math.max(...tableRows.map(r=>r.length));out+='<div class="tablewrap"><table>'+tableRows.map((r,i)=>'<tr>'+Array.from({length:w},(_,j)=>`<${i?'td':'th'}>${linkify(r[j]||'',true)}</${i?'td':'th'}>`).join('')+'</tr>').join('')+'</table></div>';tableRows=[]};
+ const flushJump=()=>{if(jumpBuf.length){out+=`<p class="jumpyears" style="text-align:left;line-height:1.9">${jumpBuf.map(y=>`<a href="#" data-jump="${esc(y)}">${esc(y)}</a>`).join(', ')}</p>`;jumpBuf=[]}}; // Chronological: anos juntos numa linha, nao um por linha (Paulo 2027-01-01)
  for(const p of paras){
-  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} (<a href="#" data-jump="top">Back to top</a>)</h3>`:`<h3>${esc(sec)}</h3>`;continue}
   const jump=p.trim().match(/^([A-Za-z0-9]+),?$/); // Jump to year/section: data/letra sem nada na frente (Paulo 2027-01-01)
+  if((it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'&&jump&&/^\d+$/.test(jump[1])&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){jumpBuf.push(jump[1]);continue}
+  flushJump();
+  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} (<a href="#" data-jump="top">Back to top</a>)</h3>`:`<h3>${esc(sec)}</h3>`;continue}
   if(jump&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){out+=`<p><a href="#" data-jump="${esc(jump[1])}">${esc(jump[1])}</a>${p.trim().endsWith(',')?',':''}</p>`;continue}
   if(/^(Written by|Last Update)/.test(p)){if(inRefs){out+='</ol>';inRefs=false}out+=`<p class="byline">${esc(p)}</p>`;continue}
   if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
@@ -4038,7 +4041,7 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
    out+=`<p class="alphabet">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L=>lm[L]?`<a href="${esc(lm[L])}">${L}</a>`:(L===self?`<strong>${L}</strong>`:L)).join(' - ')}</p>`;continue}
   if(p.includes(' | ')){tableRows.push(p.split(' | '));continue} flushTable();
   out+=`<p>${linkify(p,/^\s*(•|\d{4}\b|\d+\.)\s/.test(p))}</p>`;}
- flushTable();
+ flushJump();flushTable();
  if(inRefs)out+='</ol>';
  // pagina vazia na fonte (3: EMS minutes/Parismaps/Search): nunca branco,
  // mostra caminho clicavel p/ secao (Paulo 2027-01-01 verificador vazias)

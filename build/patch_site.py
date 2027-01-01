@@ -80,6 +80,10 @@ for _f in sorted(site.glob("*.html")):
         if _r.returncode != 0 and "node" not in _r.stderr.lower()[:20]:
             raise AssertionError((_f.name, _r.stderr[:400]))
 assert central.count("let view=") == 1 and "view='all'" not in central
+# trava 2027-01-01 Chronological: p=p.replace dentro de for(const p) lancava
+# TypeError, renderItem morria e a central mostrava "Could not load chunk"
+# (commit 97928a3, revertido). Nunca atribuir a variavel const do loop.
+assert "p=p.replace" not in central and 'class="jumpyears"' in central, "Chronological anos inline sem quebrar carregamento"
 assert (site / "contador.html").exists()
 assert len(files) + 2 > 21000, f"counter arquivos {len(files)+2} <= 21000: site incompleto"  # >21000, nunca <21000 invertido
 print(json.dumps({"patched": True, "files": len(files) + 2}))
