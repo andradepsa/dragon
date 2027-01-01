@@ -188,7 +188,26 @@ def item(z, section, typ, path, subtitle=""):
         if (t and t.lower() != "show" and not href.startswith(("#", "javascript:"))
                 and (t == "THIS LINK" or href not in seen)):
             seen.add(href); links.append({"title": t, "href": href})
-    images = SAMPLE_IMAGES.get(path, [])
+    # foto (Paulo 2026-12-31): vigia nao extraia imagem -> pagina nova sem foto.
+    # Extrai <img> do main resolvido p/ caminho do site + miniatura->grande.
+    import posixpath as _pp
+    def _res(ref):
+        ref=html.unescape(ref).split('#')[0].split('?')[0].strip()
+        if not ref or ref.startswith(('http://','https://','//','data:')): return None
+        r=_pp.normpath(_pp.join(_pp.dirname(path),ref)) if not ref.startswith('/') else ref.lstrip('/')
+        return None if r.startswith('..') or r.startswith('static/') else r
+    images=[]
+    for _q,_u in re.findall(r"<img[^>]+src=(?:[\"']([^\"']+)[\"']|([^\s>]+))",s,re.I):
+        r=_res(_q or _u)
+        if r and r not in images: images.append(r)
+    image_links=[]
+    for _hq,_hu,_sq,_su in re.findall(r"<a[^>]+href=(?:[\"']([^\"']+)[\"']|([^\s>]+))[^>]*>\s*<img[^>]+src=(?:[\"']([^\"']+)[\"']|([^\s>]+))",s,re.I):
+        thumb,big=_res(_sq or _su),_res(_hq or _hu)
+        if thumb and big:
+            if thumb not in images: images.append(thumb)
+            pair={"thumb":thumb,"href":big}
+            if pair not in image_links: image_links.append(pair)
+    images = SAMPLE_IMAGES.get(path, images)
     if not subtitle:
         first = next((p for p in paras if not p.startswith(("##", "•"))
                       and not re.match(r"\d+\. ", p) and len(p) > 80), "")
@@ -204,7 +223,7 @@ def item(z, section, typ, path, subtitle=""):
         "subtitle": subtitle, "meta": meta, "body": paras,
         "full_text": True,
         "word_count": sum(len(p.split()) for p in paras),
-        "links": links, "images": images, "source_path": path,
+        "links": links, "images": images, "image_links": image_links, "source_path": path,
     }
 
 # fotos reais ja extraidas do ZIP para modelo/img/ (2026-12-31, cobranca Paulo);

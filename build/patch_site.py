@@ -18,6 +18,12 @@ shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
 _cad = BASE / "cadastro/index.html"
 if _cad.exists():
     (site / "cadastro").mkdir(exist_ok=True); shutil.copy2(_cad, site / "cadastro/index.html")
+# fotos das paginas novas: novos-img/ -> _site/ (mesmo caminho do JSON)
+_ni=BASE/"novos-img"
+if _ni.exists():
+    for _f in _ni.rglob("*"):
+        if _f.is_file():
+            _d=site/_f.relative_to(_ni); _d.parent.mkdir(parents=True,exist_ok=True); shutil.copy2(_f,_d)
 # aprovados do vigia (novos/*.json) entram tambem no quick patch:
 # cadastro direto no indice/chunk do _site publicado (dedup por id/src)
 import subprocess as _spn
