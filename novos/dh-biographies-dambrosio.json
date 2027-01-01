@@ -4,79 +4,99 @@
  "section": "Biographies",
  "type": "biography",
  "title": "Ubiratan D'Ambrosio",
- "subtitle": "Ubiratan D'Ambrosio was a Brazilian historian of mathematics who is best known for popularising the study of Ethnomathematics.",
+ "subtitle": "Ubiratan D'Ambrosio (1932–2021) was a Brazilian mathematics educator and historian of mathematics, originator of ethnomathematics.",
  "meta": {
   "Born": "8 December 1932 São Paulo, Brazil",
   "Died": "12 May 2021 São Paulo, Brazil",
-  "Summary": "Ubiratan D'Ambrosio was a Brazilian historian of mathematics who is best known for popularising the study of Ethnomathematics."
+  "Summary": "Brazilian mathematics educator and historian of mathematics; originator of ethnomathematics; Kenneth O. May Prize 2001 and Felix Klein Medal 2005."
  },
  "body": [
   "## Quick Info",
-  "Born",
-  "8 December 1932 São Paulo, Brazil",
-  "Died",
-  "12 May 2021 São Paulo, Brazil",
-  "Summary",
-  "Ubiratan D'Ambrosio was a Brazilian historian of mathematics who is best known for popularising the study of Ethnomathematics.",
-  "## Biography",
-  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
-  "To see them press THIS LINK.",
-  "A Poster of Ubiratan D'Ambrosio",
-  "## Additional Resources",
-  "Other websites about Ubiratan D'Ambrosio:",
-  "1. Mathematical Genealogy Project",
-  "2. MathSciNet Author profile",
-  "3. zbMATH entry",
+  "Born: 8 December 1932, São Paulo, Brazil. Died: 12 May 2021, São Paulo, Brazil.",
+  "Ubiratan D'Ambrosio was a Brazilian mathematics educator and historian of mathematics, known worldwide as the originator of ethnomathematics — the study of the mathematical ideas, procedures and practices of distinct cultural groups — and for his lifelong work promoting mathematics education in Brazil and internationally.",
+  "## Life and career",
+  "D'Ambrosio was born in São Paulo and trained as a mathematician in Brazil and Italy, obtaining his doctorate in science at the University of São Paulo in 1963. From 1964 to 1972 he worked in the United States, first at Brown University and then at the State University of New York at Buffalo. Returning to Brazil in 1972, he became head of mathematics at the State University of Campinas (UNICAMP), where he later retired as a professor of mathematics in 1993 and continued as Professor Emeritus, also teaching in postgraduate programmes in mathematics education and the history of science in São Paulo.",
+  "He served the international community as Vice-President of the International Commission on Mathematical Instruction (ICMI) for the term 1979–1983, in which capacity he helped found the African Mathematical Union and the African Society for the Advancement of Science. In 1985 he was a founding member of the International Study Group on Ethnomathematics, serving as its president from 1996 to 2000.",
+  "## Ethnomathematics",
+  "D'Ambrosio first coined the term ethnomathematics in 1977, in a presentation at the annual meeting of the American Association for the Advancement of Science in Denver, Colorado. As he defined it, ethnomathematics studies the mathematics related to members of distinct cultural groups — indigenous peoples, workers, children and many others — recognising, valuing and respecting the different mathematical ideas and practices developed in each culture. His 1985 paper Ethnomathematics and Its Place in History and Pedagogy of Mathematics, published in For the Learning of Mathematics, set out the programme that reshaped how the history and teaching of mathematics are understood: no serious history of mathematics today is written without ethnomathematics.",
+  "His books carried the idea to teachers and researchers everywhere, among them Educação Matemática: da teoria à prática (1996) and Etnomatemática: elo entre as tradições e a modernidade (2001). For D'Ambrosio, who, what and why we teach are inseparable questions, and mathematics education should be centred on humanity, peace and respect between cultures.",
   "## Honours",
-  "Honours awarded to Ubiratan D'Ambrosio",
-  "1. The Kenneth O May Prize 2001",
-  "## Cross-references",
-  "1. Other: Recent Changes — up to October 2026",
-  "Written by J J O'Connor and E F Robertson",
-  "Last Update October 2026"
+  "In 2001 D'Ambrosio and Lam Lay Yong were jointly awarded the Kenneth O. May Prize and Medal of the International Commission on the History of Mathematics, presented at the 21st International Congress of History of Science and Technology in Mexico City, for his never-ending efforts through writing and lectures to promote ethnomathematics and establish the field. In 2005 he received the second Felix Klein Medal of the International Commission on Mathematical Instruction (ICMI), honouring his contributions to mathematics education."
  ],
  "full_text": true,
- "word_count": 121,
+ "word_count": 470,
  "links": [
   {
-   "title": "São Paulo, Brazil",
-   "href": "../../Map/#Sao_Paulo"
+   "title": "University of São Paulo",
+   "href": "https://en.wikipedia.org/wiki/Ubiratan_D%27Ambrosio"
   },
   {
-   "title": "View five larger pictures",
-   "href": "pictdisplay/"
+   "title": "Brown University",
+   "href": "https://mathshistory.st-andrews.ac.uk/Honours/May_Prize/"
   },
   {
-   "title": "Kenneth O May",
-   "href": "../May/"
+   "title": "State University of New York at Buffalo",
+   "href": "https://mathshistory.st-andrews.ac.uk/Honours/May_Prize/"
   },
   {
-   "title": "THIS LINK",
-   "href": "../../Honours/May_Prize/#DAmbrosio"
+   "title": "State University of Campinas (UNICAMP)",
+   "href": "https://www.mathunion.org/icmi/awards/past-receipients/2005-felix-klein-award"
   },
   {
-   "title": "A Poster of Ubiratan D'Ambrosio",
-   "href": "poster/lived/"
+   "title": "International Commission on Mathematical Instruction (ICMI)",
+   "href": "https://www.mathunion.org/icmi/awards/past-receipients/2005-felix-klein-award"
   },
   {
-   "title": "Mathematical Genealogy Project",
-   "href": "https://www.mathgenealogy.org/id.php?id=42705"
+   "title": "African Mathematical Union",
+   "href": "https://www.mathunion.org/icmi/awards/past-receipients/2005-felix-klein-award"
   },
   {
-   "title": "MathSciNet Author profile",
-   "href": "https://mathscinet.ams.org/mathscinet/author?authorId=53750"
+   "title": "International Study Group on Ethnomathematics",
+   "href": "https://mathshistory.st-andrews.ac.uk/Honours/May_Prize/"
   },
   {
-   "title": "zbMATH entry",
-   "href": "https://zbmath.org/authors/?q=ai:dambrosio.ubiratan"
+   "title": "American Association for the Advancement of Science",
+   "href": "https://en.wikipedia.org/wiki/Ubiratan_D%27Ambrosio"
   },
   {
-   "title": "The Kenneth O May Prize 2001",
-   "href": "../../Honours/May_Prize/"
+   "title": "Ethnomathematics and Its Place in History and Pedagogy of Mathematics",
+   "href": "https://mathshistory.st-andrews.ac.uk/Honours/May_Prize/"
   },
   {
-   "title": "Other: Recent Changes — up to October 2026",
-   "href": "../../Miscellaneous/recent_changes/"
+   "title": "Educação Matemática: da teoria à prática",
+   "href": "https://en.wikipedia.org/wiki/Ubiratan_D%27Ambrosio"
+  },
+  {
+   "title": "Etnomatemática: elo entre as tradições e a modernidade",
+   "href": "https://www.eulereyes.com/en/posts/semiotica-notacao-matematica/capitulo-08/10-referencias-e-creditos/"
+  },
+  {
+   "title": "Lam Lay Yong",
+   "href": "https://mathshistory.st-andrews.ac.uk/Honours/May_Prize/"
+  },
+  {
+   "title": "Kenneth O. May Prize",
+   "href": "https://mathshistory.st-andrews.ac.uk/Honours/May_Prize/"
+  },
+  {
+   "title": "Felix Klein Medal",
+   "href": "https://www.mathunion.org/icmi/awards/past-receipients/2005-felix-klein-award"
+  },
+  {
+   "title": "Ubiratan D'Ambrosio — biography and sources",
+   "href": "https://en.wikipedia.org/wiki/Ubiratan_D%27Ambrosio"
+  },
+  {
+   "title": "2005 Felix Klein Award citation (ICMI)",
+   "href": "https://www.mathunion.org/icmi/awards/past-receipients/2005-felix-klein-award"
+  },
+  {
+   "title": "Kenneth O. May Prize winners (ICHM)",
+   "href": "https://mathshistory.st-andrews.ac.uk/Honours/May_Prize/"
+  },
+  {
+   "title": "Photo receiving the Kenneth O. May Medal, 2001 (Wikimedia Commons, CC BY-SA 4.0, ICHM)",
+   "href": "https://commons.wikimedia.org/wiki/File:Ubiratan_d%27Ambrosio_(IHCM).jpg"
   }
  ],
  "images": [
@@ -90,5 +110,6 @@
    "thumb": "Biographies/DAmbrosio/dambrosio.jpg",
    "href": "Biographies/DAmbrosio/pictdisplay"
   }
- ]
+ ],
+ "external_links": true
 }
