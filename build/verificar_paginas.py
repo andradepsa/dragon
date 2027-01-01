@@ -77,7 +77,9 @@ def main():
         l_this = sum(1 for l in links if (l.get("title") or "").strip() == "THIS LINK")
         if b_this != l_this: achados["THIS_LINK_DESALINHADO"].append([it["id"], b_this, l_this])
         titulos_link = {(l.get("title") or "").strip() for l in links}
+        sec = ""
         for p in body:
+            if p.startswith("## "): sec = p[3:].strip(); continue
             m = re.match(r"\s*\d{4}\s*[-–]\s*\d{4}\s+(.+)$", p)
             tipo = "DATA_NOME"
             if not m:
@@ -98,7 +100,7 @@ def main():
                 if len(hit0) == 1 and hit0[0] != it["id"]:
                     achados["NUMERADA_LIGAVEL_CENTRAL_LINKA"].append([it["id"], nome, hit0[0]])
                 else:
-                    achados["NUMERADA_SEM_DESTINO"].append([it["id"], nome[:80]])
+                    achados["NUMERADA_BIBLIOGRAFIA" if sec.startswith("References") else "NUMERADA_SEM_DESTINO"].append([it["id"], nome[:80]])
                 continue
             if nome in titulos_link: continue
             tk = [w for w in re.sub(r"[^A-Za-zÀ-ÖØ-öø-ÿ' -]", "", nome).split() if len(w) > 1]
