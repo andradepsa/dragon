@@ -112,9 +112,14 @@ def alerta(path, nivel, mensagens, historico=None):
 
 def _limpar_texto(s, correcoes):
     antes = s
-    s = s.replace("�", "").replace("MacTutor", "Dragon History")
-    s = re.sub(r"mathshistory\.st-andrews\.ac\.uk/?", "", s)
-    s = re.sub(r"\bst-andrews\b", "the source archive", s)
+    s = s.replace("�", "")
+    # idem extrair_json.clean 2027-01-01: St Andrews/URL intactos, so marca em prosa
+    _parts = re.split(r"(https?://\S+|www\.\S+|\S+@\S+|\S*MacTutor\.zip)", s)
+    for _k in range(0, len(_parts), 2):
+        _parts[_k] = (_parts[_k].replace("MacTutor History of Mathematics", "Dragon History")
+                                .replace("MacTutor History", "Dragon History")
+                                .replace("MacTutor", "Dragon History"))
+    s = "".join(_parts)
     if s != antes: correcoes.append("residuo da fonte limpo")
     return s
 
@@ -204,7 +209,7 @@ def qualidade(it):
         else:
             erros.append("texto curto/vazio sem imagem/link")
     corpo = " ".join(it.get("body") or [])
-    for mau in ("MacTutor", "st-andrews", "�"):
+    for mau in ("MacTutor", "the source archive", "https:///", "http:///", "Dragon History History", "�"):
         if mau in corpo: erros.append(f"residuo {mau}")
     if sum(p.count("THIS LINK") for p in it.get("body") or []) != \
        sum(1 for l in it.get("links") or [] if l.get("title") == "THIS LINK"):

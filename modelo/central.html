@@ -3973,7 +3973,9 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const linkFirst=(h,e,u)=>{const word=/[A-Za-zÀ-ÖØ-öø-ÿ]/;
  const parts=h.split(/(<[^>]*>)/g); // so texto, nunca dentro de tag/href (link dentro de link quebrava a linha)
- for(let k=0;k<parts.length;k++){if(parts[k].startsWith('<'))continue;
+ let inA=false;
+ for(let k=0;k<parts.length;k++){if(/^<a[\s>]/.test(parts[k])){inA=true;continue}if(parts[k]==='</a>'){inA=false;continue}
+  if(inA||parts[k].startsWith('<'))continue;
   let i=parts[k].indexOf(e);
   while(i>=0){const b=i>0?parts[k][i-1]:'',a=parts[k][i+e.length]||'';
    if(!word.test(b)&&!word.test(a)){parts[k]=parts[k].slice(0,i)+`<a href="${esc(u)}">${e}</a>`+parts[k].slice(i+e.length);return parts.join('');}
@@ -3983,15 +3985,27 @@ let DATA=null,view='all';
 const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k])=>!['Summary','Born','Died'].includes(k));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false;
  const seen=new Set(),links=[];
+ const listTitles=new Set((it.body||[]).map(p=>{const m=String(p).trim().match(/^(?:\d+\.|•)\s+(.+)$/);return m?m[1].trim():''}).filter(Boolean));
  for(const l of (it.links||[])){const t=(l.title||'').replace(/\s+/g,' ').trim();
   if(t==='THIS LINK'||t==='View image')continue;
-  const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
+  const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!listTitles.has(t)&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
   if(!t||t.length<4||t.length>60||/^\d+$/.test(t)||seen.has(t)||u==='central.html#'+(it.identifier||it.id))continue;
   seen.add(t);links.push([t,u]);}
  links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
  const thisQueue=(it.links||[]).filter(l=>(l.title||'').trim()==='THIS LINK');let thisI=0;
- const linkify=txt=>{let h=esc(txt);for(const [t,u] of links){if(used.has(t))continue;const e=esc(t);
-   const r=linkFirst(h,e,u);if(r){h=r;used.add(t);}}
+ const linkify=(txt,all)=>{let h=esc(txt);for(const [t,u] of links){if(!all&&used.has(t))continue;const e=esc(t);
+   let r=linkFirst(h,e,u);while(r){h=r;used.add(t);if(!all)break;r=linkFirst(h,e,u);}}
+  // lista nomes/datas (Paulo 2027-01-01): nome sem link no item, mas com
+  // biografia unica primeiro+ultimo no indice, vira link; sem pagina ou
+  // ambiguo fica texto (nao inventar). Ex. presidentes AWM.
+  const nm=all&&(txt.trim().match(/^\d{4}\s*[-–]\s*\d{4}\s+(.+)$/)||txt.trim().match(/^\d{4}\s*[-–:]?\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$/)||txt.trim().match(/^\d+\.\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$/));
+  if(nm&&typeof INDEX!=='undefined'){const name=nm[1].trim();const tk=name.replace(/[^A-Za-zÀ-ÖØ-öø-ÿ' -]/g,'').split(/\s+/).filter(w=>w.length>1);
+   if(tk.length>=2){const key=(tk[0]+' '+tk[tk.length-1]).toLowerCase();
+    if(!window._bioKey){window._bioKey={};for(const x of INDEX){if(x.section!=='Biographies'||/-(POSTER|PICTDISPLAY|QUOTATIONS)/.test(x.id))continue;
+      const tt=(x.title||'').replace(/[^A-Za-zÀ-ÖØ-öø-ÿ' -]/g,'').split(/\s+/).filter(w=>w.length>1);
+      if(tt.length>=2){const kk=(tt[0]+' '+tt[tt.length-1]).toLowerCase();(window._bioKey[kk]=window._bioKey[kk]||[]).push(x);}}}
+    const hit=window._bioKey[key]||[];
+    if(hit.length===1&&hit[0].id!==(it.identifier||it.id)){const r=linkFirst(h,esc(name),'central.html#'+(hit[0].code||hit[0].id));if(r)h=r;}}}
   while(h.includes('THIS LINK')){const l=thisQueue[thisI++];
    h=h.replace('THIS LINK',l?`<a href="${esc(resolveThisUrl(it,l))}">this link</a>`:'this link');}
   return h;};
@@ -4005,8 +4019,11 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
   if(/^https?:\/\/\S+$/.test(p.trim())){out+=`<p class="refurl"><a href="${esc(p.trim())}" rel="noopener">${esc(p.trim())}</a></p>`;continue}
   if(inRefs&&!/^References/.test(sec)){out+='</ol>';inRefs=false}
-  out+=`<p>${linkify(p)}</p>`;}
+  out+=`<p>${linkify(p,/^\s*(•|\d{4}\b|\d+\.)\s/.test(p))}</p>`;}
  if(inRefs)out+='</ol>';
+ // pagina vazia na fonte (3: EMS minutes/Parismaps/Search): nunca branco,
+ // mostra caminho clicavel p/ secao (Paulo 2027-01-01 verificador vazias)
+ if(!out.trim())return `<p><a href="central.html?section=${encodeURIComponent(it.section)}">Browse ${esc(secName(it.section))}</a> · <a href="search.html">Search Dragon History</a> · <a href="sitemap.html">Site Map</a></p>`;
  return out}; // texto COMPLETO justificado, referencias em lista, links internos no texto
 let IDSET=new Set();
 const idOfPath=p=>'DH-'+p.replace(/\/index\.html?$/,'').replace(/\.html?$/,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
@@ -4028,13 +4045,19 @@ function linkHref(it,l){const raw=String(l.href||'').replace(/&amp;#39;/g,"'").r
   if(!IDSET.has(id))continue;
   if(id==='DH-GLOSSARY'&&frag)return 'central.html#DH-GLOSSARY-'+frag.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase();
   return 'central.html#'+id;}
+ if(/(^|\/)@Glossary$/.test(path))return 'central.html#DH-GLOSSARY'+(frag?'-'+frag.replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').toUpperCase():'');
  const hit=(typeof INDEX!=='undefined'?INDEX:[]).find(x=>x.src===path||x.src===path+'/index.html');
- return hit?'central.html#'+(hit.code||hit.id):'';}
+ if(hit)return 'central.html#'+(hit.code||hit.id);
+ // href com cauda errada (ex. /Honours/Balzan_Prize/Balzan Prize... 1994):
+ // sobe p/ pagina pai existente, sem inventar destino fora do indice.
+ let pp=path;while(pp.includes('/')){pp=pp.slice(0,pp.lastIndexOf('/'));const pid=idOfPath(pp);
+  if(IDSET.has(pid))return 'central.html#'+pid;}
+ return '';}
 function resolveThisUrl(it,l){const u=linkHref(it,l);if(u)return u;
  const path=normHrefPath(it,(l.href||'').split('#')[0]).replace(/\/+$/,'');
  return path||('central.html#'+(it._code||it.identifier||it.id));}
 const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),ls=[];
- for(const l of (it.links||[])){const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
+ for(const l of ((it.related&&it.related.length)?it.related:(it.links||[]))){const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
   let t=(l.title||'').replace(/\s+/g,' ').trim().replace(/^(History Topics|Other|Biographies):\s*/,'');
   if(!t||t.length>80||/^\d+$/.test(t)||t.startsWith('Ⓟ')||t==='THIS LINK'||t==='View image'||/View one larger|Previous changes/i.test(t))continue;
   if(seen.has(u)||u==='central.html#'+(it.identifier||it.id))continue;seen.add(u);ls.push([t,u]);}

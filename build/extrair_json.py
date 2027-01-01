@@ -21,9 +21,16 @@ def clean(s):
     s = re.sub(r"<br\s*/?>", " ", s, flags=re.I)
     s = html.unescape(re.sub(r"<[^>]+>", " ", s))
     s = re.sub(r"\s+", " ", s).strip()
-    return (s.replace("MacTutor", "Dragon History")
-             .replace("mathshistory.st-andrews.ac.uk", "")
-             .replace("St Andrews", "the source archive"))
+    # 2027-01-01 (Paulo: paginas erradas): "St Andrews" e lugar/universidade,
+    # NUNCA trocar (virava "the source archive", 3.372 ocorrencias); URL/e-mail/
+    # arquivo intactos (apagar o dominio quebrava 8.279 URLs p/ https:///).
+    # So a marca em prosa vira Dragon History, sem duplicar "History".
+    parts = re.split(r"(https?://\S+|www\.\S+|\S+@\S+|\S*MacTutor\.zip)", s)
+    for k in range(0, len(parts), 2):
+        parts[k] = (parts[k].replace("MacTutor History of Mathematics", "Dragon History")
+                            .replace("MacTutor History", "Dragon History")
+                            .replace("MacTutor", "Dragon History"))
+    return "".join(parts)
 
 def main_html(z, path):
     s = z.read(ROOT + path).decode("utf-8", "ignore")
@@ -186,8 +193,8 @@ def item(z, section, typ, path, subtitle=""):
             t = clean(_alt.group(1) or _alt.group(2)) if _alt else ""
             t = t or "View image"
         if (t and t.lower() != "show" and not href.startswith(("#", "javascript:"))
-                and (t == "THIS LINK" or href not in seen)):
-            seen.add(href); links.append({"title": t, "href": href})
+                and (t == "THIS LINK" or (href, t) not in seen)):
+            seen.add((href, t)); links.append({"title": t, "href": href})
     # foto (Paulo 2026-12-31): vigia nao extraia imagem -> pagina nova sem foto.
     # Extrai <img> do main resolvido p/ caminho do site + miniatura->grande.
     import posixpath as _pp

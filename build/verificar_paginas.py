@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Verificador robusto Dragon History (Paulo 2027-01-01): pagina vazia /
+so coisinhas tipo Topologists (categoria renderizava 1 de 151), residuo da
+troca de marca, THIS LINK desalinhado e padrao data-traco-nome, ano-unico-nome e lista numerada sem link.
+
+Uso: python3 build/verificar_paginas.py <dir-com-indice-e-dados> [--json saida]
+Saida 1 se houver CATEGORIA_POBRE ou RESIDUO (trava p/ publicar).
+Poster/quotations/pictdisplay com imagem e pagina legitima, nao vazia.
+Nome em lista data-nome sem biografia no indice NAO e erro inventavel:
+conta separado (sem_pagina); ligavel unico que nao linka e erro.
+Assinado: andradepsageral@gmail.com. Ganho R$ 0.
+"""
+import json, glob, re, sys, collections, pathlib, posixpath
+
+RESIDUOS = ("the source archive", "https:///", "http:///", "Dragon History History", "�")
+
+def id_of(p):
+    p = re.sub(r"/index\.html?$", "", p); p = re.sub(r"\.html?$", "", p)
+    return "DH-" + re.sub(r"[^A-Za-z0-9]+", "-", p).strip("-").upper()
+
+def resolve(it, href, ids, srcs):
+    """Espelha linkHref da central (incl. @Glossary e pagina-pai)."""
+    raw = href.replace("&amp;", "&").replace("&#39;", "'")
+    frag = raw.split("#")[1] if "#" in raw else ""
+    lh = raw.split("#")[0].strip()
+    if not lh: return "self"
+    if "@../" in lh: lh = "/" + lh.split("@../").pop()
+    if re.match(r"(https?://|mailto:)", lh, re.I): return "externo"
+    if re.match(r"javascript:", lh, re.I): return ""
+    base = posixpath.dirname(it.get("source_path") or "")
+    p = lh[1:] if lh.startswith("/") else posixpath.join(base, lh)
+    path = posixpath.normpath(p).strip("/")
+    if re.search(r"\.(pdf|jpe?g|png|gif|webp|svg|txt)$", path, re.I): return "arquivo"
+    for cand in (id_of(path), id_of(path) + "-HTM", id_of(path) + "-HTML", id_of(path + "/index.html")):
+        if cand in ids: return cand
+    if re.search(r"(^|/)@Glossary$", path): return "DH-GLOSSARY"
+    if path in srcs or path + "/index.html" in srcs: return srcs.get(path) or srcs[path + "/index.html"]
+    pp = path
+    while "/" in pp:
+        pp = pp.rsplit("/", 1)[0]
+        if id_of(pp) in ids: return id_of(pp)
+    return ""
+
+def main():
+    base = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "producao")
+    idx = json.load(open(base / "indice.json"))["items"]
+    ids = {x["id"] for x in idx}; srcs = {x["src"]: x["id"] for x in idx if x.get("src")}
+    items = []
+    for f in sorted(glob.glob(str(base / "dados" / "*.json"))):
+        items += json.load(open(f))["items"]
+    # biografia primeiro+ultimo unico (mesma regra da central)
+    bio = collections.defaultdict(list)
+    for x in idx:
+        if x["section"] != "Biographies" or re.search(r"-(POSTER|PICTDISPLAY|QUOTATIONS)", x["id"]): continue
+        tk = [w for w in re.sub(r"[^A-Za-zÀ-ÖØ-öø-ÿ' -]", "", x["title"] or "").split() if len(w) > 1]
+        if len(tk) >= 2: bio[(tk[0] + " " + tk[-1]).lower()].append(x["id"])
+    achados = collections.defaultdict(list)
+    for it in items:
+        body = it.get("body") or []; texto = " ".join(body)
+        words = it.get("word_count") or len(texto.split())
+        links = it.get("links") or []
+        resolvidos = [resolve(it, l.get("href") or "", ids, srcs) for l in links]
+        internos = sum(1 for r in resolvidos if r and r not in ("externo", "arquivo", "self"))
+        imagens = len(it.get("images") or [])
+        legitima = bool(re.search(r"-(POSTER|QUOTATIONS|PICTDISPLAY)", it["id"])) and imagens > 0
+        if "CATEGORY" in it["id"]:
+            if internos < 10: achados["CATEGORIA_POBRE"].append([it["id"], internos, len(links)])
+        elif words == 0 and not links and not imagens:
+            achados["VAZIA_FONTE_CENTRAL_FALLBACK"].append([it["id"], it["section"]])
+        elif not legitima and words < 20 and internos < 3 and imagens == 0:
+            achados["QUASE_VAZIA"].append([it["id"], it["section"], words, internos])
+        if not (it.get("title") or "").strip():
+            achados["SEM_TITULO"].append([it["id"], it["section"], words])
+        for r in RESIDUOS:
+            if r in texto: achados["RESIDUO"].append([it["id"], r, texto.count(r)])
+        b_this = texto.count("THIS LINK")
+        l_this = sum(1 for l in links if (l.get("title") or "").strip() == "THIS LINK")
+        if b_this != l_this: achados["THIS_LINK_DESALINHADO"].append([it["id"], b_this, l_this])
+        titulos_link = {(l.get("title") or "").strip() for l in links}
+        for p in body:
+            m = re.match(r"\s*\d{4}\s*[-–]\s*\d{4}\s+(.+)$", p)
+            tipo = "DATA_NOME"
+            if not m:
+                # Paulo 2027-01-01: so um ano na frente, depois nome sem link
+                m = re.match(r"\s*\d{4}\s*[-–:]?\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$", p)
+                tipo = "ANO_NOME"
+            if not m:
+                m = re.match(r"\s*\d+\.\s+(.+)$", p); tipo = "NUMERADA"
+            if not m: continue
+            nome = m.group(1).strip()
+            if tipo == "NUMERADA":
+                # lista numerada tem que ter link (Paulo): titulo de link no
+                # texto = com link; nome ligavel unico = central linka;
+                # resto sem destino no indice, nao inventar.
+                if any(t and t in nome for t in titulos_link): continue
+                tk0 = [w for w in re.sub(r"[^A-Za-zÀ-ÖØ-öø-ÿ' -]", "", nome).split() if len(w) > 1]
+                hit0 = bio.get((tk0[0] + " " + tk0[-1]).lower(), []) if 2 <= len(tk0) <= 5 else []
+                if len(hit0) == 1 and hit0[0] != it["id"]:
+                    achados["NUMERADA_LIGAVEL_CENTRAL_LINKA"].append([it["id"], nome, hit0[0]])
+                else:
+                    achados["NUMERADA_SEM_DESTINO"].append([it["id"], nome[:80]])
+                continue
+            if nome in titulos_link: continue
+            tk = [w for w in re.sub(r"[^A-Za-zÀ-ÖØ-öø-ÿ' -]", "", nome).split() if len(w) > 1]
+            hit = bio.get((tk[0] + " " + tk[-1]).lower(), []) if len(tk) >= 2 else []
+            if len(hit) == 1 and hit[0] != it["id"]:
+                achados[tipo + "_LIGAVEL_CENTRAL_LINKA"].append([it["id"], nome, hit[0]])
+            elif len(hit) > 1:
+                achados[tipo + "_AMBIGUO"].append([it["id"], nome, len(hit)])
+            else:
+                achados[tipo + "_SEM_PAGINA"].append([it["id"], nome])
+    resumo = {k: len(v) for k, v in sorted(achados.items())}
+    print(json.dumps({"itens": len(items), "indice": len(idx), "resumo": resumo}, ensure_ascii=False, indent=1))
+    for k in ("VAZIA_FONTE_CENTRAL_FALLBACK", "CATEGORIA_POBRE", "RESIDUO", "QUASE_VAZIA", "SEM_TITULO"):
+        if achados.get(k): print(k, achados[k][:10])
+    if "--json" in sys.argv:
+        out = sys.argv[sys.argv.index("--json") + 1]
+        pathlib.Path(out).write_text(json.dumps({"resumo": resumo, "achados": dict(achados)},
+                                                 ensure_ascii=False, indent=1), encoding="utf-8")
+        print("json", out)
+    # vazia na fonte renderiza fallback com links na central: conta, nao trava
+    trava = sum(len(achados.get(k, [])) for k in ("CATEGORIA_POBRE", "RESIDUO"))
+    print("TRAVA", "FALHOU" if trava else "OK", trava)
+    return 1 if trava else 0
+
+if __name__ == "__main__":
+    sys.exit(main())
