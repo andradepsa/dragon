@@ -118,6 +118,14 @@ def _limpar_texto(s, correcoes):
     # LINK_TITULO_GIGANTE do verificar_paginas derrubava o deploy (runs
     # 53152597759/53156446009: 9 links assim). Corpo e titulo juntos p/
     # o link continuar casando com o texto renderizado.
+    # residuo de URL sem dominio (novos poster/lived: "Find out more at:
+    # https:///Biographies/Alexits/") e marca trocada antiga: caminho
+    # interno e St Andrews restaurado; sem isto 25 aprovados entravam no
+    # chunk e a trava RESIDUO do verificar_paginas derrubava o deploy
+    # inteiro (run 53175936569, counter 21071/97.35% antes da trava).
+    s = re.sub(r"https?:///(?=[A-Za-z])", "/", s)
+    s = s.replace("University of the source archive", "University of St Andrews")
+    s = s.replace("the source archive", "St Andrews")
     s = re.sub(r"\(\s+", "(", s); s = re.sub(r"\s+\)", ")", s)
     s = re.sub(r"\s+([.,;:!?%])", r"\1", s)
     s = re.sub(r"\b(\d)\s+(st|nd|rd|th)\b", r"\1\2", s)
@@ -222,8 +230,12 @@ def qualidade(it):
         else:
             erros.append("texto curto/vazio sem imagem/link")
     corpo = " ".join(it.get("body") or [])
+    # residuo de URL quebrada barra ANTES de remover URLs legitimas:
+    # remover primeiro escondia https:/// e o aprovado derrubava o build
+    for mau in ("https:///", "http:///"):
+        if mau in corpo: erros.append(f"residuo {mau}")
     corpo = re.sub(r"https?://\S+|www\.\S+|\S+@\S+|\S*MacTutor\.zip", " ", corpo)  # URL/arquivo legitimo nao barra
-    for mau in ("MacTutor", "the source archive", "https:///", "http:///", "Dragon History History", "�"):
+    for mau in ("MacTutor", "the source archive", "Dragon History History", "�"):
         if mau in corpo: erros.append(f"residuo {mau}")
     if sum(p.count("THIS LINK") for p in it.get("body") or []) != \
        sum(1 for l in it.get("links") or [] if l.get("title") == "THIS LINK"):

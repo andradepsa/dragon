@@ -81,6 +81,7 @@ for _f in sorted(site.glob("*.html")):
             raise AssertionError((_f.name, _r.stderr[:400]))
 assert central.count("let view=") == 1 and "view='all'" not in central
 assert (site / "contador.html").exists()
+assert len(files) + 2 > 21000, f"counter arquivos {len(files)+2} <= 21000: site incompleto"  # >21000, nunca <21000 invertido
 print(json.dumps({"patched": True, "files": len(files) + 2}))
 
 # auditoria 2026-12-31: nada de MODEL, links mortos ou busca generica nos cards

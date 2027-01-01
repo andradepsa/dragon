@@ -36,6 +36,9 @@ def clean(s):
     # NUNCA trocar (virava "the source archive", 3.372 ocorrencias); URL/e-mail/
     # arquivo intactos (apagar o dominio quebrava 8.279 URLs p/ https:///).
     # So a marca em prosa vira Dragon History, sem duplicar "History".
+    s = re.sub(r"https?:///(?=[A-Za-z])", "/", s)  # URL sem dominio -> caminho interno (trava RESIDUO)
+    s = s.replace("University of the source archive", "University of St Andrews")
+    s = s.replace("the source archive", "St Andrews")
     parts = re.split(r"(https?://\S+|www\.\S+|\S+@\S+|\S*MacTutor\.zip)", s)
     for k in range(0, len(parts), 2):
         parts[k] = (parts[k].replace("MacTutor History of Mathematics", "Dragon History")

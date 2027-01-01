@@ -54,6 +54,9 @@ gerar_contador(site, {"files": n+2, "bytes": total, "pdfs_missing": pdfs,
   "pdf_bytes_missing": pdf_bytes, "items": man.get("items",22216),
   "words": man.get("words",15053327), "image_refs": man.get("image_refs",30382),
   "unique_images": man.get("unique_image_files",16464)})
+# trava counter na direcao certa: site completo tem >21.000 arquivos
+# (21071 = 97.35% com 574 PDFs fora); <21000 e erro invertido, nao trava
+assert n > 21000, f"counter arquivos {n} <= 21000: site incompleto"
 etapa(4,7,"Build site + counter",n,n+pdfs,"files")
 print(json.dumps({"files": n, "bytes": total, "pdfs_deferred": pdfs, "pdf_bytes_deferred": pdf_bytes}))
 assert (site / "index.html").exists() and (site / "central.html").exists()
