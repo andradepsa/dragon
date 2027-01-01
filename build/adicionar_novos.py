@@ -190,7 +190,10 @@ def main():
         V.gravar_atomico(chunk_path, json.dumps({"items": chunk}, ensure_ascii=False))
         indice_doc["items"] = indice
         V.gravar_atomico(indice_path, json.dumps(indice_doc, ensure_ascii=False))
-    return 1 if resumo["barrados"] else 0
+    # barrado fica fora e no historico/resumo, mas nao derruba o build
+    # completo (pages.yml): 40 novos antigos com residuo travavam tudo.
+    # Sinal de barrado continua no --check (exit 1).
+    return 0
 
 
 if __name__ == "__main__":

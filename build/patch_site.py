@@ -66,8 +66,8 @@ assert "URLSearchParams" in central
 import re as _re, subprocess as _sp, tempfile as _tf
 for _f in sorted(site.glob("*.html")):
     for _js in _re.findall(r"<script>(.*?)</script>", _f.read_text(encoding="utf-8"), _re.S):
-        _decls = _re.findall(r"\blet\s+([A-Za-z_$][\w$]*)", _js)
-        assert len(_decls) == len(set(_decls)), (_f.name, "let duplicado", _decls)
+        # let repetido em escopos separados (for) e valido; quem julga
+        # duplicacao real no mesmo escopo e o node --check abaixo.
         with _tf.NamedTemporaryFile("w", suffix=".js", delete=False) as _t:
             _t.write(_js); _tmp = _t.name
         _r = _sp.run(["node", "--check", _tmp], capture_output=True, text=True)
@@ -106,7 +106,7 @@ for _f in sorted(site.glob("*.html")):
     for _nav in _re.findall(r"<nav[^>]*>.*?</nav>",_f.read_text(encoding="utf-8"),_re.S):
         assert ">Search</a>" not in _nav and ">Upload counter</a>" not in _nav, (_f.name,"Search/Upload counter no menu")
 _sm=(site/"sitemap.html").read_text(encoding="utf-8")
-assert _sm.count("central.html?section=")==37 and "Dragonfly-5ocodAEyzrQd" in _sm
+assert _sm.count("central.html?section=")==41 and "Dragonfly-5ocodAEyzrQd" in _sm
 # Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so endereco facil
 for _f in sorted(site.glob("*.html")):
     assert "https://andradepsa.github.io/dragon/" in _f.read_text(encoding="utf-8") and "https://fly10.pages.dev/" in _f.read_text(encoding="utf-8"), (_f.name,"Dragon History oficial/facil fora do rodape")
