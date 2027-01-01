@@ -4028,6 +4028,9 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
   if(/^https?:\/\/\S+$/.test(p.trim())){out+=`<p class="refurl"><a href="${esc(p.trim())}" rel="noopener">${esc(p.trim())}</a></p>`;continue}
   if(inRefs&&!/^References/.test(sec)){out+='</ol>';inRefs=false}
+  if(/^A - B - C/.test(p.trim())){const lm={};for(const l of (it.links||[])){if(/^[A-Z]$/.test((l.title||'').trim()))lm[l.title.trim()]=linkHref(it,l);}
+   const cur=(it.source_path||'').match(/mathword\/([a-z])\//);const self=cur?cur[1].toUpperCase():'';
+   out+=`<p class="alphabet">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L=>lm[L]?`<a href="${esc(lm[L])}">${L}</a>`:(L===self?`<strong>${L}</strong>`:L)).join(' - ')}</p>`;continue}
   if(p.includes(' | ')){const cells=p.split(' | ');out+=`<div class="tablewrap"><table><tr>${cells.map(c=>`<td>${linkify(c,true)}</td>`).join('')}</tr></table></div>`;continue}
   out+=`<p>${linkify(p,/^\s*(•|\d{4}\b|\d+\.)\s/.test(p))}</p>`;}
  if(inRefs)out+='</ol>';

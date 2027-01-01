@@ -22,6 +22,7 @@ def clean(s):
     s = html.unescape(re.sub(r"<[^>]+>", " ", s))
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"([a-z0-9])\.([A-Z])", r"\1. \2", s)  # frase colada 1923.The
+    s = s.replace(chr(92)+chr(39), chr(39)).replace(chr(92)+chr(34), chr(34))
     # 2027-01-01 (Paulo: paginas erradas): "St Andrews" e lugar/universidade,
     # NUNCA trocar (virava "the source archive", 3.372 ocorrencias); URL/e-mail/
     # arquivo intactos (apagar o dominio quebrava 8.279 URLs p/ https:///).
