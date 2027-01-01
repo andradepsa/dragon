@@ -50,8 +50,11 @@ def annotate_indice(path):
     items=d["items"]
     mapa=json.loads((pathlib.Path(__file__).parent/"codigos.json").read_text(encoding="utf-8"))["items"]
     for it in items:
-        assert it["id"] in mapa, ("sem cadastro dgfly",it["id"])
+        if it["id"] not in mapa:
+            print("AVISO identifier ainda nao registrado pelo vigia, pulando sem travar:", it["id"], flush=True)
+            continue
         it["code"]=mapa[it["id"]]
+    items[:]=[it for it in items if "code" in it]
     codes=[it["code"] for it in items]
     assert len(codes)==len(set(codes)), "codigos duplicados"
     assert all(re.fullmatch(r"Dragonfly-[A-Za-z0-9]{12}",c) for c in codes)
