@@ -47,6 +47,8 @@ jobs:
           # exit 1 = houve barrado/colisao (nao entra, fica no historico)
           # novos/<id>.json + build/codigos.json commitados abaixo; passo final
           # dispara quick patch (patch_site consome novos/) = publica sozinho
+      - name: Foto das paginas novas (baixa arquivo p/ novos-img)
+        run: python3 build/baixar_fotos_novos.py || true
       - name: Guardar aprovados/historico (artefato, nada some)
         uses: actions/upload-artifact@v4
         with:
@@ -62,9 +64,9 @@ jobs:
         run: |
           git config user.name "Dragon History Vigia"
           git config user.email "andradepsageral@gmail.com"
-          for f in vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos build/codigos.json; do [ -e "$f" ] && git add "$f" || true; done
+          for f in vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos novos-img build/codigos.json; do [ -e "$f" ] && git add "$f" || true; done
           if git diff --cached --quiet; then echo "sem mudanca"; exit 0; fi
-          NOVOS=$(git diff --cached --name-only -- novos build/codigos.json | wc -l)
+          NOVOS=$(git diff --cached --name-only -- novos novos-img build/codigos.json | wc -l)
           git commit -m "Vigia MacTutor: status/historico/cadastro novos [skip ci]"
           git push
           echo "novos_alterados=$NOVOS" >> "$GITHUB_OUTPUT"
