@@ -98,6 +98,8 @@ assert _cur.count("DH-CURVES-DEFINITIONS\"")==1 and "63 named curves" in _cur
 assert "<b>41</b><span>Sections</span>" in (site/"index.html").read_text(encoding="utf-8")
 assert 'class="card" href="central.html#' in central and "hub sem derivado/applet/letra vazia" in central
 assert "applet/navegacao nao e Related" in central
+assert "titulo vazio: legivel do id" in central  # hubs 50: 142 titulos vazios sem codigo cru
+assert (site/"cadastro.html").read_text(encoding="utf-8").count("<option>")>=41 if (site/"cadastro.html").exists() else True
 assert "linkHref" in central and "IDSET" in central and 'id="more"' in central
 # autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno
 assert "function isolate(on)" in central and "isolate(true)" in central and 'id="sectitle"' in central

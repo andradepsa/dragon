@@ -4104,7 +4104,8 @@ const MONTHS=['January','February','March','April','May','June','July','August',
 const ord=n=>n+((n%10===1&&n!==11)?'st':(n%10===2&&n!==12)?'nd':(n%10===3&&n!==13)?'rd':'th');
 const ofdMatch=it=>String(it.id||'').match(/DH-OFTHEDAY-OFTHEDAY-(\d\d)-(\d\d)$/);
 const secName=s=>s==='OfTheDay'?'Mathematicians of the Day':s;
-const displayTitle=it=>{if(it.section!=='OfTheDay')return it.title||it.id;const m=ofdMatch(it);
+const idTitle=it=>{let x=String(it.id||'').replace(/^DH-/,'');const sec=String(it.section||'').toUpperCase();if(x.startsWith(sec+'-'))x=x.slice(sec.length+1);return x.split('-').map(w=>/^\d+$/.test(w)||w.length<=4?w.toLowerCase().replace(/^./,c=>c.toUpperCase()):w.toLowerCase().replace(/^./,c=>c.toUpperCase())).join(' ')||it.id}; // titulo vazio: legivel do id, nao codigo cru (hubs 50)
+const displayTitle=it=>{if(it.section!=='OfTheDay')return (it.title&&it.title.trim())?it.title:idTitle(it);const m=ofdMatch(it);
  return m?ord(+m[2])+' '+MONTHS[+m[1]-1]:(it.id==='DH-OFTHEDAY-TODAY'?'Today':'Mathematicians of the Day');};
 const ofdId=(mo,da)=>'DH-OFTHEDAY-OFTHEDAY-'+String(mo).padStart(2,'0')+'-'+String(da).padStart(2,'0');
 const ofdNav=it=>{const m=ofdMatch(it);if(!m)return '';
