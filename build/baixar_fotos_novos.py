@@ -15,7 +15,19 @@ def main():
     for f in sorted((ROOT/"novos").glob("*.json")):
         if f.name=="modelo.json": continue
         d=json.loads(f.read_text(encoding="utf-8")); src=d.get("source_path") or ""
-        if d.get("images") or not src.endswith("index.html"): continue
+        if not src.endswith("index.html"): continue
+        # Amostra 2026-12-31: JSON novo ja vem com images, mas arquivo nao
+        # baixado (Diagrams/EMS 404). Baixar faltantes mesmo com images.
+        if d.get("images"):
+            baixou=False
+            for rel in d["images"]:
+                dst=ROOT/"novos-img"/rel
+                if dst.exists(): continue
+                try:
+                    dst.parent.mkdir(parents=True,exist_ok=True); dst.write_bytes(fetch(BASE+rel)); baixou=True; print(f.name,rel)
+                except Exception as e: print(rel,"erro",repr(e)[:120])
+            if baixou: feitos+=1
+            continue
         try:
             html=fetch(BASE+src[:-len("index.html")]).decode("utf-8","ignore")
             class Z:
