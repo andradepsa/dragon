@@ -1,0 +1,43 @@
+{
+ "id": "DH-OBITUARIES-SPANIER-UC",
+ "identifier": "DH-OBITUARIES-SPANIER-UC",
+ "section": "Obituaries",
+ "type": "obituary",
+ "title": "Edwin H Spanier",
+ "subtitle": "Edwin H. Spanier died of cancer in Scottsdale, Arizona, on October 11, 1996. Born in Washington, D.C., on August 8, 1921, he was graduated from the University o…",
+ "meta": {},
+ "body": [
+  "## University of California obituary",
+  "Obituaries Index",
+  "Edwin H. Spanier died of cancer in Scottsdale, Arizona, on October 11, 1996. Born in Washington, D.C., on August 8, 1921, he was graduated from the University of Minnesota in 1941 and then spent three years as a mathematician in the U.S. Army Signal Corps. He received the doctorate in mathematics in 1947 from the University of Michigan under the direction of Norman Steenrod. After a postdoctoral fellowship at the Institute for Advanced Study in Princeton, New Jersey, he joined the faculty of the University of Chicago in 1948. He was a Guggenheim fellow in Paris in 1952-53, a member of the institute for Advanced Study in 1958-59, and a Miller Research Fellow at Berkeley in 1961-62. His visiting appointments include positions in Argentina, Brazil, Canada, France, Germany, Italy, Spain and Switzerland; and at UCSD and UCLA.",
+  "Spanier was appointed Professor of Mathematics at Berkeley in 1959, at the beginning of a period of rapid expansion of the mathematics department. An internationally recognized authority in the swiftly developing field of topology, he attracted first-class mathematicians as visitors and new faculty members. He played a major role in organizing new programs in geometry and topology, subjects in which Berkeley soon achieved preeminence. He served several times as vice chair and acting chair of the department, and directed 14 doctoral dissertations at Berkeley in addition to three at Chicago; in 1991 he became Professor Emeritus.",
+  "From his doctoral dissertation through the mid-1960s, and again in the last 15 years of his life, Spanier's research was concentrated in algebraic topology, in which geometrical objects are analyzed by means of computations in associated algebraic systems. This subject, founded a century ago by Henri Poincare to aid in the qualitative analysis of differential equations, was little known to most mathematicians when Spanier started his career. His dissertation supervisor, Norman Steenrod, together with Samuel Eilenberg, had just set out simple and powerful axioms for the main tool, homology theory; this cleared up much of the confusion endemic in a subject that combines geometry, algebra, and analysis. Spanier was at the forefront of the explosive development of algebraic topology during the next decade. The importance of his work was quickly recognized; in 1950 he gave an invited address to the quadrennial International Congress of Mathematicians in Harvard. Spanier's interest in topology continued throughout his career. His first paper in 1948 and one of his last, published in 1992, dealt with the Eilenberg-Steenrod axioms.",
+  "Spanier's first major contribution in topology was the theory of cohomotopy groups, which gave an algebraic classification of maps of polyhedra into spheres. Together with S.-S. Chern (now Professor, Emeritus at Berkeley), he pioneered the analysis of the homology groups of fibre spaces. In a series of papers with the English topologist J. H. C. Whitehead, Spanier developed the new algebraic tool of duality in homotopy theory. In 1966 his long awaited book, Algebraic Topology, was published; the first comprehensive modern treatment of the subject, it is still a fundamental source.",
+  "In all, Spanier published more than 40 papers in algebraic topology, contributing to most of the major research areas in the field, including cohomology operations, obstruction theory, homotopy theory, imbeddability of polyhedra in Euclidean spaces, and topology of function spaces. Many of his results are now standard tools in all fields that utilize global geometrical reasoning. These include not only various subjects in pure mathematics, but also diverse areas in applied mathematics, including computer science, mathematical physics, economic models, and game theory. Interestingly, one of Spanier's theories, now called Alexander-Spanier homology, is currently being applied to analyze differential equations--a return to Poincare's original use of algebraic topology.",
+  "In 1961 Spanier began a fruitful collaboration with Seymour Ginsburg of the University of Southern California, resulting in more than a score of papers on the structure of formal languages. This subject is of importance in several mathematical disciplines, including theoretical computer science and foundations of mathematics. Recently it has been applied in dynamicalsystems theory. Their work was driven by an operational perspective on formal languages: What formal operations on these objects are reasonable and what are their effects? This view led them to abstract and study families of languages closed under specific operations. They also investigated abstract families of languages from this viewpoint and obtained a number of impressive results. In another approach, they investigated families of languages generated from a single grammar, machine, or structure using simple substitution operations.",
+  "The importance of their work can be seen from the review of a 1983 article by Spanier, S. Ginsburg, and J. Goldstine, \"On the equality of grammatical families,\" which states: \"This paper presents a major and difficult decidability result in grammar-form theory. It is proved that, given two arbitrary context-free grammar forms, it is decidable whether or not the family of one is contained in the other. This leads immediately to the decidability of the equality of two context-free grammar forms.\" This result is based on an earlier paper, \"A prime decomposition theorem for grammatical families,\" in which the same authors obtained a prime decomposition for formal-language families, closely analogous in form to the decomposition of whole numbers into prime factors.",
+  "Spanier's publications are, and his lectures were, characterized by unusual lucidity and precision, and an even rarer quality of naturalness and simplicity No matter how complex the subject, at the end the reader feels the theorems are the right ones, the hypotheses natural, and the methods as simple as possible.",
+  "Ed Spanier will be remembered as a gifted researcher, an inspiring teacher, an able administrator; and as a modest, friendly, wise and helpful colleague. He is survived by three children, eight grandchildren, his wife Marianne, his brother Jerome, and his sister Leila Rutstein.",
+  "Shiing-Shen Chern",
+  "David Gale",
+  "Morris Hirsch",
+  "This University of California obituary is available at THIS LINK"
+ ],
+ "full_text": true,
+ "word_count": 972,
+ "links": [
+  {
+   "title": "Obituaries Index",
+   "href": "../"
+  },
+  {
+   "title": "THIS LINK",
+   "href": "https://wayback.archive-it.org/24027/20250227091453/https:/oac.cdlib.org/view?docId=hb7t1nb4v2;NAAN=13030&doc.view=frames&chunk.id=div00060&toc.depth=1&toc.id=&brand=oac4"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Obituaries/Spanier_UC/index.html",
+ "categories": [],
+ "code": "Dragonfly-WPp57dY6EIPo"
+}

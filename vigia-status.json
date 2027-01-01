@@ -1,8 +1,8 @@
 {
- "quando": "2027-01-01T01:14:51.427022+00:00",
+ "quando": "2027-01-01T01:57:13.673963+00:00",
  "vigia_mactutor": "ok",
  "ok": true,
- "itens": 22568,
+ "itens": 22664,
  "secoes": {
   "Astronomy": 10,
   "BEA": 1,
@@ -31,9 +31,9 @@
   "Map": 1,
   "Miller": 580,
   "Miscellaneous": 368,
-  "Obituaries": 504,
+  "Obituaries": 599,
   "OfTheDay": 368,
-  "OtherIndexes": 5,
+  "OtherIndexes": 6,
   "Parismaps": 103,
   "Posters": 1,
   "Projects": 111,

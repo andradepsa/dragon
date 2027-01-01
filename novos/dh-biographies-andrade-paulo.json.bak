@@ -1,0 +1,296 @@
+{
+ "body": [
+  "## Quick Info",
+  "Paulo Sérgio de Andrade is a Brazilian educator, mathematician and author. Passionate about mathematics since childhood, he has dedicated his career to making the subject more accessible, more practical and more enjoyable — for students, for teachers and for curious readers of all ages. He is the creator of Matemático 10, an online mathematics education project; of Dragonfly, an open journal project covering fourteen disciplines, in which every paper carries its own permanent identifier; and of Dragon History, the history of mathematics site of which this page is a part.",
+  "## Education",
+  "He graduated in Mathematics (Licenciatura em Matemática) in 2010, at the Faculdades Integradas de Ciências Humanas, Saúde e Educação de Guarulhos (FIG), in Guarulhos, São Paulo. He later completed four lato sensu specialisations: Higher Education Teaching and Active Learning Methodologies (Descomplica, 2021); Education 4.0: the Student as Protagonist (Descomplica, 2021); Mathematics, Its Technologies and the World of Work (Federal University of Piauí, UFPI, 2024); and Curriculum and Teaching Practice in the Early Years of Elementary School (UFPI, 2025).",
+  "Beyond his degree and specialisations, his published record lists 73 completed courses and certificates at 19 institutions, covering mathematics and education, continuing teacher training, technology, data science and scientific congresses. They include data science and Python courses at Alura, and training at AVAMEC (Brazilian Ministry of Education), Cisco, EFAPE, Fundação Bradesco, Fundação Getúlio Vargas, the Federal Institute of Rio Grande do Sul, IPED, Learncafe, PUCRS, Sebrae, SENAI, the State University of Maranhão, the Federal University of Ceará and the University of São Paulo (scientific writing). At the Brazilian Interdisciplinary Congress of Science and Technology (COBICIT), he took part, presented work and received a best-work certificate. The complete list, institution by institution, is published on his education page at Matemático 10.",
+  "## Teaching and Matemático 10",
+  "Matemático 10 (matematico10.com.br) is his base for teaching mathematics online, bringing everything together in one place. Its free Study Centre (Central de Estudos) offers guided trails in thirteen disciplines — mathematics, Portuguese, English, chemistry, physics, history, geography, biology, philosophy, sociology, literature, general knowledge and computing. Each trail has an explanation, a worked example and practice with commented answers, all free and without an account. A free ENEM guide covers the fifteen mathematics themes that matter most in Brazil's national examination, with worked examples and commented mini-tests.",
+  "For students who want structured training, Rota 10 — Treino ENEM is his subscription programme of ENEM-style mathematics training, with commented answers, a weekly plan and mock examinations. He also teaches on Udemy, where his courses include O Mundo da Matemática (The World of Mathematics), Mathematics for Artificial Intelligence and History of Mathematics, with certificates. Chat K10, his browser chat for messages, voice and video with nothing to install, and the official Matemático 10 shop, with mathematics designs such as pi and phi, the golden ratio and the Möbius strip, complete the project. The idea behind it all is simple and demanding at the same time: mathematics teaching that is clear, direct and within reach of every student, with material organised so that the student always knows what to study next.",
+  "## Books",
+  "He is the author of books in Portuguese and in English. Mathematics, infinity and the structure of the universe are their recurring themes, presented for readers who want to think deeply without needing to be specialists first. Código Matemático is a collection of essays challenging the traditional way of teaching and learning mathematics, joining rigour, intuition, creativity and classroom experience. O Eterno Aprendiz (The Eternal Learner) asks at what moment a person stops learning, treating life as an infinite classroom. His books also include:",
+  "Riddles at the Hotel of Infinity",
+  "The Hidden Mathematics of the Universe",
+  "The Prime Observatory",
+  "The City of Bridges",
+  "## Dragonfly",
+  "Dragonfly is his open publishing project: journals in fourteen disciplines, from mathematics and physics to history, philosophy and games. Every paper receives a permanent Dragonfly identifier — the word Dragonfly followed by twelve characters — resolvable through the identifier search page. Any reader can therefore find the exact paper again from its code alone, without depending on a search engine or on a link that may change: like a DOI, without bureaucracy. Papers are published with their text, their LaTeX source and a PDF, so that the work can be read, checked and reused.",
+  "## Dragon History",
+  "Dragon History applies the same idea to the history of mathematics. Every biography and historical topic on this site carries its own identifier at the top of the page, together with a downloadable PDF of the page. The whole collection is kept up to date automatically: a new page enters the site simply by adding its JSON file, which the site recognises on its own, without republishing the entire site. This page itself entered Dragon History in exactly that way, as the test of the method.",
+  "## Research identity",
+  "His research identity is registered with ORCID 0009-0007-6299-2008, and his curriculum is recorded in the Brazilian Lattes platform of the CNPq (ID 7286865766488458). His public profiles include LinkedIn, Gravatar and the Internet Archive. He is a Christian, and he sees his work in education and publishing as a service: knowledge organised, identified and open, so that it can be found, checked and shared by anyone, anywhere."
+ ],
+ "categories": [],
+ "full_text": true,
+ "id": "DH-BIOGRAPHIES-ANDRADE-PAULO",
+ "identifier": "DH-BIOGRAPHIES-ANDRADE-PAULO",
+ "image_links": [],
+ "images": [
+  "Biographies/Andrade_Paulo/andrade_paulo.jpg"
+ ],
+ "links": [
+  {
+   "title": "Matemático 10",
+   "href": "https://www.matematico10.com.br/"
+  },
+  {
+   "title": "Education — all courses and certificates",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Matemático 10 — start here",
+   "href": "https://www.matematico10.com.br/entrar.html"
+  },
+  {
+   "title": "Free Study Centre (Central de Estudos)",
+   "href": "https://www.matematico10.com.br/projetos/B/"
+  },
+  {
+   "title": "ENEM mathematics guide",
+   "href": "https://www.matematico10.com.br/projetos/enem/"
+  },
+  {
+   "title": "Rota 10 — Treino ENEM",
+   "href": "https://go.hotmart.com/P108938350Y"
+  },
+  {
+   "title": "Chat K10",
+   "href": "https://andradepsa.github.io/chat/"
+  },
+  {
+   "title": "Udemy courses",
+   "href": "https://www.udemy.com/user/paulo-sergio-de-andrade-7/"
+  },
+  {
+   "title": "Código Matemático (Amazon)",
+   "href": "https://www.amazon.com.br/dp/B0CXYSW5TK"
+  },
+  {
+   "title": "O Eterno Aprendiz (Amazon)",
+   "href": "https://www.amazon.com/dp/B0H4C93BKV"
+  },
+  {
+   "title": "Official shop (Reserva)",
+   "href": "https://reserva.ink/545227"
+  },
+  {
+   "title": "Dragonfly journals",
+   "href": "https://andradepsa.github.io/fly/"
+  },
+  {
+   "title": "Dragon History",
+   "href": "https://andradepsa.github.io/dragon/"
+  },
+  {
+   "title": "Identifier search (dgfly)",
+   "href": "https://dgfly.pages.dev/"
+  },
+  {
+   "title": "ORCID 0009-0007-6299-2008",
+   "href": "https://orcid.org/0009-0007-6299-2008"
+  },
+  {
+   "title": "Lattes curriculum (CNPq)",
+   "href": "https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458"
+  },
+  {
+   "title": "LinkedIn",
+   "href": "https://www.linkedin.com/in/geral10"
+  },
+  {
+   "title": "Gravatar",
+   "href": "https://gravatar.com/pinkdelightfullya391b55904"
+  },
+  {
+   "title": "Internet Archive",
+   "href": "https://archive.org/details/@andradepsa"
+  },
+  {
+   "title": "itch.io page",
+   "href": "https://paulo-sergio-de-andrade.itch.io"
+  },
+  {
+   "title": "Dragonfly",
+   "href": "https://andradepsa.github.io/fly/"
+  },
+  {
+   "title": "Licenciatura em Matemática",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Faculdades Integradas de Ciências Humanas",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Higher Education Teaching",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Education 4.0: the Student as Protagonist",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Mathematics, Its Technologies and the World of Work",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Curriculum and Teaching Practice in the Early Years",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "73 completed courses and certificates",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Alura",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "AVAMEC",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Cisco",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "EFAPE",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Fundação Bradesco",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Fundação Getúlio Vargas",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Federal Institute of Rio Grande do Sul",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "IPED",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Learncafe",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "PUCRS",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Sebrae",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "SENAI",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "State University of Maranhão",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "Federal University of Ceará",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "University of São Paulo",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "COBICIT",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "education page at Matemático 10",
+   "href": "https://www.matematico10.com.br/formacao"
+  },
+  {
+   "title": "matematico10.com.br",
+   "href": "https://www.matematico10.com.br/"
+  },
+  {
+   "title": "Study Centre (Central de Estudos)",
+   "href": "https://www.matematico10.com.br/projetos/B/"
+  },
+  {
+   "title": "ENEM guide",
+   "href": "https://www.matematico10.com.br/projetos/enem/"
+  },
+  {
+   "title": "Udemy",
+   "href": "https://www.udemy.com/user/paulo-sergio-de-andrade-7/"
+  },
+  {
+   "title": "O Mundo da Matemática",
+   "href": "https://www.udemy.com/user/paulo-sergio-de-andrade-7/"
+  },
+  {
+   "title": "Mathematics for Artificial Intelligence",
+   "href": "https://www.udemy.com/user/paulo-sergio-de-andrade-7/"
+  },
+  {
+   "title": "History of Mathematics",
+   "href": "https://www.udemy.com/user/paulo-sergio-de-andrade-7/"
+  },
+  {
+   "title": "official Matemático 10 shop",
+   "href": "https://reserva.ink/545227"
+  },
+  {
+   "title": "Código Matemático",
+   "href": "https://www.amazon.com.br/dp/B0CXYSW5TK"
+  },
+  {
+   "title": "O Eterno Aprendiz",
+   "href": "https://www.amazon.com/dp/B0H4C93BKV"
+  },
+  {
+   "title": "Riddles at the Hotel of Infinity",
+   "href": "https://www.matematico10.com.br/entrar.html"
+  },
+  {
+   "title": "The Hidden Mathematics of the Universe",
+   "href": "https://www.matematico10.com.br/entrar.html"
+  },
+  {
+   "title": "The Prime Observatory",
+   "href": "https://www.matematico10.com.br/entrar.html"
+  },
+  {
+   "title": "The City of Bridges",
+   "href": "https://www.matematico10.com.br/entrar.html"
+  },
+  {
+   "title": "Dragonfly identifier",
+   "href": "https://dgfly.pages.dev/"
+  },
+  {
+   "title": "identifier search page",
+   "href": "https://dgfly.pages.dev/"
+  },
+  {
+   "title": "this site",
+   "href": "https://andradepsa.github.io/dragon/"
+  },
+  {
+   "title": "Lattes platform of the CNPq",
+   "href": "https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458"
+  }
+ ],
+ "meta": {
+  "Summary": "Brazilian educator, mathematician and author; creator of Matemático 10, Dragonfly and Dragon History. Mathematics degree (2010) and four specialisations; 73 courses and certificates at 19 institutions."
+ },
+ "section": "Biographies",
+ "source_path": "Biographies/Andrade_Paulo/index.html",
+ "subtitle": "Paulo Sérgio de Andrade is a Brazilian educator, mathematician and author, creator of Matemático 10, the Dragonfly journals and Dragon History.",
+ "title": "Paulo Sérgio de Andrade",
+ "type": "biography",
+ "word_count": 854,
+ "external_links": true
+}
