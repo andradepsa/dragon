@@ -103,6 +103,10 @@ def main():
         for l in links:
             _t = (l.get("title") or "").strip()
             if _t and _t[0].islower() and " " in _t: achados["TITULO_LINK_FRAGMENTO"].append([it["id"], _t])
+        for _p in body:
+            if re.match(r"\s*A - B - C", _p):
+                _letras = { (l.get("title") or "").strip() for l in links if re.match(r"^[A-Z]$", (l.get("title") or "").strip()) }
+                achados["ALFABETO_AZ"].append([it["id"], len(_letras), "".join(sorted(set("ABCDEFGHIJKLMNOPQRSTUVWXYZ") - _letras))])
         titulos_link = {(l.get("title") or "").strip() for l in links}
         sec = ""
         for p in body:
