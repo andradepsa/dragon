@@ -4019,7 +4019,11 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   while(h.includes('THIS LINK')){const l=thisQueue[thisI++];
    h=h.replace('THIS LINK',l?`<a href="${esc(resolveThisUrl(it,l))}">this link</a>`:'this link');}
   return imgMark(h,it);};
- const paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
+ const paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}
+  // cauda de navegacao da secao (Paulo 2027-01-01 Countries: cada pais
+  // repetia os 97 paises no corpo): titulo == secao, item nao e o indice
+  if(p.startsWith('## ')&&p.slice(3).trim()===it.section&&(it.identifier||it.id)!=='DH-'+it.section.toUpperCase()){skip=true;return false}
+  if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
  let sec='',out='',inRefs=false,tableRows=[];const flushTable=()=>{if(!tableRows.length)return;const w=Math.max(...tableRows.map(r=>r.length));out+='<div class="tablewrap"><table>'+tableRows.map((r,i)=>'<tr>'+Array.from({length:w},(_,j)=>`<${i?'td':'th'}>${linkify(r[j]||'',true)}</${i?'td':'th'}>`).join('')+'</tr>').join('')+'</table></div>';tableRows=[]};
  for(const p of paras){
   if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} (<a href="#" data-jump="top">Back to top</a>)</h3>`:`<h3>${esc(sec)}</h3>`;continue}
@@ -4075,7 +4079,9 @@ const linksHtml=it=>{if(it.section==='OfTheDay')return '';const seen=new Set(),l
  for(const l of ((it.related&&it.related.length)?it.related:(it.links||[]))){const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
   let t=(l.title||'').replace(/\s+/g,' ').trim().replace(/^(History Topics|Other|Biographies):\s*/,'');
   if(!t||t.length>80||/^\d+$/.test(t)||t.startsWith('Ⓟ')||t==='THIS LINK'||t==='View image'||/View one larger|Previous changes/i.test(t))continue;
-  if(seen.has(u)||u==='central.html#'+(it.identifier||it.id))continue;seen.add(u);ls.push([t,u]);}
+  if(seen.has(u)||u==='central.html#'+(it.identifier||it.id))continue;
+  if(it.section==='Countries'&&u.startsWith('central.html#DH-COUNTRIES'))continue; // Related sem repetir a navegacao de paises
+  seen.add(u);ls.push([t,u]);}
  return ls.length?`<div class="related"><h3>Related</h3><ul>${ls.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></div>`:''};
 const imgBig=it=>{const m={};for(const p of (it.image_links||[]))if(p.thumb&&p.href)m[p.thumb]=p.href;return m;};
 const imgTag=(it,s,cls)=>{const big=imgBig(it)[s];const img=`<img${cls?` class="${cls}"`:''} src="${esc(s)}" alt="${esc(displayTitle(it))}" loading="lazy">`;

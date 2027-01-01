@@ -87,7 +87,11 @@ function show(){
    const rank=sc*100000+(deriv?0:50000)+(it.words||0);
    if(!seen.has(key)||rank>seen.get(key).rank)seen.set(key,{it,rank});}
   items=[...seen.values()].sort((a,b)=>b.rank-a.rank).map(x=>x.it);}
- else items=INDEX.filter(it=>it.section===(view||'Biographies'));
+ else{items=INDEX.filter(it=>it.section===(view||'Biographies'));
+  // lista da secao (Paulo 2027-01-01 Countries): ordenada e sem o cartao
+  // da propria pagina-indice da secao (Countries dentro de Countries)
+  if(items.length>1)items=items.filter(it=>it.id!=='DH-'+(view||'Biographies').toUpperCase());
+  items.sort((a,b)=>a.id.localeCompare(b.id));}
  if(!q&&letter)items=items.filter(it=>it.id.replace(/^DH-[A-Z]+-/,'').startsWith(letter));
  const total=items.length;const lim=letter?10000:limShow;items=items.slice(0,lim);
  app.innerHTML=`<p>${total.toLocaleString()} pages${total>lim?' (showing first '+lim+' — search to narrow)':''}</p>`+
@@ -128,6 +132,7 @@ assert "split(/(<[^>]*>)/g)" in s, "linkify so no texto, nunca dentro de href"
 assert "katex.min.css" in s and s.count("renderMath(d)")>=2, "formula KaTeX item+categoria"
 assert "flushTable" in s and "letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'" in s, "tabela agrupada + glossario A-Z"
 assert "category-|OtherIndexes" in s and "const acro=" in s, "categoria sem navegacao + busca sem falso/duplicado"
+assert "cauda de navegacao da secao" in s and "Related sem repetir" in s and "sem o cartao" in s, "Countries limpo (Paulo 2027-01-01)"
 assert "categoria E item real" in s and "_bioKey" in s, "categoria real + nome lista (Paulo 2027-01-01)"
 assert s.count("it.external_links")==2, "link externo inline/relacionados (Paulo 2026-12-31)"
 assert 'id="sectitle"' in s and "Search Dragon History" in s

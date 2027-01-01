@@ -102,6 +102,12 @@ def main():
         b_this = texto.count("THIS LINK")
         l_this = sum(1 for l in links if (l.get("title") or "").strip() == "THIS LINK")
         if b_this != l_this: achados["THIS_LINK_DESALINHADO"].append([it["id"], b_this, l_this])
+        # Euler 2027-01-01: <a> dentro de data-popup virava titulo gigante
+        # (Map/Quotations/Poster sem link); extrator DOM, trava aqui.
+        for l in links:
+            _lt = (l.get("title") or "").strip()
+            if len(_lt) > 80 or re.search(r"\(\s|\s\)|\b\d\s+(?:st|nd|rd|th)\b", _lt):
+                achados["LINK_TITULO_GIGANTE"].append([it["id"], len(_lt), _lt[:80]])
         # outros padroes lista (Paulo: procurar nao vistos) - inventario, sem trava
         for _k, _rx in (("PADRAO_BULLET_CURTO", r"^•\s+[^.,;]{3,70}$"),
                         ("PADRAO_ROTULO_DOIS_PONTOS", r"^[A-Z][A-Za-z ]{2,30}:\s+[^.,;]{3,60}$"),
@@ -183,7 +189,11 @@ def main():
         _cs=_central.read_text(encoding="utf-8",errors="ignore")
         if 'href="#jump-' in _cs or "data-jump" not in _cs:
             achados["JUMP_HASH_PAGINA_VAZIA"].append([str(_central)])
-    trava = sum(len(achados.get(k, [])) for k in ("CATEGORIA_POBRE","RESIDUO","META_FORMULA_DUPLICADA","APOSTROFO_QUEBRADO","TABELA_CELULAS_DESALINHADAS","JUMP_SEM_DESTINO","JUMP_HASH_PAGINA_VAZIA"))
+        # Countries (Paulo 2027-01-01): cauda de navegacao da secao no corpo
+        # e Related repetindo paises nao podem voltar a renderizar
+        if "cauda de navegacao da secao" not in _cs or "Related sem repetir" not in _cs:
+            achados["NAVEGACAO_SECAO_RENDERIZADA"].append([str(_central)])
+    trava = sum(len(achados.get(k, [])) for k in ("CATEGORIA_POBRE","RESIDUO","META_FORMULA_DUPLICADA","APOSTROFO_QUEBRADO","TABELA_CELULAS_DESALINHADAS","JUMP_SEM_DESTINO","JUMP_HASH_PAGINA_VAZIA","LINK_TITULO_GIGANTE","NAVEGACAO_SECAO_RENDERIZADA"))
     print("TRAVA", "FALHOU" if trava else "OK", trava)
     return 1 if trava else 0
 
