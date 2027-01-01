@@ -1,0 +1,103 @@
+{
+ "id": "DH-OTHERINDEXES-OTHER",
+ "identifier": "DH-OTHERINDEXES-OTHER",
+ "section": "OtherIndexes",
+ "type": "generic",
+ "title": "Dragon History",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "Other Indexes",
+  "• About Us",
+  "• Recent Changes",
+  "• Chronology",
+  "• Quotations",
+  "• Mathematical Education",
+  "• International Congresses of Mathematicians",
+  "• Edinburgh Mathematical Society",
+  "• Heinz Klaus Strick's Histories",
+  "• Mathematicians by Country",
+  "• Anniversaries"
+ ],
+ "full_text": true,
+ "word_count": 35,
+ "links": [
+  {
+   "title": "Dragon History",
+   "href": "../../"
+  },
+  {
+   "title": "Biographies",
+   "href": "../../Biographies/"
+  },
+  {
+   "title": "History Topics",
+   "href": "../../HistTopics/"
+  },
+  {
+   "title": "Map",
+   "href": "../../Map/"
+  },
+  {
+   "title": "Curves",
+   "href": "../../Curves/"
+  },
+  {
+   "title": "Search",
+   "href": "../../Search/"
+  },
+  {
+   "title": "About Us",
+   "href": "../../Miscellaneous/about_us/"
+  },
+  {
+   "title": "Recent Changes",
+   "href": "../../Miscellaneous/recent_changes/"
+  },
+  {
+   "title": "Chronology",
+   "href": "../../Chronology/index/"
+  },
+  {
+   "title": "Quotations",
+   "href": "../../OtherIndexes/societies/"
+  },
+  {
+   "title": "Mathematical Education",
+   "href": "../../Education/"
+  },
+  {
+   "title": "International Congresses of Mathematicians",
+   "href": "../../ICM/"
+  },
+  {
+   "title": "Edinburgh Mathematical Society",
+   "href": "../../EMS/index/"
+  },
+  {
+   "title": "Heinz Klaus Strick's Histories",
+   "href": "../../Strick/"
+  },
+  {
+   "title": "Mathematicians by Country",
+   "href": "../../Countries/"
+  },
+  {
+   "title": "Anniversaries",
+   "href": "../../OfTheDay"
+  },
+  {
+   "title": "Copyright information",
+   "href": "../../Miscellaneous/copyright/"
+  },
+  {
+   "title": "let us know your comments and feedback",
+   "href": "../../Miscellaneous/contact_us/"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "OtherIndexes/other/index.html",
+ "categories": [],
+ "code": "Dragonfly-b0baKuuAXxnm"
+}
