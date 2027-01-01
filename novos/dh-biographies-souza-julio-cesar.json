@@ -24,59 +24,23 @@
   "The Malba Tahan Institute was founded in 2004 at Queluz, the town of his childhood, to preserve his legacy. The State Legislature of Rio de Janeiro determined that his birthday, 6 May, be commemorated as Mathematician's Day. Photograph: unknown author, family archive (Instituto Malba Tahan), public domain, via Wikimedia Commons."
  ],
  "full_text": true,
- "word_count": 431,
+ "word_count": 436,
  "links": [
   {
    "title": "Queluz",
    "href": "https://en.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Mello_e_Souza"
   },
   {
-   "title": "Colégio Militar do Rio de Janeiro",
-   "href": "https://en.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Mello_e_Souza"
-  },
-  {
-   "title": "Maria Zechsuk Tahan",
-   "href": "https://en.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Mello_e_Souza"
-  },
-  {
    "title": "Matemática Divertida e Curiosa",
-   "href": "https://mathshistory.st-andrews.ac.uk/Extras/Souza_books/"
+   "href": "/Extras/Souza_books/"
   },
   {
    "title": "O Homem que Calculava",
    "href": "https://en.wikipedia.org/wiki/The_Man_Who_Counted"
   },
   {
-   "title": "The Man Who Counted",
-   "href": "https://en.wikipedia.org/wiki/The_Man_Who_Counted"
-  },
-  {
-   "title": "Beremiz Samir",
-   "href": "https://en.wikipedia.org/wiki/The_Man_Who_Counted"
-  },
-  {
-   "title": "Arabian Nights",
-   "href": "https://en.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Mello_e_Souza"
-  },
-  {
-   "title": "35 camels",
-   "href": "https://en.wikipedia.org/wiki/The_Man_Who_Counted"
-  },
-  {
-   "title": "Malba Tahan Institute",
-   "href": "https://en.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Mello_e_Souza"
-  },
-  {
-   "title": "Mathematician's Day",
-   "href": "https://en.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Mello_e_Souza"
-  },
-  {
    "title": "Wikimedia Commons",
    "href": "https://commons.wikimedia.org/wiki/File:J%C3%BAlio_C%C3%A9sar_de_Melo_e_Sousa.png"
-  },
-  {
-   "title": "Júlio César de Mello e Souza — biography and sources",
-   "href": "https://en.wikipedia.org/wiki/J%C3%BAlio_C%C3%A9sar_de_Mello_e_Souza"
   },
   {
    "title": "Malba Tahan at W. W. Norton & Company",
@@ -85,14 +49,6 @@
   {
    "title": "Malba Tahan — Só Matemática",
    "href": "https://www.somatematica.com.br/biograf/malba.php?lang=en"
-  },
-  {
-   "title": "Souza books",
-   "href": "https://mathshistory.st-andrews.ac.uk/Extras/Souza_books/"
-  },
-  {
-   "title": "Photograph (public domain, Wikimedia Commons)",
-   "href": "https://commons.wikimedia.org/wiki/File:J%C3%BAlio_C%C3%A9sar_de_Melo_e_Sousa.png"
   }
  ],
  "images": [
@@ -103,5 +59,6 @@
   "Americans"
  ],
  "source_path": "Biographies/Souza_Julio_Cesar/index.html",
- "external_links": true
+ "external_links": true,
+ "code": "Dragonfly-MumjEziZfBYD"
 }
