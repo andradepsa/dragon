@@ -23,6 +23,10 @@ def clean(s):
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"([a-z0-9])\.([A-Z])", r"\1. \2", s)  # frase colada 1923.The
     s = s.replace(chr(92)+chr(39), chr(39)).replace(chr(92)+chr(34), chr(34))
+    # apostrofo quebrado da fonte (Miller P): 'sWORD's = 'WORD'; d's/qu's = d'/qu'
+    s = re.sub(r"(?<![A-Za-z])'s([a-z][^'.]{0,60}?)'s(?=[\s.,;:!?)]|$)", r"'\1'", s)
+    s = re.sub(r"(?<![A-Za-z])'s([A-Z][A-Za-z]+)'s(?=[\s.,;:!?)]|$)", r"'\1'", s)
+    s = re.sub(r"\b(d|qu|l)'s(?=[aeiouàâéèêîôû])", r"\1'", s, flags=re.I)
     # 2027-01-01 (Paulo: paginas erradas): "St Andrews" e lugar/universidade,
     # NUNCA trocar (virava "the source archive", 3.372 ocorrencias); URL/e-mail/
     # arquivo intactos (apagar o dominio quebrava 8.279 URLs p/ https:///).
@@ -143,6 +147,11 @@ def full_body(s, title):
             cells = [clean(node_text(c)) for c in n.children
                      if isinstance(c, Node) and c.tag in ("td", "th")]
             cells = [c for c in cells if c]
+            # Gibbs: cabecalho 4 celulas, dados 5 (numero+4) = comprimido
+            if cells and blocks and " | " in blocks[-1]:
+                _prev = blocks[-1].count(" | ") + 1
+                if len(cells) == _prev + 1 and cells[0].isdigit():
+                    blocks[-1] = "# | " + blocks[-1]
             if cells: blocks.append(" | ".join(cells))
             return
         if n.tag in BLOCK and not has_block_child(n):
@@ -186,10 +195,14 @@ def item(z, section, typ, path, subtitle=""):
         if m2:
             title = clean(m2.group(1))
     meta = {}
-    for dt, dd in re.findall(r"<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", s, re.S):
-        k, v = clean(dt), clean(dd)
-        if k and v:
-            meta[k] = v
+    _dom = DOM(); _dom.feed(s)
+    for _n in walk(_dom.root):
+        if isinstance(_n, Node) and _n.tag == "dt":
+            _sib = _n.parent.children[_n.parent.children.index(_n)+1:] if _n.parent else []
+            _dd = next((c for c in _sib if isinstance(c, Node) and c.tag == "dd"), None)
+            if _dd is not None:
+                k, v = clean(node_text(_n)), clean(node_text(_dd))
+                if k and v: meta[k] = v
     # TEXTO COMPLETO (regra Paulo 2026-12-31): sem teto de paragrafos,
     # sem cortar References/Additional/Honours/Cross-references.
     paras = full_body(s, title)
@@ -230,7 +243,7 @@ def item(z, section, typ, path, subtitle=""):
     images = SAMPLE_IMAGES.get(path, images)
     if not subtitle:
         first = next((p for p in paras if not p.startswith(("##", "•"))
-                      and not re.match(r"\d+\. ", p) and len(p) > 80), "")
+                      and not re.match(r"\d+\. ", p) and len(p) > 30 and "$" not in p and not p.endswith(":")), "")
         subtitle = meta.get("Summary", "") or (first[:160] + "…" if first else "")
     # identificador proprio estavel Dragon History (Paulo, 2026-12-31):
     # DH-<SECAO>-<slug do caminho>, deterministico, nao muda entre geracoes.

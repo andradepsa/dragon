@@ -34,7 +34,7 @@ async function openCategory(id){
  const ix=INDEX.find(x=>x.id===id);
  if(ix){try{const items=await chunkItems(ix.chunk);const it=items.find(x=>x.identifier===id||x.id===id);
    if(it){const seen=new Set(),ls=[];
-    for(const l of (it.links||[])){const u=linkHref(it,l);const t=(l.title||'').trim();
+    for(const l of (it.links||[])){if(/category-|OtherIndexes|Miscellaneous\/recent|Projects\/|Education\/index|History_overview/.test(l.href||''))continue;const u=linkHref(it,l);const t=(l.title||'').trim();
      if(!u||!t||seen.has(u))continue;seen.add(u);ls.push([t,u]);}
     ls.sort((a,b)=>a[0].localeCompare(b[0]));
     d.innerHTML='<p class="crumb"><a href="index.html">Home</a> / <a href="topics.html">History Topics</a> / '+esc(label)+'</p><h2>'+esc(it.title||label)+'</h2><p class="idline">Identifier: <code>'+esc(code)+'</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>'+ls.length.toLocaleString()+' pages</p><ul class="cols">'+ls.map(([t,u])=>'<li><a href="'+esc(u)+'">'+esc(t)+'</a></li>').join('')+'</ul>';
@@ -58,7 +58,7 @@ async function openItem(id){
  try{
   const items=await chunkItems(ix.chunk);
   const it=items.find(x=>x.identifier===id||x.id===id);if(it)it._code=ix.code||'';
-  d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';if(it){document.title=displayTitle(it)+' — Dragon History';const _s=d.querySelector('.pdfslot');if(_s&&window.DragonPdf)DragonPdf.attachButton(_s,it,ix.code||'', '');}
+  d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';renderMath(d);if(it){document.title=displayTitle(it)+' — Dragon History';const _s=d.querySelector('.pdfslot');if(_s&&window.DragonPdf)DragonPdf.attachButton(_s,it,ix.code||'', '');}
  }catch(e){d.innerHTML='<p>Could not load '+esc(ix.chunk)+' — <a href="#" onclick="location.reload();return false">retry</a></p>';return;}
  history.replaceState(null,'','#'+encodeURIComponent(glossAnchor?'DH-GLOSSARY-'+glossAnchor:(ix.code||id)));
  if(id==='DH-GLOSSARY')initGlossary(glossAnchor);else window.scrollTo({top:0});
@@ -74,8 +74,20 @@ function show(){
   return;
  }
  title.textContent=q?'Search results':(letter?'Biographies — '+letter:secName(view));
- let items=q?INDEX.filter(it=>(!secFilter||it.section===secFilter)&&(displayTitle(it)+' '+it.title+' '+it.id+' '+(it.code||'')+' '+secName(it.section)).toLowerCase().includes(q))
-            :INDEX.filter(it=>it.section===(view||'Biographies'));
+ let items;
+ if(q){const toks=q.split(/[^a-z0-9]+/).filter(Boolean);
+  const score=it=>{const title=displayTitle(it).toLowerCase(),hay=(title+' '+it.id.toLowerCase()+' '+(it.code||'').toLowerCase()+' '+secName(it.section).toLowerCase());
+   const acro=title.split(/[^a-z]+/).filter(w=>w&&!['for','of','the','and','in'].includes(w)).map(w=>w[0]).join('');
+   if(q===acro)return 100; if(title===q)return 90; if(title.startsWith(q))return 80;
+   return toks.every(t=>new RegExp('(^|[^a-z0-9])'+t).test(hay))?50+toks.filter(t=>title.includes(t)).length*5:0};
+  const seen=new Map();
+  for(const it of INDEX){if(secFilter&&it.section!==secFilter)continue;const sc=score(it);if(!sc)continue;
+   const deriv=/-(POSTER|PICTDISPLAY|QUOTATIONS)(-|$)/.test(it.id);
+   const key=displayTitle(it).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()+'|'+it.section;
+   const rank=sc*100000+(deriv?0:50000)+(it.words||0);
+   if(!seen.has(key)||rank>seen.get(key).rank)seen.set(key,{it,rank});}
+  items=[...seen.values()].sort((a,b)=>b.rank-a.rank).map(x=>x.it);}
+ else items=INDEX.filter(it=>it.section===(view||'Biographies'));
  if(!q&&letter)items=items.filter(it=>it.id.replace(/^DH-[A-Z]+-/,'').startsWith(letter));
  const total=items.length;const lim=letter?10000:limShow;items=items.slice(0,lim);
  app.innerHTML=`<p>${total.toLocaleString()} pages${total>lim?' (showing first '+lim+' — search to narrow)':''}</p>`+
@@ -113,7 +125,9 @@ assert s.count("let view=")==1, s.count("let view=")
 for _bad in ('id="tabs"','function tabs','class="badge"','One central page','id="hero"'):
     assert _bad not in s, _bad
 assert "split(/(<[^>]*>)/g)" in s, "linkify so no texto, nunca dentro de href"
-assert "katex.min.css" in s and "renderMath" in s, "formula KaTeX (Paulo 2027-01-01)"
+assert "katex.min.css" in s and s.count("renderMath(d)")>=2, "formula KaTeX item+categoria"
+assert "flushTable" in s and "letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'" in s, "tabela agrupada + glossario A-Z"
+assert "category-|OtherIndexes" in s and "const acro=" in s, "categoria sem navegacao + busca sem falso/duplicado"
 assert "categoria E item real" in s and "_bioKey" in s, "categoria real + nome lista (Paulo 2027-01-01)"
 assert s.count("it.external_links")==2, "link externo inline/relacionados (Paulo 2026-12-31)"
 assert 'id="sectitle"' in s and "Search Dragon History" in s

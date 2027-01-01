@@ -73,6 +73,24 @@ def main():
             achados["SEM_TITULO"].append([it["id"], it["section"], words])
         for r in RESIDUOS:
             if r in texto: achados["RESIDUO"].append([it["id"], r, texto.count(r)])
+        # restantes provados clicando 2027-01-01: meta formula triplicada,
+        # apostrofo quebrado, tabela cabecalho menor que dados, categoria
+        # com navegacao misturada, lead duplicado no corpo
+        for _k,_v in (it.get("meta") or {}).items():
+            if str(_v).count("^{") and len(str(_v))>40 and str(_v).split("^{")[0].strip()[-1:] in "xyra":
+                _tex=re.findall(r"\$?([A-Za-z][^$]{2,80}\^\{[^}]+\}[^$]{0,80})",str(_v))
+                if len(_tex)>1 or re.search(r"[a-z] \d / \d.*\^\{",str(_v)):
+                    achados["META_FORMULA_DUPLICADA"].append([it["id"],_k,str(_v)[:80]])
+        _ap=len(re.findall(r"(?<![A-Za-z])'s[a-z][^'.]{0,60}?'s(?=[\s.,;:!?)]|$)|(?<![A-Za-z])'s[A-Z][A-Za-z]+'s(?=[\s.,;:!?)]|$)|\b(d|qu|l)'s(?=[aeiou])",texto))
+        if _ap: achados["APOSTROFO_QUEBRADO"].append([it["id"],_ap])
+        _rows=[p.split(" | ") for p in body if " | " in p]
+        if len(_rows)>=10:
+            _w=collections.Counter(len(r) for r in _rows).most_common(1)[0][0]
+            if len(_rows[0])==_w-1 and _rows[1][0].strip().isdigit():
+                achados["TABELA_CELULAS_DESALINHADAS"].append([it["id"],[len(r) for r in _rows[:3]]])
+        if "CATEGORY" in it["id"]:
+            _nav=[l for l in links if re.search(r"category-|OtherIndexes|Miscellaneous/recent|Projects/|Education/index",l.get("href") or "")]
+            if _nav: achados["CATEGORIA_NAVEGACAO_MISTURADA"].append([it["id"],len(_nav)])
         b_this = texto.count("THIS LINK")
         l_this = sum(1 for l in links if (l.get("title") or "").strip() == "THIS LINK")
         if b_this != l_this: achados["THIS_LINK_DESALINHADO"].append([it["id"], b_this, l_this])
@@ -152,7 +170,7 @@ def main():
                                                  ensure_ascii=False, indent=1), encoding="utf-8")
         print("json", out)
     # vazia na fonte renderiza fallback com links na central: conta, nao trava
-    trava = sum(len(achados.get(k, [])) for k in ("CATEGORIA_POBRE", "RESIDUO"))
+    trava = sum(len(achados.get(k, [])) for k in ("CATEGORIA_POBRE","RESIDUO","META_FORMULA_DUPLICADA","APOSTROFO_QUEBRADO","TABELA_CELULAS_DESALINHADAS"))
     print("TRAVA", "FALHOU" if trava else "OK", trava)
     return 1 if trava else 0
 
