@@ -3985,6 +3985,7 @@ const linkFirst=(h,e,u)=>{const word=/[A-Za-zÀ-ÖØ-öø-ÿ]/;
  for(let k=0;k<parts.length;k++){if(parts[k].startsWith('<'))continue;const i=parts[k].indexOf(e);
   if(i>0&&/[A-Z]/.test(parts[k][i-1])&&/[a-z]/.test(e[0])){parts[k]=parts[k].slice(0,i-1)+`<a href="${esc(u)}">${parts[k][i-1]+e}</a>`+parts[k].slice(i+e.length);return parts.join('');}}
  return null;}; // sem quebrar palavra; fragmento I|ngrid linka inteiro
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[data-jump]');if(!a)return;e.preventDefault();const t=a.dataset.jump==='top'?document.getElementById('detail'):document.getElementById('jump-'+a.dataset.jump);if(t)t.scrollIntoView({block:'start'});}); // jump interno sem trocar hash da central (hash=#jump-ano abria pagina vazia, Paulo 2027-01-01)
 let DATA=null,view='all';
 const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k,v])=>!['Summary','Born','Died'].includes(k)&&!(it.body||[]).some(p=>p.trim()===k.trim()||p.includes(String(v).replace(/^\$|\$$/g,''))));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false;
@@ -4021,9 +4022,9 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
  const paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
  let sec='',out='',inRefs=false,tableRows=[];const flushTable=()=>{if(!tableRows.length)return;const w=Math.max(...tableRows.map(r=>r.length));out+='<div class="tablewrap"><table>'+tableRows.map((r,i)=>'<tr>'+Array.from({length:w},(_,j)=>`<${i?'td':'th'}>${linkify(r[j]||'',true)}</${i?'td':'th'}>`).join('')+'</tr>').join('')+'</table></div>';tableRows=[]};
  for(const p of paras){
-  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^(\d{3,4})\b/);out+=`<h3${jm?` id="jump-${jm[1]}"`:''}>${esc(sec)}</h3>`;continue}
-  const jump=p.trim().match(/^(\d{3,4}),?$/); // Chronological: data na frente sem link (Paulo 2026-12-31)
-  if(jump&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){out+=`<p><a href="#jump-${jump[1]}">${jump[1]}</a>${p.trim().endsWith(',')?',':''}</p>`;continue}
+  if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} (<a href="#" data-jump="top">Back to top</a>)</h3>`:`<h3>${esc(sec)}</h3>`;continue}
+  const jump=p.trim().match(/^([A-Za-z0-9]+),?$/); // Jump to year/section: data/letra sem nada na frente (Paulo 2027-01-01)
+  if(jump&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){out+=`<p><a href="#" data-jump="${esc(jump[1])}">${esc(jump[1])}</a>${p.trim().endsWith(',')?',':''}</p>`;continue}
   if(/^(Written by|Last Update)/.test(p)){if(inRefs){out+='</ol>';inRefs=false}out+=`<p class="byline">${esc(p)}</p>`;continue}
   if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
   if(/^https?:\/\/\S+$/.test(p.trim())){out+=`<p class="refurl"><a href="${esc(p.trim())}" rel="noopener">${esc(p.trim())}</a></p>`;continue}

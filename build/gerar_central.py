@@ -112,7 +112,7 @@ async function load(){
  if(h)openItem(h);else show();
  }catch(e){document.getElementById('status').innerHTML='Could not load the index — <a href="#" onclick="location.reload();return false">retry</a>';}
 }
-addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(!INDEX.length)return;if(h)openItem(h);else show();});
+addEventListener('hashchange',()=>{const h=decodeURIComponent(location.hash.slice(1));if(!INDEX.length||h.startsWith('jump-'))return;if(h)openItem(h);else show();}); // #jump-* e ancora interna, nao pagina
 document.getElementById('q').addEventListener('input',()=>{secFilter='';limShow=300;show();});
 load();
 '''
@@ -131,7 +131,8 @@ assert "category-|OtherIndexes" in s and "const acro=" in s, "categoria sem nave
 assert "categoria E item real" in s and "_bioKey" in s, "categoria real + nome lista (Paulo 2027-01-01)"
 assert s.count("it.external_links")==2, "link externo inline/relacionados (Paulo 2026-12-31)"
 assert 'id="sectitle"' in s and "Search Dragon History" in s
-for _must in ("resolveThisUrl","thisQueue","image_links","imgTag","#jump-"):
+assert 'href="#jump-' not in s and "data-jump" in s, "jump interno sem hash (pagina vazia)"
+for _must in ("resolveThisUrl","thisQueue","image_links","imgTag","data-jump"):
     assert _must in s, ("THIS LINK/selos",_must)
 # OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido
 for _must in ("const ofdBody=it=>","Mathematicians of the Day","class=\"daylist\"","posterlink","DH-OFTHEDAY-TODAY"):

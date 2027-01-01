@@ -91,6 +91,14 @@ def main():
         if "CATEGORY" in it["id"]:
             _nav=[l for l in links if re.search(r"category-|OtherIndexes|Miscellaneous/recent|Projects/|Education/index",l.get("href") or "")]
             if _nav: achados["CATEGORIA_NAVEGACAO_MISTURADA"].append([it["id"],len(_nav)])
+        # Jump to year/section (Paulo 2027-01-01): data/letra clicada ia
+        # p/ pagina vazia (hash #jump-* virava item). Alvo tem que existir
+        # como cabecalho "## X (Back to top)"; central nao pode usar href="#jump-.
+        _heads={p[3:].split(" (Back to top)")[0].strip() for p in body if p.startswith("## ") and "(Back to top)" in p}
+        for l in links:
+            _jm=re.search(r"#jump-([A-Za-z0-9]+)$",l.get("href") or "")
+            if _jm and _jm.group(1) not in _heads:
+                achados["JUMP_SEM_DESTINO"].append([it["id"],_jm.group(1)])
         b_this = texto.count("THIS LINK")
         l_this = sum(1 for l in links if (l.get("title") or "").strip() == "THIS LINK")
         if b_this != l_this: achados["THIS_LINK_DESALINHADO"].append([it["id"], b_this, l_this])
@@ -170,7 +178,12 @@ def main():
                                                  ensure_ascii=False, indent=1), encoding="utf-8")
         print("json", out)
     # vazia na fonte renderiza fallback com links na central: conta, nao trava
-    trava = sum(len(achados.get(k, [])) for k in ("CATEGORIA_POBRE","RESIDUO","META_FORMULA_DUPLICADA","APOSTROFO_QUEBRADO","TABELA_CELULAS_DESALINHADAS"))
+    _central=base/"central.html"
+    if _central.exists():
+        _cs=_central.read_text(encoding="utf-8",errors="ignore")
+        if 'href="#jump-' in _cs or "data-jump" not in _cs:
+            achados["JUMP_HASH_PAGINA_VAZIA"].append([str(_central)])
+    trava = sum(len(achados.get(k, [])) for k in ("CATEGORIA_POBRE","RESIDUO","META_FORMULA_DUPLICADA","APOSTROFO_QUEBRADO","TABELA_CELULAS_DESALINHADAS","JUMP_SEM_DESTINO","JUMP_HASH_PAGINA_VAZIA"))
     print("TRAVA", "FALHOU" if trava else "OK", trava)
     return 1 if trava else 0
 
