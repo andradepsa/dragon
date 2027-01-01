@@ -99,7 +99,22 @@ assert "<b>41</b><span>Sections</span>" in (site/"index.html").read_text(encodin
 assert 'class="card" href="central.html#' in central and "hub sem derivado/applet/letra vazia" in central
 assert "applet/navegacao nao e Related" in central
 assert "titulo vazio: legivel do id" in central  # hubs 50: 142 titulos vazios sem codigo cru
-assert (site/"cadastro/index.html").exists() and (site/"cadastro/index.html").read_text(encoding="utf-8").count("<option>")>=41, "cadastro publicado sem as 41 secoes"  # hubs 50: trava no arquivo que publica, nao no cadastro.html apagado
+# cadastro: secoes REGENERADAS do indice publicado, nunca da fonte copiada
+# (run 53162768424, commit 918c9f6d: cadastro/index.html no repo estava
+# velho, 14 <option>, e a trava das 41 derrubou o deploy inteiro; o local
+# tinha 47 options mas nao foi pushado junto). Programa corrige sozinho:
+# fonte velha nao derruba mais, e secao nova do vigia entra automatico.
+_cad_pub=site/"cadastro/index.html"
+if _cad_pub.exists() and (site/"indice.json").exists():
+    import html as _html
+    _secs=sorted({i.get("section") for i in json.loads((site/"indice.json").read_text(encoding="utf-8"))["items"] if i.get("section")})
+    _opts="".join(f"<option>{_html.escape(s)}</option>" for s in _secs)
+    _ct,_nsub=_re.subn(r'(<select id="section">).*?(</select>)',lambda m:m.group(1)+_opts+m.group(2),_cad_pub.read_text(encoding="utf-8"),flags=_re.S)
+    assert _nsub==1,"cadastro publicado sem select#section"
+    _ct=_re.sub(r"Section \(\d+ sections",f"Section ({len(_secs)} sections",_ct)
+    _cad_pub.write_text(_ct,encoding="utf-8")
+    print(json.dumps({"cadastro_secoes_do_indice":len(_secs)}))
+assert _cad_pub.exists() and _cad_pub.read_text(encoding="utf-8").count("<option>")>=41, f"cadastro publicado sem as 41 secoes: {_cad_pub.read_text(encoding='utf-8').count('<option>') if _cad_pub.exists() else 'ausente'} options"  # hubs 50: trava no arquivo que publica, nao no cadastro.html apagado
 assert "linkHref" in central and "IDSET" in central and 'id="more"' in central
 # autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno
 assert "function isolate(on)" in central and "isolate(true)" in central and 'id="sectitle"' in central
