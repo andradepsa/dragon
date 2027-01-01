@@ -57,7 +57,7 @@ async function openItem(id){
  d.innerHTML='<p>Loading full text…</p>';
  try{
   const items=await chunkItems(ix.chunk);
-  const it=items.find(x=>x.identifier===id||x.id===id);if(it)it._code=ix.code||'';
+  const it=items.find(x=>x.identifier===id||x.id===id);if(it){it._code=ix.code||'';const _f=document.querySelector('.foot-id');if(_f&&it._code)_f.textContent='Page ID: '+it._code;} // rodape = ID da pagina aberta, sem 2 IDs
   d.innerHTML=it?renderItem(it):'<p>Not found in data file: '+esc(id)+'</p>';renderMath(d);if(it){document.title=displayTitle(it)+' — Dragon History';const _s=d.querySelector('.pdfslot');if(_s&&window.DragonPdf)DragonPdf.attachButton(_s,it,ix.code||'', '');}
  }catch(e){d.innerHTML='<p>Could not load '+esc(ix.chunk)+' — <a href="#" onclick="location.reload();return false">retry</a></p>';return;}
  history.replaceState(null,'','#'+encodeURIComponent(glossAnchor?'DH-GLOSSARY-'+glossAnchor:(ix.code||id)));
@@ -136,6 +136,7 @@ assert "katex.min.css" in s and s.count("renderMath(d)")>=2, "formula KaTeX item
 assert "flushTable" in s and "letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'" in s, "tabela agrupada + glossario A-Z"
 assert "category-|OtherIndexes" in s and "const acro=" in s, "categoria sem navegacao + busca sem falso/duplicado"
 assert "hub sem derivado/applet/letra vazia" in s and "secao de 1 pagina abre direto" in s
+assert "jumpitem" in s and "Related sem truncar" in s and "sem 2o ID" in s, "Chronological limpo (Paulo 2027-01-01)"
 assert "cauda de navegacao da secao" in s and "Related sem repetir" in s and "sem o cartao" in s, "Countries limpo (Paulo 2027-01-01)"
 assert "categoria E item real" in s and "_bioKey" in s, "categoria real + nome lista (Paulo 2027-01-01)"
 assert s.count("it.external_links")==2, "link externo inline/relacionados (Paulo 2026-12-31)"
