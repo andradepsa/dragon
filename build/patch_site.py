@@ -99,7 +99,7 @@ assert "<b>41</b><span>Sections</span>" in (site/"index.html").read_text(encodin
 assert 'class="card" href="central.html#' in central and "hub sem derivado/applet/letra vazia" in central
 assert "applet/navegacao nao e Related" in central
 assert "titulo vazio: legivel do id" in central  # hubs 50: 142 titulos vazios sem codigo cru
-assert (site/"cadastro.html").read_text(encoding="utf-8").count("<option>")>=41 if (site/"cadastro.html").exists() else True
+assert (site/"cadastro/index.html").exists() and (site/"cadastro/index.html").read_text(encoding="utf-8").count("<option>")>=41, "cadastro publicado sem as 41 secoes"  # hubs 50: trava no arquivo que publica, nao no cadastro.html apagado
 assert "linkHref" in central and "IDSET" in central and 'id="more"' in central
 # autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno
 assert "function isolate(on)" in central and "isolate(true)" in central and 'id="sectitle"' in central
@@ -227,7 +227,7 @@ print(json.dumps({"pdf_release_link": True}))
 if (site / "dados").is_dir() and (BASE / "build/verificar_paginas.py").exists():
     _rv = subprocess.run([sys.executable, "build/verificar_paginas.py", str(site)],
                          capture_output=True, text=True)
-    print(_rv.stdout[-2000:])
+    print(_rv.stdout)  # inteiro: corte escondia APOSTROFO/LINK do resumo
     assert _rv.returncode == 0, "verificar_paginas TRAVA FALHOU no _site: nao publica"
     print(json.dumps({"verificar_paginas_site": "TRAVA OK"}))
 # Auditoria permanente no build completo (producao/ existe no pages.yml;

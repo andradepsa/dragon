@@ -29,7 +29,7 @@ def clean(s):
     s = re.sub(r"([a-z0-9])\.([A-Z])", r"\1. \2", s)  # frase colada 1923.The
     s = s.replace(chr(92)+chr(39), chr(39)).replace(chr(92)+chr(34), chr(34))
     # apostrofo quebrado da fonte (Miller P): 'sWORD's = 'WORD'; d's/qu's = d'/qu'
-    s = re.sub(r"(?<![A-Za-z])'s([a-z][^'.]{0,60}?)'s(?=[\s.,;:!?)]|$)", r"'\1'", s)
+    s = re.sub(r"(?<![A-Za-z])'s([a-z][^'.\s]{0,60}?)'s(?=[\s.,;:!?)]|$)", r"'\1'", s)  # sem espaco: citacao legitima nao e apostrofo quebrado
     s = re.sub(r"(?<![A-Za-z])'s([A-Z][A-Za-z]+)'s(?=[\s.,;:!?)]|$)", r"'\1'", s)
     s = re.sub(r"\b(d|qu|l)'s(?=[aeiouàâéèêîôû])", r"\1'", s, flags=re.I)
     # 2027-01-01 (Paulo: paginas erradas): "St Andrews" e lugar/universidade,

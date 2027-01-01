@@ -17,7 +17,7 @@ def resolve(it,href):
   if c in by_src: return by_src[c]
  return None
 html=open('modelo/curves.html' if pathlib.Path('modelo/curves.html').exists() else pathlib.Path.home()/'workspace/mactutor/dragon-repo/modelo/curves.html').read()
-cards=re.findall(r'<h3>(.*?)</h3>.*?<a href="central\.html#(DH-CURVES-[A-Z0-9]+)">',html,re.S)
+cards=re.findall(r'<h3>(.*?)</h3>.*?<a href="central\.html#(DH-CURVES(?:-[A-Z0-9]+)?)">',html,re.S)
 other=re.findall(r'<li><a href="central\.html#(DH-CURVES-[A-Z0-9]+)">(.*?)</a>',html)
 entries=[(n,i) for n,i in cards]+[(n,i) for i,n in other]
 def pat(it):

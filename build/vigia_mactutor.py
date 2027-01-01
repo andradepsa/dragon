@@ -113,6 +113,19 @@ def alerta(path, nivel, mensagens, historico=None):
 def _limpar_texto(s, correcoes):
     antes = s
     s = s.replace("�", "")
+    # idem extrair_json.clean: novo do vigia nao passa pelo extrator do ZIP;
+    # sem isto titulo de link "( III )"/"8 th" entrava e a trava
+    # LINK_TITULO_GIGANTE do verificar_paginas derrubava o deploy (runs
+    # 53152597759/53156446009: 9 links assim). Corpo e titulo juntos p/
+    # o link continuar casando com o texto renderizado.
+    s = re.sub(r"\(\s+", "(", s); s = re.sub(r"\s+\)", ")", s)
+    s = re.sub(r"\s+([.,;:!?%])", r"\1", s)
+    s = re.sub(r"\b(\d)\s+(st|nd|rd|th)\b", r"\1\2", s)
+    # apostrofo quebrado da fonte, sem espaco no meio: com espaco casava
+    # citacao legitima ('scholarship-mechanics ... that's, Littlewood RAS)
+    s = re.sub(r"(?<![A-Za-z])'s([a-z][^'.\s]{0,60}?)'s(?=[\s.,;:!?)]|$)", r"'\1'", s)
+    s = re.sub(r"(?<![A-Za-z])'s([A-Z][A-Za-z]+)'s(?=[\s.,;:!?)]|$)", r"'\1'", s)
+    s = re.sub(r"\b(d|qu|l)'s(?=[aeiouàâéèêîôû])", r"\1'", s, flags=re.I)
     # idem extrair_json.clean 2027-01-01: St Andrews/URL intactos, so marca em prosa
     _parts = re.split(r"(https?://\S+|www\.\S+|\S+@\S+|\S*MacTutor\.zip)", s)
     for _k in range(0, len(_parts), 2):
@@ -169,8 +182,8 @@ def autocorrigir(it, correcoes):
         if m: href = "/" + m.group(1); correcoes.append("link da fonte -> caminho interno")
         if "st-andrews" in href:
             correcoes.append("link residuo removido"); continue
-        if titulo != "THIS LINK" and href in vistos: continue
-        vistos.add(href); links.append({"title": titulo or href, "href": href})
+        if titulo != "THIS LINK" and (href, titulo) in vistos: continue  # Dantzig: mesmo href, titulo diferente fica
+        vistos.add((href, titulo)); links.append({"title": titulo or href, "href": href})
     # THIS LINK: corpo e fila de links tem que alinhar (render troca na ordem)
     n_corpo = sum(p.count("THIS LINK") for p in it["body"])
     n_links = sum(1 for l in links if l["title"] == "THIS LINK")
@@ -209,6 +222,7 @@ def qualidade(it):
         else:
             erros.append("texto curto/vazio sem imagem/link")
     corpo = " ".join(it.get("body") or [])
+    corpo = re.sub(r"https?://\S+|www\.\S+|\S+@\S+|\S*MacTutor\.zip", " ", corpo)  # URL/arquivo legitimo nao barra
     for mau in ("MacTutor", "the source archive", "https:///", "http:///", "Dragon History History", "�"):
         if mau in corpo: erros.append(f"residuo {mau}")
     if sum(p.count("THIS LINK") for p in it.get("body") or []) != \
@@ -220,6 +234,14 @@ def qualidade(it):
     elif it["section"] not in SECOES: avisos.append(f"secao nova: {it['section']}")
     for l in it.get("links") or []:
         if not str(l.get("href", "")).strip(): erros.append("link vazio")
+        # mesma trava LINK_TITULO_GIGANTE do verificar_paginas: o que a
+        # autocorrecao nao conserta barra aqui, nao derruba o build inteiro
+        _t = str(l.get("title", "")).strip(); _h = str(l.get("href", ""))
+        if (len(_t) > 80 and not _t.startswith("http")
+                and re.search(r"\bDied\b.*\bSummary\b", _t)) \
+                or re.search(r"[<>]", _h) \
+                or re.search(r"\(\s|\s\)|\b\d\s+(?:st|nd|rd|th)\b", _t):
+            erros.append(f"link titulo gigante/quebrado: {_t[:60]}")
     return erros, avisos
 
 def avaliar(candidatos, indice, hashes_existentes=None, historico=None):

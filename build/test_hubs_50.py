@@ -66,7 +66,8 @@ for name,fn in named:
         if miss: print(f'ERRO Programas arquivos fora {miss}'); errs.append('Programas '+str(miss))
         ids=['DH-BIOGRAPHIES-EULER','DH-CURVES-ASTROID','DH-HISTTOPICS-CATEGORY-GREEKS']
     if name=='Cadastro':
-        n=s.count('<option>'); print(f'Cadastro opcoes secao={n}')
+        n=s.count('<option>'); pub=open(os.path.join(ROOT,'cadastro/index.html')).read().count('<option>'); print(f'Cadastro opcoes secao={n} publicado={pub}')
+        if pub<41: errs.append(f'Cadastro publicado so {pub} opcoes')
         if n<41: errs.append(f'Cadastro so {n} opcoes')
         ids=['DH-BIOGRAPHIES-EULER','DH-CURVES-ASTROID','DH-HISTTOPICS-CATEGORY-GREEKS']
     check(name,ids[:3])

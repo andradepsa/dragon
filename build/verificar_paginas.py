@@ -81,7 +81,7 @@ def main():
                 _tex=re.findall(r"\$?([A-Za-z][^$]{2,80}\^\{[^}]+\}[^$]{0,80})",str(_v))
                 if len(_tex)>1 or re.search(r"[a-z] \d / \d.*\^\{",str(_v)):
                     achados["META_FORMULA_DUPLICADA"].append([it["id"],_k,str(_v)[:80]])
-        _ap=len(re.findall(r"(?<![A-Za-z])'s[a-z][^'.]{0,60}?'s(?=[\s.,;:!?)]|$)|(?<![A-Za-z])'s[A-Z][A-Za-z]+'s(?=[\s.,;:!?)]|$)|\b(d|qu|l)'s(?=[aeiou])",texto))
+        _ap=len(re.findall(r"(?<![A-Za-z])'s[a-z][^'.\s]{0,60}?'s(?=[\s.,;:!?)]|$)|(?<![A-Za-z])'s[A-Z][A-Za-z]+'s(?=[\s.,;:!?)]|$)|\b(d|qu|l)'s(?=[aeiou])",texto))  # sem espaco: 'scholarship...that's e citacao, nao erro
         if _ap: achados["APOSTROFO_QUEBRADO"].append([it["id"],_ap])
         _rows=[p.split(" | ") for p in body if " | " in p]
         if len(_rows)>=10:

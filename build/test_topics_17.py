@@ -26,7 +26,7 @@ cards=[("African mathematicians","DH-HISTTOPICS-CATEGORY-AFRICAN"),("American ma
 ("Algebra","DH-HISTTOPICS-CATEGORY-ALGEBRA"),("Analysis","DH-HISTTOPICS-CATEGORY-ANALYSIS"),
 ("Numbers and Number Theory","DH-HISTTOPICS-CATEGORY-NUMBER-THEORY"),("Geometry Topology","DH-HISTTOPICS-CATEGORY-GEOMETRY-TOPOLOGY"),
 ("Mathematical Physics","DH-HISTTOPICS-CATEGORY-MATH-PHYSICS"),("Mathematical astronomy","DH-HISTTOPICS-CATEGORY-ASTRONOMY"),
-("Mathematical education","SECTION:Education")]
+("Mathematical education","SECTION:Education"),("African-American mathematicians","DH-HISTTOPICS-CATEGORY-AFRICAN-AMERICAN"),("Other topics","DH-HISTTOPICS-CATEGORY-OTHER"),("Mathematical Outings","DH-HISTTOPICS-CATEGORY-OUTINGS")]  # hubs 2027-01-01
 def patterns(it):
     txt='\n'.join(it.get('body') or []) or it.get('full_text','')
     sub=(it.get('subtitle') or '').replace('…','').strip()
