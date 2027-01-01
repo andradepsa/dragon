@@ -234,7 +234,7 @@ if (site / "dados").is_dir() and (BASE / "build/verificar_paginas.py").exists():
 # no patch rapido nao): auditar + curves + topics imprimem padroes p/
 # historico do run; quem trava publicacao e o verificar_paginas acima.
 if (BASE / "producao/dados").is_dir():
-    for _prog in ("auditar.py", "test_curves.py", "test_topics_17.py"):
+    for _prog in ("auditar.py", "test_curves.py", "test_topics_17.py", "test_hubs_50.py"):
         _ra = subprocess.run([sys.executable, f"build/{_prog}", "producao"],
                              capture_output=True, text=True)
         print(_prog, "exit", _ra.returncode)
