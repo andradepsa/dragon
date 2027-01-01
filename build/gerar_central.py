@@ -7,7 +7,7 @@ s=(BASE/"modelo/central.html").read_text(encoding="utf-8")
 s=re.sub(r'<script type="application/json" id="fallback">.*?</script>','',s,flags=re.S)
 s=s.replace('placeholder="Search all loaded JSON…"','placeholder="Search title or identifier (e.g. Dragonfly-vs2s5VJ4qnmq)…"')
 # card de indice (sem foto/subtitulo; detalhe carrega chunk)
-s=re.sub(r"function card\(it\)\{[^\n]*\}", """function card(it){return `<article class="card" data-id="${esc(it.id)}"><h3>${esc(displayTitle(it))}</h3><p>${esc(secName(it.section))}</p></article>`}""", s, flags=re.S)
+s=re.sub(r"function card\(it\)\{[^\n]*\}", """function card(it){return `<a class="card" href="central.html#${esc(it._code||it.code||it.id)}" data-id="${esc(it.id)}" style="display:block;color:inherit;text-decoration:none"><h3>${esc(displayTitle(it))}</h3><p>${esc(secName(it.section))}</p></a>`}""", s, flags=re.S) # card com destino real (hub 3 niveis)
 new_js = r'''
 let INDEX=[];const cache={};
 const PARAMS=new URLSearchParams(location.search);
@@ -90,9 +90,10 @@ function show(){
  else{items=INDEX.filter(it=>it.section===(view||'Biographies'));
   // lista da secao (Paulo 2027-01-01 Countries): ordenada e sem o cartao
   // da propria pagina-indice da secao (Countries dentro de Countries)
-  if(items.length>1)items=items.filter(it=>it.id!=='DH-'+(view||'Biographies').toUpperCase());
-  items.sort((a,b)=>a.id.localeCompare(b.id));}
+  if(items.length>1)items=items.filter(it=>it.id!=='DH-'+(view||'Biographies').toUpperCase()&&!/-(POSTER|PICTDISPLAY|QUOTATIONS|CURVESAPPLET)(-|$)/.test(it.id)&&!/-LETTER-[A-Z]$/.test(it.id)); // hub sem derivado/applet/letra vazia
+  items.sort((a,b)=>(a.title||a.id).localeCompare(b.title||b.id,undefined,{numeric:true}));}
  if(!q&&letter)items=items.filter(it=>it.id.replace(/^DH-[A-Z]+-/,'').startsWith(letter));
+ if(!q&&!letter&&items.length===1){openItem(items[0].id);return;} // secao de 1 pagina abre direto, sem hub de 1 cartao
  const total=items.length;const lim=letter?10000:limShow;items=items.slice(0,lim);
  app.innerHTML=`<p>${total.toLocaleString()} pages${total>lim?' (showing first '+lim+' — search to narrow)':''}</p>`+
   (items.length?`<div class="grid">${items.map(card).join('')}</div>`:'<p>No items found.</p>')+(total>lim?`<p><button id="more">Show more (${(total-lim).toLocaleString()} remaining)</button></p>`:'');
@@ -132,6 +133,7 @@ assert "split(/(<[^>]*>)/g)" in s, "linkify so no texto, nunca dentro de href"
 assert "katex.min.css" in s and s.count("renderMath(d)")>=2, "formula KaTeX item+categoria"
 assert "flushTable" in s and "letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ'" in s, "tabela agrupada + glossario A-Z"
 assert "category-|OtherIndexes" in s and "const acro=" in s, "categoria sem navegacao + busca sem falso/duplicado"
+assert "hub sem derivado/applet/letra vazia" in s and "secao de 1 pagina abre direto" in s
 assert "cauda de navegacao da secao" in s and "Related sem repetir" in s and "sem o cartao" in s, "Countries limpo (Paulo 2027-01-01)"
 assert "categoria E item real" in s and "_bioKey" in s, "categoria real + nome lista (Paulo 2027-01-01)"
 assert s.count("it.external_links")==2, "link externo inline/relacionados (Paulo 2026-12-31)"

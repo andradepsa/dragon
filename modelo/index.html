@@ -91,10 +91,10 @@ h2.sec{font-size:27px;padding-bottom:8px;border-bottom:2px solid var(--goldline)
 <main>
 
 <div class="numbers">
-<div><b>3,300+</b><span>Mathematicians</span></div>
+<div><b>3,200+</b><span>Mathematicians</span></div>
 <div><b>22,216</b><span>Pages</span></div>
 <div><b>15 million</b><span>Words</span></div>
-<div><b>37</b><span>Sections</span></div>
+<div><b>41</b><span>Sections</span></div>
 </div>
 
 <p style="text-align:center;max-width:720px;margin:28px auto 0;color:#4c5a6e;font-size:15px;line-height:1.55">Every page here has a <strong>permanent identifier</strong> (<code>Dragonfly-…</code>), shown at the top and bottom of the page. Paste or type an identifier below to open its page directly — it keeps working even if the web address changes.</p>
@@ -106,7 +106,7 @@ h2.sec{font-size:27px;padding-bottom:8px;border-bottom:2px solid var(--goldline)
 <script>
 document.getElementById('idsearch').addEventListener('submit',async function(e){e.preventDefault();
  var msg=document.getElementById('idmsg');var raw=document.getElementById('idq').value.trim().replace(/^.*#/,'');
- var main={'Dragonfly-yNVBB9TYVoQF':'index.html','Dragonfly-FtEyVxy1Qwvk':'biographies.html','Dragonfly-cG5GjdN1laR5':'topics.html','Dragonfly-4juWwzbyOGn6':'curves.html','Dragonfly-5ocodAEyzrQd':'sitemap.html','Dragonfly-lRiZY6L4dRAz':'search.html','Dragonfly-L8UQJ94CQXlH':'contador.html','Dragonfly-4oGbexGM5Mo7':'central.html'};
+ var main={'Dragonfly-yNVBB9TYVoQF':'index.html','Dragonfly-FtEyVxy1Qwvk':'biographies.html','Dragonfly-cG5GjdN1laR5':'topics.html','Dragonfly-4juWwzbyOGn6':'curves.html','Dragonfly-5ocodAEyzrQd':'sitemap.html','Dragonfly-lRiZY6L4dRAz':'search.html','Dragonfly-L8UQJ94CQXlH':'contador.html','Dragonfly-4oGbexGM5Mo7':'central.html','Dragonfly-vGBwUm8w00AY':'programas.html','Dragonfly-WAUNVBUWRwxy':'biography.html'};
  var m=raw.match(/^(?:dragonfly|dra|gon|fly)[\-_.~]([A-Za-z0-9]{12})$/i)||raw.match(/^([A-Za-z0-9]{12})$/);
  var code=m?'Dragonfly-'+m[1]:'';
  if(code&&main[code]){location.href=main[code];return;}

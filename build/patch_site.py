@@ -90,6 +90,14 @@ for _f in sorted(site.glob("*.html")):
     assert "section=HistTopics&q=" not in _t and "section=Curves&q=" not in _t, _f.name
 assert "DH-HISTTOPICS-CATEGORY-AFRICAN" in (site/"topics.html").read_text(encoding="utf-8")
 assert "DH-CURVES-ASTROID" in (site/"curves.html").read_text(encoding="utf-8")
+# hubs 3 niveis (Paulo 2027-01-01): toda categoria com card, sem duplicado
+_top=(site/"topics.html").read_text(encoding="utf-8"); _cur=(site/"curves.html").read_text(encoding="utf-8")
+for _m in ("CATEGORY-AFRICAN-AMERICAN","CATEGORY-OTHER","CATEGORY-OUTINGS"): assert _m in _top,_m
+assert "CATEGORY-AFRICAN-AMERICAN" in (site/"biographies.html").read_text(encoding="utf-8")
+assert _cur.count("DH-CURVES-DEFINITIONS\"")==1 and "63 named curves" in _cur
+assert "<b>41</b><span>Sections</span>" in (site/"index.html").read_text(encoding="utf-8")
+assert 'class="card" href="central.html#' in central and "hub sem derivado/applet/letra vazia" in central
+assert "applet/navegacao nao e Related" in central
 assert "linkHref" in central and "IDSET" in central and 'id="more"' in central
 # autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno
 assert "function isolate(on)" in central and "isolate(true)" in central and 'id="sectitle"' in central
