@@ -80,8 +80,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Knobloch/knobloch.jpg"
+ ],
  "source_path": "Biographies/Knobloch/index.html",
  "categories": [],
- "code": "Dragonfly-any0T5O50AnR"
+ "code": "Dragonfly-any0T5O50AnR",
+ "image_links": [
+  {
+   "thumb": "Biographies/Knobloch/knobloch.jpg",
+   "href": "Biographies/Knobloch/pictdisplay"
+  }
+ ]
 }

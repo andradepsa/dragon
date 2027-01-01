@@ -258,8 +258,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Stein_Charles/stein_charles.jpg"
+ ],
  "source_path": "Biographies/Stein_Charles/index.html",
  "categories": [],
- "code": "Dragonfly-nri8GtSgKkCN"
+ "code": "Dragonfly-nri8GtSgKkCN",
+ "image_links": [
+  {
+   "thumb": "Biographies/Stein_Charles/stein_charles.jpg",
+   "href": "Biographies/Stein_Charles/pictdisplay"
+  }
+ ]
 }

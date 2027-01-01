@@ -1,0 +1,23 @@
+{
+ "id": "DH-EXTRAS-SIMPSON-RULE",
+ "identifier": "DH-EXTRAS-SIMPSON-RULE",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Simpson rule",
+ "subtitle": "Simpson's rule replaces the integral of a function $f$ over an interval $[a, b]$ with the integral of a parabolic approximation $P$ to the function at $a, \\larg…",
+ "meta": {},
+ "body": [
+  "Simpson's rule replaces the integral of a function $f$ over an interval $[a, b]$ with the integral of a parabolic approximation $P$ to the function at $a, \\large\\frac{1}{2}\\normalsize (a+b), b$ .",
+  "$\\int ^{b}_{a}f(x) dx \\approx \\large\\frac{1}{6}\\normalsize (b-a)(f(a) + 4f(\\large\\frac{1}{2}\\normalsize (a+b)) + f(b))$"
+ ],
+ "full_text": true,
+ "word_count": 42,
+ "links": [],
+ "images": [
+  "Diagrams/simpson.jpg"
+ ],
+ "image_links": [],
+ "source_path": "Extras/Simpson_rule/index.html",
+ "categories": [],
+ "code": "Dragonfly-qMauK6qnxSBR"
+}

@@ -1,0 +1,55 @@
+{
+ "id": "DH-EXTRAS-WREN",
+ "identifier": "DH-EXTRAS-WREN",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Pictures from the Christopher Wren biography",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "Pictures of Pembroke chapel",
+  "Pictures of Emmanuel College Chapel",
+  "Pictures of St Paul's",
+  "Pictures of Greenwich Naval Hospital",
+  "Picture of St Dunstan in the East",
+  "Picture of St Benet Fink",
+  "Picture of the Sheldonian theatre"
+ ],
+ "full_text": true,
+ "word_count": 35,
+ "links": [
+  {
+   "title": "Pictures of Pembroke chapel",
+   "href": "Pembroke/"
+  },
+  {
+   "title": "Pictures of Emmanuel College Chapel",
+   "href": "Emmanuel/"
+  },
+  {
+   "title": "Pictures of St Paul's",
+   "href": "StPauls/"
+  },
+  {
+   "title": "Pictures of Greenwich Naval Hospital",
+   "href": "NavalHospital/"
+  },
+  {
+   "title": "Picture of St Dunstan in the East",
+   "href": "DunstanInTheEast/"
+  },
+  {
+   "title": "Picture of St Benet Fink",
+   "href": "BenetFinkal/"
+  },
+  {
+   "title": "Picture of the Sheldonian theatre",
+   "href": "Sheldonian/"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/Wren/index.html",
+ "categories": [],
+ "code": "Dragonfly-gApREPQQbPbB"
+}

@@ -250,8 +250,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Hlavaty/hlavaty.jpg"
+ ],
  "source_path": "Biographies/Hlavaty/index.html",
  "categories": [],
- "code": "Dragonfly-T3BszzQzoefL"
+ "code": "Dragonfly-T3BszzQzoefL",
+ "image_links": [
+  {
+   "thumb": "Biographies/Hlavaty/hlavaty.jpg",
+   "href": "Biographies/Hlavaty/pictdisplay"
+  }
+ ]
 }

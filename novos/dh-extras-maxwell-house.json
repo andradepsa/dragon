@@ -1,0 +1,215 @@
+{
+ "id": "DH-EXTRAS-MAXWELL-HOUSE",
+ "identifier": "DH-EXTRAS-MAXWELL-HOUSE",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Pictures from the visit to Maxwell's House",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "Map of the area",
+  "Picture of the house",
+  "The sign outside",
+  "Picture of the hall",
+  "Dining room",
+  "Maxwell's portrait",
+  "Tait's portrait",
+  "Family tree",
+  "Heriot Row house",
+  "Glenlair",
+  "Gt Stuart St house",
+  "Frances and Jane",
+  "Bedroom view",
+  "The Boy",
+  "1837 sketch",
+  "Basket making",
+  "Toby",
+  "Zoetrope",
+  "Horse",
+  "Glenlair",
+  "Stop at Newton",
+  "Arrival in Edinburgh",
+  "Edinburgh Academy",
+  "Glenlair pictures",
+  "Diabolo",
+  "Bricks",
+  "Playing at Glenlair",
+  "Homework",
+  "Aunt Jane",
+  "Chair",
+  "Ovals plate",
+  "Ovals",
+  "Notebook",
+  "Saturn Rings",
+  "Portrait with his mother",
+  "Portrait 3",
+  "Portrait 4",
+  "Watching dancing",
+  "Stair"
+ ],
+ "full_text": true,
+ "word_count": 82,
+ "links": [
+  {
+   "title": "Map of the area",
+   "href": "Edinburgh1834a/"
+  },
+  {
+   "title": "Picture of the house",
+   "href": "House/"
+  },
+  {
+   "title": "The sign outside",
+   "href": "Sign/"
+  },
+  {
+   "title": "Picture of the hall",
+   "href": "Hall/"
+  },
+  {
+   "title": "Dining room",
+   "href": "DiningRoom/"
+  },
+  {
+   "title": "Maxwell's portrait",
+   "href": "Maxwell/"
+  },
+  {
+   "title": "Tait's portrait",
+   "href": "Tait/"
+  },
+  {
+   "title": "Family tree",
+   "href": "Familytree/"
+  },
+  {
+   "title": "Heriot Row house",
+   "href": "Heriot_Row/"
+  },
+  {
+   "title": "Glenlair",
+   "href": "Glenlair84/"
+  },
+  {
+   "title": "Gt Stuart St house",
+   "href": "Gt_Stuart_St/"
+  },
+  {
+   "title": "Frances and Jane",
+   "href": "Frances-Jane/"
+  },
+  {
+   "title": "Bedroom view",
+   "href": "Bedroom/"
+  },
+  {
+   "title": "The Boy",
+   "href": "TheBoy/"
+  },
+  {
+   "title": "1837 sketch",
+   "href": "1837/"
+  },
+  {
+   "title": "Basket making",
+   "href": "Basketmaking/"
+  },
+  {
+   "title": "Toby",
+   "href": "Toby/"
+  },
+  {
+   "title": "Zoetrope",
+   "href": "Zoetrope/"
+  },
+  {
+   "title": "Horse",
+   "href": "Horse/"
+  },
+  {
+   "title": "Glenlair",
+   "href": "Glenlair13Oct/"
+  },
+  {
+   "title": "Stop at Newton",
+   "href": "Newton13Nov/"
+  },
+  {
+   "title": "Arrival in Edinburgh",
+   "href": "Ed18Nov/"
+  },
+  {
+   "title": "Edinburgh Academy",
+   "href": "Academy1828/"
+  },
+  {
+   "title": "Glenlair pictures",
+   "href": "Glenlair43/"
+  },
+  {
+   "title": "Diabolo",
+   "href": "Diabolo/"
+  },
+  {
+   "title": "Bricks",
+   "href": "Bricks/"
+  },
+  {
+   "title": "Playing at Glenlair",
+   "href": "Glenlair41/"
+  },
+  {
+   "title": "Homework",
+   "href": "GSTMax/"
+  },
+  {
+   "title": "Aunt Jane",
+   "href": "GSTJane/"
+  },
+  {
+   "title": "Chair",
+   "href": "Chair/"
+  },
+  {
+   "title": "Ovals plate",
+   "href": "MPaper/"
+  },
+  {
+   "title": "Ovals",
+   "href": "Ovals/"
+  },
+  {
+   "title": "Notebook",
+   "href": "Notebook2/"
+  },
+  {
+   "title": "Saturn Rings",
+   "href": "SaturnRings/"
+  },
+  {
+   "title": "Portrait with his mother",
+   "href": "TheBoy2/"
+  },
+  {
+   "title": "Portrait 3",
+   "href": "WithTop/"
+  },
+  {
+   "title": "Portrait 4",
+   "href": "Maxwell2/"
+  },
+  {
+   "title": "Watching dancing",
+   "href": "TheSea/"
+  },
+  {
+   "title": "Stair",
+   "href": "Stair/"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/Maxwell_House/index.html",
+ "categories": [],
+ "code": "Dragonfly-rER7GUavFQsE"
+}

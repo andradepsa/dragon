@@ -1,0 +1,21 @@
+{
+ "id": "DH-EXTRAS-ITEST",
+ "identifier": "DH-EXTRAS-ITEST",
+ "section": "Extras",
+ "type": "generic",
+ "title": "itest",
+ "subtitle": "There is also a treatment of Fitting invariants and MacRae's invariant. The author makes use of a modified notion of grade in the case where the ring is not nec…",
+ "meta": {},
+ "body": [
+  "There is also a treatment of Fitting invariants and MacRae's invariant. The author makes use of a modified notion of grade in the case where the ring is not necessarily Noetherian which enables him to obtain the main results without Noetherian restrictions on the ring. (When $R$ is not Noetherian, let $x_{1}, ... , x_{n}$ be indeterminates, let $R_{n} = R[x_{1}, ... , x_{n}]$ , and use sup grade $_{I}R_{n}E \\otimes _{\\mathbb{R}} R_{n}$ instead of grade $_{I}E$ . This agrees with grade $_{I}E$ in the Noetherian case.) It is this notion, together with the very elementary form of the treatment, which permits the generalisation.",
+  "$\\mathbb{R}$"
+ ],
+ "full_text": true,
+ "word_count": 105,
+ "links": [],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/itest/index.html",
+ "categories": [],
+ "code": "Dragonfly-NVVNTamAJUbq"
+}

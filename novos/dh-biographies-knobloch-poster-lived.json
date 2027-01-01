@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 30,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Knobloch/knobloch_1.jpg"
+ ],
  "source_path": "Biographies/Knobloch/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-TImrKRWfBF4h"
+ "code": "Dragonfly-TImrKRWfBF4h",
+ "image_links": []
 }

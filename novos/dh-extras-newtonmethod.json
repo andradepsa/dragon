@@ -1,0 +1,23 @@
+{
+ "id": "DH-EXTRAS-NEWTONMETHOD",
+ "identifier": "DH-EXTRAS-NEWTONMETHOD",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Newton's method",
+ "subtitle": "To find a zero of the function $y = f(x)$ , you give the computer a starting point $x_{0}$ . Then take the tangent to the curve $y = f(x)$ at this value of $x$ …",
+ "meta": {},
+ "body": [
+  "To find a zero of the function $y = f(x)$ , you give the computer a starting point $x_{0}$ . Then take the tangent to the curve $y = f(x)$ at this value of $x$ and take the point $x_{1}$ where this tangent meets the $x$ -axis. Then repeat the process.",
+  "It turns out that $x_1 =x_0 -\\Large\\frac{f(x_0}{f'(x_0)}$ where $f'$ is the derivative of $f$ ."
+ ],
+ "full_text": true,
+ "word_count": 66,
+ "links": [],
+ "images": [
+  "Diagrams/newtonmethod.gif"
+ ],
+ "image_links": [],
+ "source_path": "Extras/NewtonMethod/index.html",
+ "categories": [],
+ "code": "Dragonfly-z9RgpFvFpbUG"
+}

@@ -24,8 +24,11 @@
  "full_text": true,
  "word_count": 142,
  "links": [],
- "images": [],
+ "images": [
+  "Diagrams/apollonius.jpg"
+ ],
  "source_path": "Extras/Apollonius_circles/index.html",
  "categories": [],
- "code": "Dragonfly-sofZsTfcaWXi"
+ "code": "Dragonfly-sofZsTfcaWXi",
+ "image_links": []
 }

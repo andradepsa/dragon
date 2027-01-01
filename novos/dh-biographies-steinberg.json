@@ -250,8 +250,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Steinberg/steinberg.jpg"
+ ],
  "source_path": "Biographies/Steinberg/index.html",
  "categories": [],
- "code": "Dragonfly-sbzmv3iftgOF"
+ "code": "Dragonfly-sbzmv3iftgOF",
+ "image_links": [
+  {
+   "thumb": "Biographies/Steinberg/steinberg.jpg",
+   "href": "Biographies/Steinberg/pictdisplay"
+  }
+ ]
 }

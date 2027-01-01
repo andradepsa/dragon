@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 55,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Steinberg_Maria/steinberg_maria_1.jpg"
+ ],
  "source_path": "Biographies/Steinberg_Maria/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-rOkDo5CwYMOv"
+ "code": "Dragonfly-rOkDo5CwYMOv",
+ "image_links": []
 }

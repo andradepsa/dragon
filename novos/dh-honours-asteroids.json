@@ -1,0 +1,1785 @@
+{
+ "id": "DH-HONOURS-ASTEROIDS",
+ "identifier": "DH-HONOURS-ASTEROIDS",
+ "section": "Honours",
+ "type": "generic",
+ "title": "Asteroid names",
+ "subtitle": "Of the millions of asteroids in the asteroid belt between the orbits of Mars and Jupiter, about 900,000 have been given a number. Of these, about 26,000 have be…",
+ "meta": {},
+ "body": [
+  "Of the millions of asteroids in the asteroid belt between the orbits of Mars and Jupiter, about 900,000 have been given a number. Of these, about 26,000 have been given a name, and of these, more that 100 are named after people in our archive.",
+  "Curiously, Al-Khwarizmi has two asteroids named after him.",
+  "Click on the name to see the Dragon History biography, and for more information about the asteroid, either click on W for a Wikipedia entry (in several possible languages) which gives the discoverer and some other details, or SR for Space Reference information which gives mostly orbital information.",
+  "Mathematician",
+  "Asteroid",
+  "Wiki",
+  "pedia",
+  "Space",
+  "reference",
+  "Ernst Abbe",
+  "5224 Abbe",
+  "W",
+  "SR",
+  "John Couch Adams",
+  "1996 Adams",
+  "W",
+  "SR",
+  "Maria Gaetana Agnesi",
+  "16765 Agnesi",
+  "W",
+  "SR",
+  "Al-Bīrūnī",
+  "9936 Al-Biruni",
+  "W",
+  "SR",
+  "Al-Farabi",
+  "7057 Al-Fārābī",
+  "W",
+  "SR",
+  "Al-Khwārizmī",
+  "11156 Al-Khwarismi",
+  "W",
+  "SR",
+  "Al-Khwārizmī",
+  "13498 Al Chwarizmi",
+  "W",
+  "SR",
+  "Al-Haytham",
+  "59239 Alhazen",
+  "W",
+  "SR",
+  "Al-Sufi",
+  "12621 Alsufi",
+  "W",
+  "SR",
+  "Al-Ṭūsī",
+  "7058 Al-Ṭūsī",
+  "W",
+  "SR",
+  "Hannes Alfvén",
+  "1778 Alfvén",
+  "W",
+  "SR",
+  "Anaximander",
+  "6006 Anaximandros",
+  "W",
+  "SR",
+  "Peter Apian",
+  "19139 Apian",
+  "W",
+  "SR",
+  "François Arago",
+  "1005 Arago",
+  "W",
+  "SR",
+  "Archimedes of Syracuse",
+  "3600 Archimedes",
+  "W",
+  "SR",
+  "Aristarchus of Samos",
+  "3999 Aristarchus",
+  "W",
+  "SR",
+  "Aristotle",
+  "6123 Aristotle",
+  "W",
+  "SR",
+  "Stefan Banach",
+  "16856 Banach",
+  "W",
+  "SR",
+  "Friedrich Bessel",
+  "1552 Bessel",
+  "W",
+  "SR",
+  "Hans Bethe",
+  "30828 Bethe",
+  "W",
+  "SR",
+  "Niels Bohr",
+  "3948 Bohr",
+  "W",
+  "SR",
+  "Max Born",
+  "13954 Born",
+  "W",
+  "SR",
+  "James Bradley",
+  "2383 Bradley",
+  "W",
+  "SR",
+  "Tycho Brahe",
+  "1677 Tycho Brahe",
+  "W",
+  "SR",
+  "Filippo Brunelleschi",
+  "6055 Brunelleschi",
+  "W",
+  "SR",
+  "Giordano Bruno",
+  "5148 Giordano",
+  "W",
+  "SR",
+  "Annie Jump Cannon",
+  "1120 Cannonia",
+  "W",
+  "SR",
+  "Anders Celsius",
+  "4169 Celsius",
+  "W",
+  "SR",
+  "Pafnuti Chebyshev",
+  "2010 Chebyshev",
+  "W",
+  "SR",
+  "Shiing-Shen Chern",
+  "29552 Chern",
+  "W",
+  "SR",
+  "Giuseppe Colombo",
+  "10387 Bepicolombo",
+  "W",
+  "SR",
+  "Nicolaus Copernicus",
+  "1322 Coppernicus",
+  "W",
+  "SR",
+  "Jean d'Alembert",
+  "5956 d'Alembert",
+  "W",
+  "SR",
+  "Christian Doppler",
+  "3905 Doppler",
+  "W",
+  "SR",
+  "Albert Einstein",
+  "2001 Einstein",
+  "W",
+  "SR",
+  "Émile Mathieu",
+  "27947 Emilemathieu",
+  "W",
+  "SR",
+  "Johann Encke",
+  "9134 Encke",
+  "W",
+  "SR",
+  "Loránd Eötvös",
+  "12301 Eötvös",
+  "W",
+  "SR",
+  "Eratosthenes",
+  "3251 Eratosthenes",
+  "W",
+  "SR",
+  "Euclid",
+  "4354 Euclides",
+  "W",
+  "SR",
+  "Leonhard Euler",
+  "2002 Euler",
+  "W",
+  "SR",
+  "Michael Faraday",
+  "37582 Faraday",
+  "W",
+  "SR",
+  "Enrico Fermi",
+  "8103 Fermi",
+  "W",
+  "SR",
+  "Richard Feynman",
+  "7495 Feynman",
+  "W",
+  "SR",
+  "Leonardo Fibonacci",
+  "6765 Fibonacci",
+  "W",
+  "SR",
+  "Léon Foucault",
+  "5668 Foucault",
+  "W",
+  "SR",
+  "Benjamin Franklin",
+  "5102 Benfranklin",
+  "W",
+  "SR",
+  "Gottlob Frege",
+  "21665 Frege",
+  "W",
+  "SR",
+  "Hans Freudenthal",
+  "9689 Freudenthal",
+  "W",
+  "SR",
+  "Galileo Galilei",
+  "697 Galilea",
+  "W",
+  "SR",
+  "Martin Gardner",
+  "2587 Gardner",
+  "W",
+  "SR",
+  "Carl Friedrich Gauss",
+  "1001 Gaussia",
+  "W",
+  "SR",
+  "Gu Chaohao",
+  "171448 Gu Chaohao",
+  "W",
+  "SR",
+  "Guo Shoujing",
+  "2012 Guo Shou-Jing",
+  "W",
+  "SR",
+  "Edmond Halley",
+  "2688 Halley",
+  "W",
+  "SR",
+  "Stephen Hawking",
+  "7672 Hawking",
+  "W",
+  "SR",
+  "Werner Heisenberg",
+  "13149 Heisenberg",
+  "W",
+  "SR",
+  "Caroline Lucretia Herschel",
+  "281 Lucretia",
+  "W",
+  "SR",
+  "William Herschel",
+  "2000 Herschel",
+  "W",
+  "SR",
+  "Heinrich Hertz",
+  "16761 Hertz",
+  "W",
+  "SR",
+  "George William Hill",
+  "1642 Hill",
+  "W",
+  "SR",
+  "Hipparchus",
+  "4000 Hipparchus",
+  "W",
+  "SR",
+  "Jeremiah Horrocks",
+  "3078 Horrocks",
+  "W",
+  "SR",
+  "Edwin Hubble",
+  "2069 Hubble",
+  "W",
+  "SR",
+  "Christiaan Huygens",
+  "2801 Huygens",
+  "W",
+  "SR",
+  "Hypatia",
+  "238 Hypatia",
+  "W",
+  "SR",
+  "Johannes Kepler",
+  "1134 Kepler",
+  "W",
+  "SR",
+  "Omar Khayyám",
+  "3095 Omarkhayyam",
+  "W",
+  "SR",
+  "Donald Knuth",
+  "21656 Knuth",
+  "W",
+  "SR",
+  "Sofia Kovalevskaya",
+  "1859 Kovalevskaya",
+  "W",
+  "SR",
+  "Joseph-Louis Lagrange",
+  "1006 Lagrangea",
+  "W",
+  "SR",
+  "Johann Heinrich Lambert",
+  "187 Lamberta",
+  "W",
+  "SR",
+  "Pierre-Simon Laplace",
+  "4628 Laplace",
+  "W",
+  "SR",
+  "Georges Lemaître",
+  "1565 Lemaitre",
+  "W",
+  "SR",
+  "Urbain Le Verrier",
+  "1997 Leverrier",
+  "W",
+  "SR",
+  "Charles Dodgson",
+  "6984 Lewiscarroll",
+  "W",
+  "SR",
+  "Nikolai Lobachevsky",
+  "1858 Lobachevskij",
+  "W",
+  "SR",
+  "Benoît Mandelbrot",
+  "27500 Mandelbrot",
+  "W",
+  "SR",
+  "James Clerk Maxwell",
+  "12760 Maxwell",
+  "W",
+  "SR",
+  "Gerardus Mercator",
+  "4798 Mercator",
+  "W",
+  "SR",
+  "Hermann Minkowski",
+  "12493 Minkowski",
+  "W",
+  "SR",
+  "Maria Mitchell",
+  "1455 Mitchella",
+  "W",
+  "SR",
+  "August Möbius",
+  "28516 Möbius",
+  "W",
+  "SR",
+  "Simon Newcomb",
+  "855 Newcombia",
+  "W",
+  "SR",
+  "Isaac Newton",
+  "8000 Isaac Newton",
+  "W",
+  "SR",
+  "Nicomachus",
+  "8128 Nicomachus",
+  "W",
+  "SR",
+  "Ernst Öpik",
+  "2099 Öpik",
+  "W",
+  "SR",
+  "Wolfgang Pauli",
+  "13093 Wolfgangpauli",
+  "W",
+  "SR",
+  "Grigori Perelman",
+  "50033 Perelman",
+  "W",
+  "SR",
+  "Giuseppe Piazzi",
+  "1000 Piazzia",
+  "W",
+  "SR",
+  "Max Planck",
+  "1069 Planckia",
+  "W",
+  "SR",
+  "Plato",
+  "5451 Plato",
+  "W",
+  "SR",
+  "Ptolemy",
+  "4001 Ptolemaeus",
+  "W",
+  "SR",
+  "Pythagoras",
+  "6143 Pythagoras",
+  "W",
+  "SR",
+  "Adolphe Quetelet",
+  "1239 Queteleta",
+  "W",
+  "SR",
+  "Adam Ries",
+  "7655 Adamries",
+  "W",
+  "SR",
+  "Édouard Roche",
+  "38237 Roche",
+  "W",
+  "SR",
+  "Johannes Rydberg",
+  "10506 Rydberg",
+  "W",
+  "SR",
+  "Erwin Schrödinger",
+  "13092 Schrödinger",
+  "W",
+  "SR",
+  "Karl Schwarzschild",
+  "837 Schwarzschilda",
+  "W",
+  "SR",
+  "Harlow Shapley",
+  "1123 Shapleya",
+  "W",
+  "SR",
+  "Willem de Sitter",
+  "1686 De Sitter",
+  "W",
+  "SR",
+  "Arnold Sommerfeld",
+  "32809 Sommerfeld",
+  "W",
+  "SR",
+  "Thales",
+  "6001 Thales",
+  "W",
+  "SR",
+  "Thorvald Nicolai Thiele",
+  "843 Nicolaia",
+  "W",
+  "SR",
+  "Ulugh Beg",
+  "2439 Ulugbek",
+  "W",
+  "SR",
+  "Karl Weierstrass",
+  "14100 Weierstrass",
+  "W",
+  "SR",
+  "Andrew Wiles",
+  "9999 Wiles",
+  "W",
+  "SR",
+  "Christopher Wren",
+  "3062 Wren",
+  "W",
+  "SR",
+  "Zu Chongzhi",
+  "1888 Zu Chong-Zhi",
+  "W",
+  "SR",
+  "Fritz Zwicky",
+  "1803 Zwicky",
+  "W",
+  "SR"
+ ],
+ "full_text": true,
+ "word_count": 775,
+ "links": [
+  {
+   "title": "Al-Khwarizmi",
+   "href": "../../Biographies/Al-Khwarizmi/"
+  },
+  {
+   "title": "Ernst Abbe",
+   "href": "../../Biographies/Abbe/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(5224)_Abbe"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/5224-abbe-1982-dx3"
+  },
+  {
+   "title": "John Couch Adams",
+   "href": "../../Biographies/Adams/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1996_Adams"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1996-adams-1961-ua"
+  },
+  {
+   "title": "Maria Gaetana Agnesi",
+   "href": "../../Biographies/Agnesi/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/16765_Agnesi"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/16765-agnesi-1996-ua"
+  },
+  {
+   "title": "Al-Bīrūnī",
+   "href": "../../Biographies/Al-Biruni/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/9936_Al-Biruni"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/9936-al-biruni-1986-pn4"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(7057)_Al-F%C4%81r%C4%81b%C4%AB"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/7057-al-farabi-1990-ql2"
+  },
+  {
+   "title": "W",
+   "href": "https://it.wikipedia.org/wiki/11156_Al-Khwarismi"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/11156-al-khwarismi-1997-yp14"
+  },
+  {
+   "title": "W",
+   "href": "https://it.wikipedia.org/wiki/13498_Al_Chwarizmi"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/13498-al-chwarizmi-1986-px"
+  },
+  {
+   "title": "Al-Haytham",
+   "href": "../../Biographies/Al-Haytham/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(59239)_Alhazen"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/12621_Alsufi"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/12621-alsufi-6585-p-l"
+  },
+  {
+   "title": "Al-Ṭūsī",
+   "href": "../../Biographies/Al-Tusi_Sharaf/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(7058)_Al-%E1%B9%AC%C5%ABs%C4%AB"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/7058-al-tusi-1990-sn1"
+  },
+  {
+   "title": "Hannes Alfvén",
+   "href": "../../Biographies/Alfven/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1778_Alfvén"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1778-alfven-4506-p-l"
+  },
+  {
+   "title": "Anaximander",
+   "href": "../../Biographies/Anaximander/"
+  },
+  {
+   "title": "W",
+   "href": "https://es.wikipedia.org/wiki/(6006)_Anaximandros"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/6006-anaximandros-1989-gb4"
+  },
+  {
+   "title": "Peter Apian",
+   "href": "../../Biographies/Apianus/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/19139_Apian"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/19139-apian-1989-gj8"
+  },
+  {
+   "title": "François Arago",
+   "href": "../../Biographies/Arago/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1005_Arago"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1005-arago-a923-rs"
+  },
+  {
+   "title": "Archimedes of Syracuse",
+   "href": "../../Biographies/Archimedes/"
+  },
+  {
+   "title": "W",
+   "href": "https://es.wikipedia.org/wiki/(3600)_Archimedes"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3600-archimedes-1978-sl7"
+  },
+  {
+   "title": "Aristarchus of Samos",
+   "href": "../../Biographies/Aristarchus/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(3999)_Aristarque"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3999-aristarchus-1989-al"
+  },
+  {
+   "title": "Aristotle",
+   "href": "../../Biographies/Aristotle/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(6123)_Aristote"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/6123-aristoteles-1987-sh2"
+  },
+  {
+   "title": "Stefan Banach",
+   "href": "../../Biographies/Banach/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(16856)_Banach"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/16856-banach-1997-ye8"
+  },
+  {
+   "title": "Friedrich Bessel",
+   "href": "../../Biographies/Bessel/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1552 Bessel"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1552-bessel-1938-de1"
+  },
+  {
+   "title": "Hans Bethe",
+   "href": "../../Biographies/Bethe/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(30828)_Bethe"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/30828-bethe-1990-tk4"
+  },
+  {
+   "title": "Niels Bohr",
+   "href": "../../Biographies/Bohr_Niels/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(3948)_Bohr"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3948-bohr-1985-rf"
+  },
+  {
+   "title": "Max Born",
+   "href": "../../Biographies/Born/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(13954)_Born"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/13954-born-1990-tf8"
+  },
+  {
+   "title": "James Bradley",
+   "href": "../../Biographies/Bradley/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(2383)_Bradley"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2383-bradley-1981-gn"
+  },
+  {
+   "title": "Tycho Brahe",
+   "href": "../../Biographies/Brahe/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1677 Tycho Brahe"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1677-tycho-brahe-1940-ro"
+  },
+  {
+   "title": "Filippo Brunelleschi",
+   "href": "../../Biographies/Brunelleschi/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(6055)_Brunelleschi"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/6055-brunelleschi-2158-t-3"
+  },
+  {
+   "title": "Giordano Bruno",
+   "href": "../../Biographies/Bruno_Giordano/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/5148 Giordano"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/5148-giordano-5557-p-l"
+  },
+  {
+   "title": "Annie Jump Cannon",
+   "href": "../../Biographies/Cannon/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1120 Cannonia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1120-cannonia-1928-rv"
+  },
+  {
+   "title": "Anders Celsius",
+   "href": "../../Biographies/Celsius/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(4169)_Celsius"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/4169-celsius-1980-fo3"
+  },
+  {
+   "title": "Pafnuti Chebyshev",
+   "href": "../../Biographies/Chebyshev/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/2010 Chebyshev"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2010-chebyshev-1969-tl4"
+  },
+  {
+   "title": "Shiing-Shen Chern",
+   "href": "../../Biographies/Chern/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(29552)_Chern"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/29552-chern-1998-cs2"
+  },
+  {
+   "title": "Giuseppe Colombo",
+   "href": "../../Biographies/Colombo/"
+  },
+  {
+   "title": "W",
+   "href": "https://it.wikipedia.org/wiki/10387_Bepicolombo"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/10387-bepicolombo-1996-uq"
+  },
+  {
+   "title": "Nicolaus Copernicus",
+   "href": "../../Biographies/Copernicus/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1322 Coppernicus"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1322-coppernicus-1934-la"
+  },
+  {
+   "title": "Jean d'Alembert",
+   "href": "../../Biographies/DAlembert/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(5956)_d%27Alembert"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/5956-dalembert-1988-cf5"
+  },
+  {
+   "title": "Christian Doppler",
+   "href": "../../Biographies/Doppler/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/3905 Doppler"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3905-doppler-1984-qo"
+  },
+  {
+   "title": "Albert Einstein",
+   "href": "../../Biographies/Einstein/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/2001 Einstein"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2001-einstein-1973-eb"
+  },
+  {
+   "title": "Émile Mathieu",
+   "href": "../../Biographies/Mathieu_Emile/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(27947)_Emilemathieu"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/27947-emilemathieu-1997-nh3"
+  },
+  {
+   "title": "Johann Encke",
+   "href": "../../Biographies/Encke/"
+  },
+  {
+   "title": "W",
+   "href": "https://it.wikipedia.org/wiki/9134_Encke"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/9134-encke-4822-p-l"
+  },
+  {
+   "title": "Loránd Eötvös",
+   "href": "../../Biographies/Eotvos/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(12301)_E%C3%B6tv%C3%B6s"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/12301-eotvos-1991-rr12"
+  },
+  {
+   "title": "Eratosthenes",
+   "href": "../../Biographies/Eratosthenes/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(3251)_%C3%89ratosth%C3%A8ne"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3251-eratosthenes-6536-p-l"
+  },
+  {
+   "title": "Euclid",
+   "href": "../../Biographies/Euclid/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/4354 Euclides"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/4354-euclides-2142-p-l"
+  },
+  {
+   "title": "Leonhard Euler",
+   "href": "../../Biographies/Euler/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/2002 Euler"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2002-euler-1973-qq1"
+  },
+  {
+   "title": "Michael Faraday",
+   "href": "../../Biographies/Faraday/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(37582)_Faraday"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/37582-faraday-1990-tt3"
+  },
+  {
+   "title": "Enrico Fermi",
+   "href": "../../Biographies/Fermi/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(8103)_Fermi"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/8103-fermi-1994-be"
+  },
+  {
+   "title": "Richard Feynman",
+   "href": "../../Biographies/Feynman/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(7495)_Feynman"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/7495-feynman-1995-ws4"
+  },
+  {
+   "title": "Leonardo Fibonacci",
+   "href": "../../Biographies/Fibonacci/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(6765)_Fibonacci"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/6765-fibonacci-1982-bq2"
+  },
+  {
+   "title": "Léon Foucault",
+   "href": "../../Biographies/Foucault/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(5668)_Foucault"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/5668-foucault-1984-fu"
+  },
+  {
+   "title": "Benjamin Franklin",
+   "href": "../../Biographies/Franklin_Benjamin/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(5102)_Benfranklin"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/5102-benfranklin-1986-rd1"
+  },
+  {
+   "title": "Gottlob Frege",
+   "href": "../../Biographies/Frege/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(21665)_Frege"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/21665-frege-1999-rr1"
+  },
+  {
+   "title": "Hans Freudenthal",
+   "href": "../../Biographies/Freudenthal/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(9689)_Freudenthal"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/9689-freudenthal-4831-p-l"
+  },
+  {
+   "title": "Galileo Galilei",
+   "href": "../../Biographies/Galileo/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/697 Galilea"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/697-galilea-a910-cl"
+  },
+  {
+   "title": "Martin Gardner",
+   "href": "../../Biographies/Gardner/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(2587)_Gardner"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2587-gardner-1980-oh"
+  },
+  {
+   "title": "Carl Friedrich Gauss",
+   "href": "../../Biographies/Gauss/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1001 Gaussia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1001-gaussia-a923-pd"
+  },
+  {
+   "title": "Gu Chaohao",
+   "href": "../../Biographies/Gu_Chaohao/"
+  },
+  {
+   "title": "W",
+   "href": "https://ro.wikipedia.org/wiki/171448_Guchaohao"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/171448-guchaohao-2007-rd147"
+  },
+  {
+   "title": "Guo Shoujing",
+   "href": "../../Biographies/Guo_Shoujing/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/2012 Guo Shou-Jing"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2012-guo-shou-jing-1964-te2"
+  },
+  {
+   "title": "Edmond Halley",
+   "href": "../../Biographies/Halley/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(2688)_Halley"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2688-halley-1982-hg1"
+  },
+  {
+   "title": "Stephen Hawking",
+   "href": "../../Biographies/Hawking/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(7672)_Hawking"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/7672-hawking-1995-uo2"
+  },
+  {
+   "title": "Werner Heisenberg",
+   "href": "../../Biographies/Heisenberg/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(13149)_Heisenberg"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/13149-heisenberg-1995-ef8"
+  },
+  {
+   "title": "Caroline Lucretia Herschel",
+   "href": "../../Biographies/Herschel_Caroline/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/281 Lucretia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/281-lucretia-a888-uc"
+  },
+  {
+   "title": "William Herschel",
+   "href": "../../Biographies/Herschel_William/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/2000 Herschel"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2000-herschel-1960-oa"
+  },
+  {
+   "title": "Heinrich Hertz",
+   "href": "../../Biographies/Hertz_Heinrich/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(16761)_Hertz"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/16761-hertz-1996-te8"
+  },
+  {
+   "title": "George William Hill",
+   "href": "../../Biographies/Hill/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(1642)_Hill"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1642-hill-1951-ru"
+  },
+  {
+   "title": "Hipparchus",
+   "href": "../../Biographies/Hipparchus/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/4000 Hipparchus"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/4000-hipparchus-1989-av"
+  },
+  {
+   "title": "Jeremiah Horrocks",
+   "href": "../../Biographies/Horrocks/"
+  },
+  {
+   "title": "W",
+   "href": "https://it.wikipedia.org/wiki/3078_Horrocks"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3078-horrocks-1984-fg"
+  },
+  {
+   "title": "Edwin Hubble",
+   "href": "../../Biographies/Hubble/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/2069 Hubble"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2069-hubble-1955-ft"
+  },
+  {
+   "title": "Christiaan Huygens",
+   "href": "../../Biographies/Huygens/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(2801)_Huygens"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2801-huygens-1935-su1"
+  },
+  {
+   "title": "Hypatia",
+   "href": "../../Biographies/Hypatia/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/238 Hypatia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/238-hypatia-a884-na"
+  },
+  {
+   "title": "Johannes Kepler",
+   "href": "../../Biographies/Kepler/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1134 Kepler"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1134-kepler-1929-sa"
+  },
+  {
+   "title": "Omar Khayyám",
+   "href": "../../Biographies/Khayyam/"
+  },
+  {
+   "title": "W",
+   "href": "https://it.wikipedia.org/wiki/3095_Omarkhayyam"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3095-omarkhayyam-1980-rt2"
+  },
+  {
+   "title": "Donald Knuth",
+   "href": "../../Biographies/Knuth/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(21656)_Knuth"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/21656-knuth-1999-px1"
+  },
+  {
+   "title": "Sofia Kovalevskaya",
+   "href": "../../Biographies/Kovalevskaya/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1859 Kovalevskaya"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1859-kovalevskaya-1972-rs2"
+  },
+  {
+   "title": "Joseph-Louis Lagrange",
+   "href": "../../Biographies/Lagrange/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1006 Lagrangea"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1006-lagrangea-a923-ru"
+  },
+  {
+   "title": "Johann Heinrich Lambert",
+   "href": "../../Biographies/Lambert/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/187 Lamberta"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/187-lamberta-a878-gb"
+  },
+  {
+   "title": "Pierre-Simon Laplace",
+   "href": "../../Biographies/Laplace/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(4628)_Laplace"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/4628-laplace-1986-ru4"
+  },
+  {
+   "title": "Georges Lemaître",
+   "href": "../../Biographies/Lemaitre/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1565 Lemaitre"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1565-lemaitre-1948-wa"
+  },
+  {
+   "title": "Urbain Le Verrier",
+   "href": "../../Biographies/Le_Verrier/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1997 Leverrier"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1997-leverrier-1963-rc"
+  },
+  {
+   "title": "Charles Dodgson",
+   "href": "../../Biographies/Dodgson/"
+  },
+  {
+   "title": "W",
+   "href": "https://ro.wikipedia.org/wiki/6984_Lewiscarroll"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/6984-lewiscarroll-1994-ao"
+  },
+  {
+   "title": "Nikolai Lobachevsky",
+   "href": "../../Biographies/Lobachevsky/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1858 Lobachevskij"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1858-lobachevskij-1972-ql"
+  },
+  {
+   "title": "Benoît Mandelbrot",
+   "href": "../../Biographies/Mandelbrot/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(27500)_Mandelbrot"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/27500-mandelbrot-2000-gw132"
+  },
+  {
+   "title": "James Clerk Maxwell",
+   "href": "../../Biographies/Maxwell/"
+  },
+  {
+   "title": "W",
+   "href": "https://fi.wikipedia.org/wiki/12760_Maxwell"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/12760-maxwell-1993-tx26"
+  },
+  {
+   "title": "Gerardus Mercator",
+   "href": "../../Biographies/Mercator_Gerardus/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(4798)_Mercator"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/4798-mercator-1989-su1"
+  },
+  {
+   "title": "Hermann Minkowski",
+   "href": "../../Biographies/Minkowski/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(12493)_Minkowski"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/12493-minkowski-1997-pm1"
+  },
+  {
+   "title": "Maria Mitchell",
+   "href": "../../Biographies/Mitchell_Maria/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1455 Mitchella"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1455-mitchella-1937-lf"
+  },
+  {
+   "title": "August Möbius",
+   "href": "../../Biographies/Mobius/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(28516)_M%C3%B6bius"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/28516-mobius-2000-dq3"
+  },
+  {
+   "title": "Simon Newcomb",
+   "href": "../../Biographies/Newcomb/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/855 Newcombia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/855-newcombia-a916-gp"
+  },
+  {
+   "title": "Isaac Newton",
+   "href": "../../Biographies/Newton/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(8000)_Isaac_Newton"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/8000-isaac-newton-1986-rl5"
+  },
+  {
+   "title": "Nicomachus",
+   "href": "../../Biographies/Nicomachus/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(8128)_Nicomachus"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/8128-nicomachus-1967-jp"
+  },
+  {
+   "title": "Ernst Öpik",
+   "href": "../../Biographies/Opik/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/2099 Öpik"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2099-opik-1977-vb"
+  },
+  {
+   "title": "Wolfgang Pauli",
+   "href": "../../Biographies/Pauli/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/XXX"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/YYY"
+  },
+  {
+   "title": "Grigori Perelman",
+   "href": "../../Biographies/Perelman/"
+  },
+  {
+   "title": "W",
+   "href": "https://fr.wikipedia.org/wiki/(50033)_Perelman"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/50033-perelman-2000-af48"
+  },
+  {
+   "title": "Giuseppe Piazzi",
+   "href": "../../Biographies/Piazzi/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1000 Piazzia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1000-piazzia-a923-pf"
+  },
+  {
+   "title": "Max Planck",
+   "href": "../../Biographies/Planck/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1069 Planckia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1069-planckia-1927-bc"
+  },
+  {
+   "title": "Plato",
+   "href": "../../Biographies/Plato/"
+  },
+  {
+   "title": "W",
+   "href": "https://es.wikipedia.org/wiki/(5451)_Plato"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/5451-plato-4598-p-l"
+  },
+  {
+   "title": "Ptolemy",
+   "href": "../../Biographies/Ptolemy/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/4001 Ptolemaeus"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/4001-ptolemaeus-1949-pv"
+  },
+  {
+   "title": "Pythagoras",
+   "href": "../../Biographies/Pythagoras/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(6143)_Pythagoras"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/6143-pythagoras-1993-jv"
+  },
+  {
+   "title": "Adolphe Quetelet",
+   "href": "../../Biographies/Quetelet/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1239 Queteleta"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1239-queteleta-1932-cb"
+  },
+  {
+   "title": "Adam Ries",
+   "href": "../../Biographies/Ries/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/7655 Adamries"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/7655-adamries-1991-ym1"
+  },
+  {
+   "title": "Édouard Roche",
+   "href": "../../Biographies/Roche/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(38237)_Roche"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/38237-roche-1999-of"
+  },
+  {
+   "title": "Johannes Rydberg",
+   "href": "../../Biographies/Rydberg/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(10506)_Rydberg"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/10506-rydberg-1988-cw4"
+  },
+  {
+   "title": "Erwin Schrödinger",
+   "href": "../../Biographies/Schrodinger/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(13092)_Schr%C3%B6dinger"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/13092-schrodinger-1992-ss16"
+  },
+  {
+   "title": "Karl Schwarzschild",
+   "href": "../../Biographies/Schwarzschild/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/837 Schwarzschilda"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/837-schwarzschilda-a916-sk"
+  },
+  {
+   "title": "Harlow Shapley",
+   "href": "../../Biographies/Shapley_Harlow/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1123 Shapleya"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1123-shapleya-1928-st"
+  },
+  {
+   "title": "Willem de Sitter",
+   "href": "../../Biographies/Sitter/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(1686)_De_Sitter"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1686-de-sitter-1935-sr1"
+  },
+  {
+   "title": "Arnold Sommerfeld",
+   "href": "../../Biographies/Sommerfeld/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(32809)_Sommerfeld"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/32809-sommerfeld-1990-tj10"
+  },
+  {
+   "title": "Thales",
+   "href": "../../Biographies/Thales/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(6001)_Thales"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/6001-thales-1988-cp2"
+  },
+  {
+   "title": "Thorvald Nicolai Thiele",
+   "href": "../../Biographies/Thiele/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/843 Nicolaia"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/843-nicolaia-a916-so"
+  },
+  {
+   "title": "Ulugh Beg 2439 Ulugbek W",
+   "href": "../../Biographies/Ulugh_Beg/"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/2439-ulugbek-1977-qx2"
+  },
+  {
+   "title": "Karl Weierstrass",
+   "href": "../../Biographies/Weierstrass/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(14100)_Weierstrass"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/14100-weierstrass-1997-rq5"
+  },
+  {
+   "title": "Andrew Wiles",
+   "href": "../../Biographies/Wiles/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/9999 Wiles"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/9999-wiles-4196-t-2"
+  },
+  {
+   "title": "Christopher Wren",
+   "href": "../../Biographies/Wren/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(3062)_Wren"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/3062-wren-1982-xc"
+  },
+  {
+   "title": "Zu Chongzhi",
+   "href": "../../Biographies/Zu_Chongzhi/"
+  },
+  {
+   "title": "W",
+   "href": "https://de.wikipedia.org/wiki/(1888)_Zu_Chong-Zhi"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1888-zu-chong-zhi-1964-vo1"
+  },
+  {
+   "title": "Fritz Zwicky",
+   "href": "../../Biographies/Zwicky/"
+  },
+  {
+   "title": "W",
+   "href": "https://en.wikipedia.org/wiki/1803 Zwicky"
+  },
+  {
+   "title": "SR",
+   "href": "https://www.spacereference.org/asteroid/1803-zwicky-1967-ca"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Honours/Asteroids/index.html",
+ "categories": [],
+ "code": "Dragonfly-WAI71p5vrMNJ"
+}

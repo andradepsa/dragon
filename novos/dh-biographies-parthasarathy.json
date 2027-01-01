@@ -393,8 +393,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Parthasarathy/parthasarathy.jpg"
+ ],
  "source_path": "Biographies/Parthasarathy/index.html",
  "categories": [],
- "code": "Dragonfly-9KaYvVYvGYGc"
+ "code": "Dragonfly-9KaYvVYvGYGc",
+ "image_links": [
+  {
+   "thumb": "Biographies/Parthasarathy/parthasarathy.jpg",
+   "href": "Biographies/Parthasarathy/pictdisplay"
+  }
+ ]
 }

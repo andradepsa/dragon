@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 42,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Henderson/henderson_1.jpg"
+ ],
  "source_path": "Biographies/Henderson/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-vJVNZ8tLNwsv"
+ "code": "Dragonfly-vJVNZ8tLNwsv",
+ "image_links": []
 }

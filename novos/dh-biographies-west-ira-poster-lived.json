@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 59,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/West_Ira/west_ira_1.jpg"
+ ],
  "source_path": "Biographies/West_Ira/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-D3Q4mYLvJIR2"
+ "code": "Dragonfly-D3Q4mYLvJIR2",
+ "image_links": []
 }

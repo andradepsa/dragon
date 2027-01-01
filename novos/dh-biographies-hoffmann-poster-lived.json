@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 60,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Hoffmann/hoffmann_1.jpg"
+ ],
  "source_path": "Biographies/Hoffmann/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-wZ0c5Qb4cRJn"
+ "code": "Dragonfly-wZ0c5Qb4cRJn",
+ "image_links": []
 }

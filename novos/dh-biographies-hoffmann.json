@@ -266,8 +266,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Hoffmann/hoffmann.jpg"
+ ],
  "source_path": "Biographies/Hoffmann/index.html",
  "categories": [],
- "code": "Dragonfly-cOyvMnkyhcJD"
+ "code": "Dragonfly-cOyvMnkyhcJD",
+ "image_links": [
+  {
+   "thumb": "Biographies/Hoffmann/hoffmann.jpg",
+   "href": "Biographies/Hoffmann/pictdisplay"
+  }
+ ]
 }

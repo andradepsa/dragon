@@ -153,8 +153,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Lazar/lazar.jpg"
+ ],
  "source_path": "Biographies/Lazar/index.html",
  "categories": [],
- "code": "Dragonfly-ptKB6Gb85gIH"
+ "code": "Dragonfly-ptKB6Gb85gIH",
+ "image_links": [
+  {
+   "thumb": "Biographies/Lazar/lazar.jpg",
+   "href": "Biographies/Lazar/pictdisplay"
+  }
+ ]
 }

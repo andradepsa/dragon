@@ -1,0 +1,65 @@
+{
+ "id": "DH-EXTRAS-FRANCESCA",
+ "identifier": "DH-EXTRAS-FRANCESCA",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Paintings of Piero della Francesca",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "San Sepolcro alterpiece",
+  "Baptism of Christ",
+  "True Cross frescos",
+  "Flagellation of Christ",
+  "Resurrection of Christ",
+  "Madonna del Parto",
+  "Madonna di Senigallia",
+  "Montefeltro Altarpiece",
+  "Urbino portraits"
+ ],
+ "full_text": true,
+ "word_count": 25,
+ "links": [
+  {
+   "title": "San Sepolcro alterpiece",
+   "href": "altar/"
+  },
+  {
+   "title": "Baptism of Christ",
+   "href": "baptism/"
+  },
+  {
+   "title": "True Cross frescos",
+   "href": "cross/"
+  },
+  {
+   "title": "Flagellation of Christ",
+   "href": "flagellation/"
+  },
+  {
+   "title": "Resurrection of Christ",
+   "href": "resurrection/"
+  },
+  {
+   "title": "Madonna del Parto",
+   "href": "delparto/"
+  },
+  {
+   "title": "Madonna di Senigallia",
+   "href": "senigallia/"
+  },
+  {
+   "title": "Montefeltro Altarpiece",
+   "href": "montefel/"
+  },
+  {
+   "title": "Urbino portraits",
+   "href": "urbino/"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/Francesca/index.html",
+ "categories": [],
+ "code": "Dragonfly-mBHZ5yTHWWnt"
+}

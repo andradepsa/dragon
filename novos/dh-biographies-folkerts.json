@@ -80,8 +80,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Folkerts/folkerts.jpg"
+ ],
  "source_path": "Biographies/Folkerts/index.html",
  "categories": [],
- "code": "Dragonfly-iyoUDQDdWt0I"
+ "code": "Dragonfly-iyoUDQDdWt0I",
+ "image_links": [
+  {
+   "thumb": "Biographies/Folkerts/folkerts.jpg",
+   "href": "Biographies/Folkerts/pictdisplay"
+  }
+ ]
 }

@@ -84,8 +84,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Gupta_Rhada/gupta_rhada.jpg"
+ ],
  "source_path": "Biographies/Gupta_Rhada/index.html",
  "categories": [],
- "code": "Dragonfly-HrVmKWnWAeCI"
+ "code": "Dragonfly-HrVmKWnWAeCI",
+ "image_links": [
+  {
+   "thumb": "Biographies/Gupta_Rhada/gupta_rhada.jpg",
+   "href": "Biographies/Gupta_Rhada/pictdisplay"
+  }
+ ]
 }

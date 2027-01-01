@@ -76,8 +76,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Rowe_David/rowe_david.jpg"
+ ],
  "source_path": "Biographies/Rowe_David/index.html",
  "categories": [],
- "code": "Dragonfly-VGx4yWfaanqh"
+ "code": "Dragonfly-VGx4yWfaanqh",
+ "image_links": [
+  {
+   "thumb": "Biographies/Rowe_David/rowe_david.jpg",
+   "href": "Biographies/Rowe_David/pictdisplay"
+  }
+ ]
 }

@@ -1,0 +1,95 @@
+{
+ "id": "DH-EXTRAS-DURER",
+ "identifier": "DH-EXTRAS-DURER",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Dürer pictures",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "Portraits of his father and mother",
+  "Self-portrait",
+  "Self-portraits",
+  "Portrait of Wolgemut",
+  "Portraits of Agnes",
+  "Trento",
+  "Portrait of Frederick",
+  "Nürnberg",
+  "Self portrait",
+  "Adam and Eve",
+  "Life of the Virgin",
+  "Melancholia",
+  "Portrait of Maximilian",
+  "Aachen",
+  "Dürer's work on facial proportions"
+ ],
+ "full_text": true,
+ "word_count": 38,
+ "links": [
+  {
+   "title": "Portraits of his father and mother",
+   "href": "Parents/"
+  },
+  {
+   "title": "Self-portrait",
+   "href": "Self_13/"
+  },
+  {
+   "title": "Self-portraits",
+   "href": "Collection/"
+  },
+  {
+   "title": "Portrait of Wolgemut",
+   "href": "Wolgemut/"
+  },
+  {
+   "title": "Portraits of Agnes",
+   "href": "Agnes/"
+  },
+  {
+   "title": "Trento",
+   "href": "Trento/"
+  },
+  {
+   "title": "Portrait of Frederick",
+   "href": "Frederick/"
+  },
+  {
+   "title": "Nürnberg",
+   "href": "Nuremberg/"
+  },
+  {
+   "title": "Self portrait",
+   "href": "Self_28/"
+  },
+  {
+   "title": "Adam and Eve",
+   "href": "AdamEve/"
+  },
+  {
+   "title": "Life of the Virgin",
+   "href": "LifeV/"
+  },
+  {
+   "title": "Melancholia",
+   "href": "Melancholia/"
+  },
+  {
+   "title": "Portrait of Maximilian",
+   "href": "Maximilian/"
+  },
+  {
+   "title": "Aachen",
+   "href": "Aachen/"
+  },
+  {
+   "title": "Dürer's work on facial proportions",
+   "href": "DurerFaces/"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/Durer/index.html",
+ "categories": [],
+ "code": "Dragonfly-zjzRQ5rErpGC"
+}

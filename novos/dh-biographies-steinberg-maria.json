@@ -207,8 +207,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Steinberg_Maria/steinberg_maria.jpg"
+ ],
  "source_path": "Biographies/Steinberg_Maria/index.html",
  "categories": [],
- "code": "Dragonfly-u9hHq1s9lFyO"
+ "code": "Dragonfly-u9hHq1s9lFyO",
+ "image_links": [
+  {
+   "thumb": "Biographies/Steinberg_Maria/steinberg_maria.jpg",
+   "href": "Biographies/Steinberg_Maria/pictdisplay"
+  }
+ ]
 }

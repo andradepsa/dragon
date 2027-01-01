@@ -251,8 +251,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Hajos/hajos.jpg"
+ ],
  "source_path": "Biographies/Hajos/index.html",
  "categories": [],
- "code": "Dragonfly-FGlQxoy4kGNc"
+ "code": "Dragonfly-FGlQxoy4kGNc",
+ "image_links": [
+  {
+   "thumb": "Biographies/Hajos/hajos.jpg",
+   "href": "Biographies/Hajos/pictdisplay"
+  }
+ ]
 }

@@ -181,8 +181,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Bydzovsky/bydzovsky.jpg"
+ ],
  "source_path": "Biographies/Bydzovsky/index.html",
  "categories": [],
- "code": "Dragonfly-UDnqnsLiGVr3"
+ "code": "Dragonfly-UDnqnsLiGVr3",
+ "image_links": [
+  {
+   "thumb": "Biographies/Bydzovsky/bydzovsky.jpg",
+   "href": "Biographies/Bydzovsky/pictdisplay"
+  }
+ ]
 }

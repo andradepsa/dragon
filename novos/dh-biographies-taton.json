@@ -322,8 +322,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Taton/taton.jpg"
+ ],
  "source_path": "Biographies/Taton/index.html",
  "categories": [],
- "code": "Dragonfly-GlZSiqgbSGPq"
+ "code": "Dragonfly-GlZSiqgbSGPq",
+ "image_links": [
+  {
+   "thumb": "Biographies/Taton/taton.jpg",
+   "href": "Biographies/Taton/pictdisplay"
+  }
+ ]
 }

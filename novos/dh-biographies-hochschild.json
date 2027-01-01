@@ -320,8 +320,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Hochschild/hochschild.jpg"
+ ],
  "source_path": "Biographies/Hochschild/index.html",
  "categories": [],
- "code": "Dragonfly-Kd1IWzCVNtL8"
+ "code": "Dragonfly-Kd1IWzCVNtL8",
+ "image_links": [
+  {
+   "thumb": "Biographies/Hochschild/hochschild.jpg",
+   "href": "Biographies/Hochschild/pictdisplay"
+  }
+ ]
 }

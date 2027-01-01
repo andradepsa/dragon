@@ -76,8 +76,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Hogendijk/hogendijk.jpg"
+ ],
  "source_path": "Biographies/Hogendijk/index.html",
  "categories": [],
- "code": "Dragonfly-7tm2k3QCvcV5"
+ "code": "Dragonfly-7tm2k3QCvcV5",
+ "image_links": [
+  {
+   "thumb": "Biographies/Hogendijk/hogendijk.jpg",
+   "href": "Biographies/Hogendijk/pictdisplay"
+  }
+ ]
 }

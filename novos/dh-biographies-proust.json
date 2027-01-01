@@ -71,8 +71,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Proust/proust.jpg"
+ ],
  "source_path": "Biographies/Proust/index.html",
  "categories": [],
- "code": "Dragonfly-G99LDuisPT2J"
+ "code": "Dragonfly-G99LDuisPT2J",
+ "image_links": [
+  {
+   "thumb": "Biographies/Proust/proust.jpg",
+   "href": "Biographies/Proust/pictdisplay"
+  }
+ ]
 }

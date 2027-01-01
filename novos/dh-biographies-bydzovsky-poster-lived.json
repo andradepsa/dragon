@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 51,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Bydzovsky/bydzovsky_1.jpg"
+ ],
  "source_path": "Biographies/Bydzovsky/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-qbFYyXTivSvI"
+ "code": "Dragonfly-qbFYyXTivSvI",
+ "image_links": []
 }

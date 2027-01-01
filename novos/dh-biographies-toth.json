@@ -301,8 +301,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Toth/toth.jpg"
+ ],
  "source_path": "Biographies/Toth/index.html",
  "categories": [],
- "code": "Dragonfly-kbwBJ9I8DRhB"
+ "code": "Dragonfly-kbwBJ9I8DRhB",
+ "image_links": [
+  {
+   "thumb": "Biographies/Toth/toth.jpg",
+   "href": "Biographies/Toth/pictdisplay"
+  }
+ ]
 }

@@ -281,8 +281,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Alexits/alexits.jpg"
+ ],
  "source_path": "Biographies/Alexits/index.html",
  "categories": [],
- "code": "Dragonfly-3UeCfUy5zfWX"
+ "code": "Dragonfly-3UeCfUy5zfWX",
+ "image_links": [
+  {
+   "thumb": "Biographies/Alexits/alexits.jpg",
+   "href": "Biographies/Alexits/pictdisplay"
+  }
+ ]
 }

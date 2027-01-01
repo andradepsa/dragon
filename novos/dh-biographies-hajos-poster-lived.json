@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 52,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Hajos/hajos_1.jpg"
+ ],
  "source_path": "Biographies/Hajos/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-z1JPGoLRnIja"
+ "code": "Dragonfly-z1JPGoLRnIja",
+ "image_links": []
 }

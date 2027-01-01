@@ -75,8 +75,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Hoyrup/hoyrup.jpg"
+ ],
  "source_path": "Biographies/Hoyrup/index.html",
  "categories": [],
- "code": "Dragonfly-JtwROApstADl"
+ "code": "Dragonfly-JtwROApstADl",
+ "image_links": [
+  {
+   "thumb": "Biographies/Hoyrup/hoyrup.jpg",
+   "href": "Biographies/Hoyrup/pictdisplay"
+  }
+ ]
 }

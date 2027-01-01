@@ -1,0 +1,23 @@
+{
+ "id": "DH-EXTRAS-CONICS",
+ "identifier": "DH-EXTRAS-CONICS",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Menaechmus's conics",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "Some conics -- with the values of their eccentricities.",
+  "(These all have the same focus and directrix.)"
+ ],
+ "full_text": true,
+ "word_count": 17,
+ "links": [],
+ "images": [
+  "Diagrams/conics.gif"
+ ],
+ "image_links": [],
+ "source_path": "Extras/Conics/index.html",
+ "categories": [],
+ "code": "Dragonfly-oKYbrSzmrq9y"
+}

@@ -76,8 +76,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Brentjes/brentjes.jpg"
+ ],
  "source_path": "Biographies/Brentjes/index.html",
  "categories": [],
- "code": "Dragonfly-tHm6ZqnsSa7H"
+ "code": "Dragonfly-tHm6ZqnsSa7H",
+ "image_links": [
+  {
+   "thumb": "Biographies/Brentjes/brentjes.jpg",
+   "href": "Biographies/Brentjes/pictdisplay"
+  }
+ ]
 }

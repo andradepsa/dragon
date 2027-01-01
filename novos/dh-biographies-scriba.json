@@ -241,8 +241,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Scriba/scriba.jpg"
+ ],
  "source_path": "Biographies/Scriba/index.html",
  "categories": [],
- "code": "Dragonfly-ZvYzkNQLl4h1"
+ "code": "Dragonfly-ZvYzkNQLl4h1",
+ "image_links": [
+  {
+   "thumb": "Biographies/Scriba/scriba.jpg",
+   "href": "Biographies/Scriba/pictdisplay"
+  }
+ ]
 }

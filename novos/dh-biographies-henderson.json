@@ -340,8 +340,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Henderson/henderson.jpg"
+ ],
  "source_path": "Biographies/Henderson/index.html",
  "categories": [],
- "code": "Dragonfly-Lyz14vHg6B4i"
+ "code": "Dragonfly-Lyz14vHg6B4i",
+ "image_links": [
+  {
+   "thumb": "Biographies/Henderson/henderson.jpg",
+   "href": "Biographies/Henderson/pictdisplay"
+  }
+ ]
 }

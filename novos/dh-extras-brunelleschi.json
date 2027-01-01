@@ -1,0 +1,85 @@
+{
+ "id": "DH-EXTRAS-BRUNELLESCHI",
+ "identifier": "DH-EXTRAS-BRUNELLESCHI",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Pictures for Brunelleschi",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "Brunelleschi's sketches of his machines",
+  "Pictures of the cathedral",
+  "Pictures of the cupola",
+  "Pictures of San Lorenzo",
+  "Pictures of the Pazzi chapel",
+  "Pictures of Santo Spirito",
+  "Picture of Ospedale degli Innocenti",
+  "Picture of the inside the cathedral dome",
+  "Picture of Santa Maria degli Angeli",
+  "Brunelleschi's panel",
+  "Brunelleschi's crucifix",
+  "Masaccio Holy Trinity",
+  "Construction platform"
+ ],
+ "full_text": true,
+ "word_count": 53,
+ "links": [
+  {
+   "title": "Brunelleschi's sketches of his machines",
+   "href": "machines/"
+  },
+  {
+   "title": "Pictures of the cathedral",
+   "href": "cathedral/"
+  },
+  {
+   "title": "Pictures of the cupola",
+   "href": "cupola/"
+  },
+  {
+   "title": "Pictures of San Lorenzo",
+   "href": "sanlorenzo/"
+  },
+  {
+   "title": "Pictures of the Pazzi chapel",
+   "href": "pazzichapel/"
+  },
+  {
+   "title": "Pictures of Santo Spirito",
+   "href": "sanspirito/"
+  },
+  {
+   "title": "Picture of Ospedale degli Innocenti",
+   "href": "ospedale/"
+  },
+  {
+   "title": "Picture of the inside the cathedral dome",
+   "href": "insidedome/"
+  },
+  {
+   "title": "Picture of Santa Maria degli Angeli",
+   "href": "degliangeli/"
+  },
+  {
+   "title": "Brunelleschi's panel",
+   "href": "panel/"
+  },
+  {
+   "title": "Brunelleschi's crucifix",
+   "href": "crucifix/"
+  },
+  {
+   "title": "Masaccio Holy Trinity",
+   "href": "masacciotrinity/"
+  },
+  {
+   "title": "Construction platform",
+   "href": "platform/"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/Brunelleschi/index.html",
+ "categories": [],
+ "code": "Dragonfly-1ZKnXu1uq6jk"
+}

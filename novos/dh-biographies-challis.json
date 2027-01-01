@@ -335,8 +335,16 @@
    "href": "../../BEA/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Challis/challis.jpg"
+ ],
  "source_path": "Biographies/Challis/index.html",
  "categories": [],
- "code": "Dragonfly-enPqRI3J6ATT"
+ "code": "Dragonfly-enPqRI3J6ATT",
+ "image_links": [
+  {
+   "thumb": "Biographies/Challis/challis.jpg",
+   "href": "Biographies/Challis/pictdisplay"
+  }
+ ]
 }

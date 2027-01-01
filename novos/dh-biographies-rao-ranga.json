@@ -220,8 +220,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Rao_Ranga/rao_ranga.jpg"
+ ],
  "source_path": "Biographies/Rao_Ranga/index.html",
  "categories": [],
- "code": "Dragonfly-dUWe0DXkCnNi"
+ "code": "Dragonfly-dUWe0DXkCnNi",
+ "image_links": [
+  {
+   "thumb": "Biographies/Rao_Ranga/rao_ranga.jpg",
+   "href": "Biographies/Rao_Ranga/pictdisplay"
+  }
+ ]
 }

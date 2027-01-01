@@ -80,8 +80,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Rashed/rashed.jpg"
+ ],
  "source_path": "Biographies/Rashed/index.html",
  "categories": [],
- "code": "Dragonfly-VzUiPDdxYc8i"
+ "code": "Dragonfly-VzUiPDdxYc8i",
+ "image_links": [
+  {
+   "thumb": "Biographies/Rashed/rashed.jpg",
+   "href": "Biographies/Rashed/pictdisplay"
+  }
+ ]
 }

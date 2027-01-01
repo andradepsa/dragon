@@ -1,0 +1,40 @@
+{
+ "id": "DH-EXTRAS-TEST",
+ "identifier": "DH-EXTRAS-TEST",
+ "section": "Extras",
+ "type": "generic",
+ "title": "test",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "Q",
+  "X",
+  "Agnesi, Maria Gaetana",
+  "Analytical Institutions (trans. Rev. John Colson) 2 vols",
+  "More",
+  "$\\mathbb{R C Q E N}$",
+  "Q",
+  "R"
+ ],
+ "full_text": true,
+ "word_count": 21,
+ "links": [
+  {
+   "title": "Q",
+   "href": "../../Diagrams/Simson_line.gif"
+  },
+  {
+   "title": "X",
+   "href": "\"\""
+  },
+  {
+   "title": "Q",
+   "href": "../../Diagrams/leibniz_calculator_2.jpg"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/test/index.html",
+ "categories": [],
+ "code": "Dragonfly-gDO1fWr1O0pw"
+}

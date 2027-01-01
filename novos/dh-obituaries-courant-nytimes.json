@@ -1,0 +1,52 @@
+{
+ "id": "DH-OBITUARIES-COURANT-NYTIMES",
+ "identifier": "DH-OBITUARIES-COURANT-NYTIMES",
+ "section": "Obituaries",
+ "type": "obituary",
+ "title": "Richard Courant",
+ "subtitle": "Dr. Richard Courant, one of the greatest organizers of mathematical research and teaching in the 20th century, died Thursday afternoon at New Rochelle, (N. Y.) …",
+ "meta": {},
+ "body": [
+  "## NY Times obituary",
+  "Obituaries Index",
+  "## Dr. Richard Courant Dies at 84; Influential Mathematics Scholar",
+  "Dr. Richard Courant, one of the greatest organizers of mathematical research and teaching in the 20th century, died Thursday afternoon at New Rochelle, (N. Y.) Hospital, where he had been taken after suffering a stroke last November. Dr. Courant, who was 84 years old, lived at 142 Calton Road in New Rochelle.",
+  "At a convocation honouring him on his 70th birthday in 1958, Dr. Niels Bohr, the Nobel laureate in physics, said that \"every physicist is in Dr. Courant's debt for the vast insight he has given us into mathematicai methods for comprehending nature and the physical world.\"",
+  "This, and similar tributes, were inspired in large part by the classic work, Methods of Mathematical Physics, that Dr. Courant published in Germany in 1924. Written with David Hilbert, considered by many the greatest mathematician of the past century, this work taught physicists basic mathematical, techniques that made possible much of the advance in atomic physics and other fields over the last half century.",
+  "An accident of timing played a role in the seminal importance of this work. It appeared just, as the theory of quantum mechanics was being developed, and physicists found in this book the elements of the theory'of characteristic values and characteristic functions that they needed for quantum mechanics; What Hilbert and Courant treated as the concept of the spectrum of an operator, physicists took and used as the spectrum of an atom.",
+  "Need for Applications",
+  "This first major work showed early in Dr. Courant's career his enormous interest in the applications of mathematics, and his conviction that pure mathematics had important applications that mathematicians had a duty to seek to facilitate. In this attitude he differed sharply from many matheregticians who prized pure mathematics for its beauty and logical rigour alone, while disdaining any thought of application.",
+  "But it was as an organiser of mathematics and mathematicians, that Dr. Courant achieved his greatest influence. In Germany between 1920 and 1933; he established and directed the famous mathematics institute at the University of Gottingen.",
+  "Then, in the United States, as one of the numerous German-Jewish refugees from Hitler, he organized and directed what is now the Courant Institute of Mathematical Sciences at New York University, one of the world's largest and most important centres of advanced, mathematics teaching and research.",
+  "In part, Dr. Courant's success as, an organizer was the result of his ability to identify, attract and inspire the loyalty of brilliant younger mathematicians. He worked with them intensely, helped arrange for the publication of their findings and if necessary went to great lengths to get money to finance their work.",
+  "It was this ability to bridge the gap, between those who had money and other resources and the mathematicians working in abstract fields that provided the other part of his great organizing skill. Dr. Courant knew whom to befriend and whom to impress.",
+  "\"Pride,\" he once remarked, \"was invented by the ruling class.\"",
+  "In the United States after World War II he was a pioneer in inducing agencies of the United States Government to provide grants for financing mathematical education and research. When he retired from New York University in 1958, the Institute of Mathematical Sciences he had founded had over 150 scientists and 425 graduates working with funds supplied by the Atomic Energy Commission, the Defense Department, the National Science Foundation and other government agencies.",
+  "When the institute moved to a $6.35‐million, 14‐story building at 251 Mercer Street in 1965, Dr. Courant was on hand, with Dr. Warren Weaver, vice president of the Sloan Foundation, for the dedication.",
+  "The two distinguished mathematicians, to whom the building was dedicated, recalled 30 years of collaboration in emphasising the importance of teaching as well as research.",
+  "\"Our earliest ideals are still alive — dedication to the young,\" said Dr. Courant, tiny, white‐haired man who recalled the institute's previous homes in a hot factory in a Bible‐publishing loft and at the Judson Memorial Church.",
+  "The new facilities housed a senior graduate faculty of 35, had a staff of 125 Ph.D scientists and an equal number of research assistants and fellows and enrolled 600 graduate students of mathematics.",
+  "Long before the invention of the modern electronic computer, Dr. Courant had stressed the importance of mathematical methods that gave actual arithmetic results rather than merely, abstract conclusions that could be translated into numbers.",
+  "Methods he helped work out and helped make known play an important role today in the application of computers to major applied scientific problems, such as the calculations of weather forecasts from involved systems of differential equations.",
+  "Studied Under Hilbert",
+  "The future mathematician was born in Lublinitz, Silesia, Jan. 8, 1888, and received his doctorate in mathematics under David Hilbert at Gottingen. He was a member of the National Academy of Sciences, the Soviet Academy of Sciences and numerous other scholarly bodies. His Differential and Integral Calculus (1927) is still widely used as a textbook.",
+  "The only book he ever wrote for non-mathernaticians was the widely praised What Is Mathematics? (1941: 1956), of which he was co‐author with Prof. Herbert Robbins of Columbia University.",
+  "Dr. Courant, who spoke very softly and when dictating had a tendency to mumble, maintained a brisk pace in the office. In addition, he was an ardent skier and hiker who also played the piano in family chamber music concerts.",
+  "He is survived by his widow, the former Nerina Runge, 4 children and 10 grandchildren. His children are Prof. Ernest D. Courant of the State University of New York at Stony Brook, Prof. Hans M. J. Courant of the University of Minnesota, both physicists, and Mrs. Gertrude Moser, a biologist of New Rochelle, and Mrs. Lori Berkowitz, a violinist, of Manhattan. They are both married to mathematicians.",
+  "By Harry Schwartz",
+  "Jan. 29, 1972"
+ ],
+ "full_text": true,
+ "word_count": 974,
+ "links": [
+  {
+   "title": "Obituaries Index",
+   "href": "../"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Obituaries/Courant_NYTimes/index.html",
+ "categories": [],
+ "code": "Dragonfly-3dUiojzHZTnb"
+}

@@ -202,8 +202,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Boas_Mary/boas.jpg"
+ ],
  "source_path": "Biographies/Boas_Mary/index.html",
  "categories": [],
- "code": "Dragonfly-0vLVyeOyeJXv"
+ "code": "Dragonfly-0vLVyeOyeJXv",
+ "image_links": [
+  {
+   "thumb": "Biographies/Boas_Mary/boas.jpg",
+   "href": "Biographies/Boas_Mary/pictdisplay"
+  }
+ ]
 }

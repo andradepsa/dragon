@@ -490,8 +490,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/West_Gladys/west_gladys.jpg"
+ ],
  "source_path": "Biographies/West_Gladys/index.html",
  "categories": [],
- "code": "Dragonfly-nozp0iqRPyCU"
+ "code": "Dragonfly-nozp0iqRPyCU",
+ "image_links": [
+  {
+   "thumb": "Biographies/West_Gladys/west_gladys.jpg",
+   "href": "Biographies/West_Gladys/pictdisplay"
+  }
+ ]
 }

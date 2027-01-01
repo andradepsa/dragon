@@ -79,8 +79,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/DAmbrosio/dambrosio.jpg"
+ ],
  "source_path": "Biographies/DAmbrosio/index.html",
  "categories": [],
- "code": "Dragonfly-wl55pRN4eGFr"
+ "code": "Dragonfly-wl55pRN4eGFr",
+ "image_links": [
+  {
+   "thumb": "Biographies/DAmbrosio/dambrosio.jpg",
+   "href": "Biographies/DAmbrosio/pictdisplay"
+  }
+ ]
 }

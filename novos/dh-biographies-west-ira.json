@@ -109,8 +109,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/West_Ira/west_ira.jpg"
+ ],
  "source_path": "Biographies/West_Ira/index.html",
  "categories": [],
- "code": "Dragonfly-169NvGjSdsNy"
+ "code": "Dragonfly-169NvGjSdsNy",
+ "image_links": [
+  {
+   "thumb": "Biographies/West_Ira/west_ira.jpg",
+   "href": "Biographies/West_Ira/pictdisplay"
+  }
+ ]
 }

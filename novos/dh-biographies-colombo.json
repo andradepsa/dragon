@@ -246,8 +246,16 @@
    "href": "../../BEA/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Colombo/colombo.jpg"
+ ],
  "source_path": "Biographies/Colombo/index.html",
  "categories": [],
- "code": "Dragonfly-6UQ9tcftyEO9"
+ "code": "Dragonfly-6UQ9tcftyEO9",
+ "image_links": [
+  {
+   "thumb": "Biographies/Colombo/colombo.jpg",
+   "href": "Biographies/Colombo/pictdisplay"
+  }
+ ]
 }

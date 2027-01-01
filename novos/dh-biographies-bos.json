@@ -83,8 +83,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Bos/bos.jpg"
+ ],
  "source_path": "Biographies/Bos/index.html",
  "categories": [],
- "code": "Dragonfly-zxv5vUdG9TvB"
+ "code": "Dragonfly-zxv5vUdG9TvB",
+ "image_links": [
+  {
+   "thumb": "Biographies/Bos/bos.jpg",
+   "href": "Biographies/Bos/pictdisplay"
+  }
+ ]
 }

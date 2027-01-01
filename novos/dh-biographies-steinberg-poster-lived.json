@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 51,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Steinberg/steinberg_1.jpg"
+ ],
  "source_path": "Biographies/Steinberg/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-njvisTJrnUL8"
+ "code": "Dragonfly-njvisTJrnUL8",
+ "image_links": []
 }

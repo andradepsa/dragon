@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 52,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Skewes/skewes_1.jpg"
+ ],
  "source_path": "Biographies/Skewes/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-74vi7lZNEylR"
+ "code": "Dragonfly-74vi7lZNEylR",
+ "image_links": []
 }

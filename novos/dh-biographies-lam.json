@@ -75,8 +75,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Lam/lam.jpg"
+ ],
  "source_path": "Biographies/Lam/index.html",
  "categories": [],
- "code": "Dragonfly-1NJFZ4scexPI"
+ "code": "Dragonfly-1NJFZ4scexPI",
+ "image_links": [
+  {
+   "thumb": "Biographies/Lam/lam.jpg",
+   "href": "Biographies/Lam/pictdisplay"
+  }
+ ]
 }

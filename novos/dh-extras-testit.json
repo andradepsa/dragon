@@ -1,0 +1,22 @@
+{
+ "id": "DH-EXTRAS-TESTIT",
+ "identifier": "DH-EXTRAS-TESTIT",
+ "section": "Extras",
+ "type": "generic",
+ "title": "testit",
+ "subtitle": "The book contains 10 chapters, the first two being, respectively, introductory chapters on modules and on tensor products and groups of homomorphisms. The accou…",
+ "meta": {},
+ "body": [
+  "The book contains 10 chapters, the first two being, respectively, introductory chapters on modules and on tensor products and groups of homomorphisms. The accounts of both these topics are clear but offer no surprises. Chapter 3 commences the study of Homological Algebra since it is concerned with the basic notions of a category and of a functor. Next the author considers the theory of homology in Chapter 4 and here an innovation appears since Northcott considers homology as a function of a three-term sequence",
+  "(A) $A_2 \\overline{\\lambda}$ → $A_1 \\overline{\\mu}$ → $A_{0}$",
+  "with $\\lambda\\mu = 0$ , $H(A)$ being defined as the quotient group Ker $\\lambda$ /Im $\\mu$ . This idea is due to Yoneda, and to the reviewer seems to offer considerable advantages. Chapter 5 contains an account of projective and injective modules, with a very clear proof of the theorem that any module can be imbedded in an injective module. Further, the chapter also deals with the basic properties of projective and injective resolutions. Chapter 6 gives the definition and development of derived functors and the related theory of connected series of functors which are the fundamental notions underlying homological algebra. In Chapter 7, the Torsion and Extension functors are introduced as examples of derived functors and they are applied to the theory of global dimension of rings. Chapter 8 is devoted to certain auxiliary results to be used in the last two chapters. These two chapters are concerned with applications. Chapter 9 is concerned with modules over Noether rings and its pièce de resistance is Serre's proof that regular local rings are the only local rings of finite global dimension. Chapter 10 is concerned with the homology and cohomology of groups."
+ ],
+ "full_text": true,
+ "word_count": 284,
+ "links": [],
+ "images": [],
+ "image_links": [],
+ "source_path": "Extras/testit/index.html",
+ "categories": [],
+ "code": "Dragonfly-wvu3l743Sv8s"
+}

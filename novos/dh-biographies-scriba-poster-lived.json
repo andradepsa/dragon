@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 53,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Scriba/scriba_1.jpg"
+ ],
  "source_path": "Biographies/Scriba/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-kYo6gIF5CBt5"
+ "code": "Dragonfly-kYo6gIF5CBt5",
+ "image_links": []
 }

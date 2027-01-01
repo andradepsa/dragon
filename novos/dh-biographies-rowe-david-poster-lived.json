@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 32,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Rowe_David/rowe_david_1.jpg"
+ ],
  "source_path": "Biographies/Rowe_David/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-b91dKperCk9b"
+ "code": "Dragonfly-b91dKperCk9b",
+ "image_links": []
 }

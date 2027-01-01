@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 29,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Proust/proust_1.jpg"
+ ],
  "source_path": "Biographies/Proust/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-ShniFf8yxwbN"
+ "code": "Dragonfly-ShniFf8yxwbN",
+ "image_links": []
 }

@@ -346,8 +346,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Varadarajan/varadarajan.jpg"
+ ],
  "source_path": "Biographies/Varadarajan/index.html",
  "categories": [],
- "code": "Dragonfly-LQAMGwD1jt3u"
+ "code": "Dragonfly-LQAMGwD1jt3u",
+ "image_links": [
+  {
+   "thumb": "Biographies/Varadarajan/varadarajan.jpg",
+   "href": "Biographies/Varadarajan/pictdisplay"
+  }
+ ]
 }

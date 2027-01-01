@@ -237,8 +237,16 @@
    "href": "../../Miscellaneous/recent_changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Skewes/skewes.jpg"
+ ],
  "source_path": "Biographies/Skewes/index.html",
  "categories": [],
- "code": "Dragonfly-AGvYokaoOPaD"
+ "code": "Dragonfly-AGvYokaoOPaD",
+ "image_links": [
+  {
+   "thumb": "Biographies/Skewes/skewes.jpg",
+   "href": "Biographies/Skewes/pictdisplay"
+  }
+ ]
 }

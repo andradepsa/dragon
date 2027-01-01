@@ -15,8 +15,11 @@
  "full_text": true,
  "word_count": 32,
  "links": [],
- "images": [],
+ "images": [
+  "Biographies/Lam/lam_1.jpg"
+ ],
  "source_path": "Biographies/Lam/poster/lived/index.html",
  "categories": [],
- "code": "Dragonfly-BXXFsrIRegKM"
+ "code": "Dragonfly-BXXFsrIRegKM",
+ "image_links": []
 }

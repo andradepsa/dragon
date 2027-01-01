@@ -197,8 +197,16 @@
    "href": "../../Miscellaneous/Previous-changes/"
   }
  ],
- "images": [],
+ "images": [
+  "Biographies/Antal/antal.jpg"
+ ],
  "source_path": "Biographies/Antal/index.html",
  "categories": [],
- "code": "Dragonfly-F6GtYBUKuMtn"
+ "code": "Dragonfly-F6GtYBUKuMtn",
+ "image_links": [
+  {
+   "thumb": "Biographies/Antal/antal.jpg",
+   "href": "Biographies/Antal/pictdisplay"
+  }
+ ]
 }

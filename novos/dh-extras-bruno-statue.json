@@ -1,0 +1,30 @@
+{
+ "id": "DH-EXTRAS-BRUNO-STATUE",
+ "identifier": "DH-EXTRAS-BRUNO-STATUE",
+ "section": "Extras",
+ "type": "generic",
+ "title": "Statue of Giordano Bruno",
+ "subtitle": "This statue of Giordano Bruno, sculpted by Ettore Ferrari (1845 - 1929) is in Campo de Fiori, Rome,…",
+ "meta": {},
+ "body": [
+  "This statue of Giordano Bruno, sculpted by Ettore Ferrari (1845 - 1929) is in Campo de Fiori, Rome,",
+  "It was erected in 1889.",
+  "Ferrari also sculpted two bronze panels below the statue;",
+  "the first showing Bruno confronting the Inquisition:",
+  "and the second showing being burned at the stake in the Campo de Fiori",
+  "Last Updated September 2026"
+ ],
+ "full_text": true,
+ "word_count": 57,
+ "links": [],
+ "images": [
+  "Diagrams/bruno_0.jpg",
+  "Diagrams/bruno_1.jpg",
+  "Diagrams/bruno_2.jpg",
+  "Diagrams/bruno_3.jpg"
+ ],
+ "image_links": [],
+ "source_path": "Extras/Bruno_statue/index.html",
+ "categories": [],
+ "code": "Dragonfly-T5ReEe4U2W5c"
+}
