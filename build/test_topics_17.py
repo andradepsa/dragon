@@ -1,6 +1,8 @@
-import json,glob,re,posixpath,collections
+import json,glob,re,posixpath,collections,os,sys,pathlib
+# portatil (Paulo 2027-01-01): base producao/ do CI ou local
+_BASE=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else os.environ.get('DH_PRODUCAO') or ('producao' if pathlib.Path('producao/dados').is_dir() else pathlib.Path.home()/'workspace/mactutor/producao'))
 items={}; order=[]
-for f in sorted(glob.glob('/home/hatch/workspace/mactutor/producao/dados/*.json')):
+for f in sorted(glob.glob(str(_BASE/'dados/*.json'))):
     d=json.load(open(f))
     for it in d.get('items',[]):
         items[it['id']]=it; order.append(it)

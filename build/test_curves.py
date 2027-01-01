@@ -1,6 +1,8 @@
-import json,glob,re,posixpath,collections
+import json,glob,re,posixpath,collections,os,sys,pathlib
+# portatil (Paulo 2027-01-01): base producao/ do CI ou local
+_BASE=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else os.environ.get('DH_PRODUCAO') or ('producao' if pathlib.Path('producao/dados').is_dir() else pathlib.Path.home()/'workspace/mactutor/producao'))
 items={};order=[]
-for f in sorted(glob.glob('/home/hatch/workspace/mactutor/producao/dados/*.json')):
+for f in sorted(glob.glob(str(_BASE/'dados/*.json'))):
  d=json.load(open(f))
  for it in d.get('items',[]): items[it['id']]=it;order.append(it)
 by_src={}
@@ -14,7 +16,7 @@ def resolve(it,href):
  for c in [p,p+'/index.html',p.rstrip('/')]:
   if c in by_src: return by_src[c]
  return None
-html=open('/home/hatch/workspace/mactutor/dragon-repo/modelo/curves.html').read()
+html=open('modelo/curves.html' if pathlib.Path('modelo/curves.html').exists() else pathlib.Path.home()/'workspace/mactutor/dragon-repo/modelo/curves.html').read()
 cards=re.findall(r'<h3>(.*?)</h3>.*?<a href="central\.html#(DH-CURVES-[A-Z0-9]+)">',html,re.S)
 other=re.findall(r'<li><a href="central\.html#(DH-CURVES-[A-Z0-9]+)">(.*?)</a>',html)
 entries=[(n,i) for n,i in cards]+[(n,i) for i,n in other]

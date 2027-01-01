@@ -11,8 +11,30 @@ pelo mesmo raw. Publicar = o commit do vigia; NENHUM patch/Pages.
 muda. Consolidacao no site (patch/pages) vira ocasional, nao diaria.
 So grava arquivo se o conteudo mudou. andradepsageral@gmail.com
 """
-import copy, json, pathlib, sys
+import copy, json, pathlib, subprocess, sys, tempfile
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+def _trava_verificador(root, chunk):
+    """Correcao permanente junto do Vigia (Paulo 2027-01-01): todo item
+    novo do delta passa pelo verificar_paginas antes do commit do vigia;
+    trava (residuo/categoria pobre/formula duplicada/apostrofo/tabela)
+    reprova e nada publica. Sem indice-publicado.json (teste local
+    isolado) nao ha base de comparacao: pula, sem inventar."""
+    indice = root / "indice-publicado.json"
+    if not chunk or not indice.exists():
+        return {"verificador": "sem base/chunk, pulado"}
+    with tempfile.TemporaryDirectory() as td:
+        base = pathlib.Path(td)
+        (base / "dados").mkdir()
+        (base / "indice.json").write_text(indice.read_text(encoding="utf-8"), encoding="utf-8")
+        (base / "dados" / "novos.json").write_text(
+            json.dumps({"items": chunk}, ensure_ascii=False), encoding="utf-8")
+        r = subprocess.run([sys.executable, str(root / "build/verificar_paginas.py"), str(base)],
+                           capture_output=True, text=True)
+        print(r.stdout[-2000:])
+        if r.returncode != 0:
+            raise SystemExit("verificar_paginas TRAVA FALHOU nos novos: delta nao publica")
+    return {"verificador": "TRAVA OK", "itens": len(chunk)}
 RAW = "https://raw.githubusercontent.com/andradepsa/dragon/main/"
 CHUNK_URL = RAW + "delta/Novos-001.json"
 
@@ -50,6 +72,7 @@ def gerar(root=ROOT):
                        "src": it.get("source_path", ""),
                        "categories": it.get("categories") or []})
     chunk.sort(key=lambda i: i["id"]); indice.sort(key=lambda i: i["id"])
+    trava = _trava_verificador(root, chunk)
     out = {}
     for nome, doc in (("indice.json", {"items": indice}),
                       ("Novos-001.json", {"items": chunk})):
@@ -60,7 +83,7 @@ def gerar(root=ROOT):
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(texto, encoding="utf-8")
         out[nome] = {"bytes": len(texto.encode()), "mudou": mudou}
-    return {"itens": len(indice), "arquivos": out}
+    return {"itens": len(indice), "arquivos": out, "trava": trava}
 
 if __name__ == "__main__":
     print(json.dumps(gerar(), ensure_ascii=False))

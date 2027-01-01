@@ -1,5 +1,6 @@
-import json,glob,re,collections,pathlib
-base=pathlib.Path.home()/'workspace/mactutor/producao'
+import json,glob,re,collections,pathlib,os,sys
+# portatil (Paulo 2027-01-01): roda no build (producao/ do CI) e local
+base=pathlib.Path(sys.argv[1] if len(sys.argv)>1 else os.environ.get('DH_PRODUCAO') or ('producao' if pathlib.Path('producao/indice.json').exists() else pathlib.Path.home()/'workspace/mactutor/producao'))
 idx=json.load(open(base/'indice.json'))['items']
 ids={x['id'] for x in idx}; codes=[x.get('code') for x in idx]
 print('indice',len(idx),'ids unicos',len(ids),'codes unicos',len(set(codes)),'sem code',sum(not c for c in codes),'sem src',sum(not x.get('src') for x in idx))

@@ -204,3 +204,24 @@ print(json.dumps({"this_link_selos": True}))
 
 assert "pdfs-historicos-v1" in central, "PDF historico sem Release"
 print(json.dumps({"pdf_release_link": True}))
+
+# Correcao permanente no build/patch (Paulo 2027-01-01): verificar_paginas
+# roda sobre o _site inteiro antes de publicar; trava reprova o deploy.
+# (No Vigia diario a mesma trava roda nos novos via gerar_delta.)
+if (site / "dados").is_dir() and (BASE / "build/verificar_paginas.py").exists():
+    _rv = subprocess.run([sys.executable, "build/verificar_paginas.py", str(site)],
+                         capture_output=True, text=True)
+    print(_rv.stdout[-2000:])
+    assert _rv.returncode == 0, "verificar_paginas TRAVA FALHOU no _site: nao publica"
+    print(json.dumps({"verificar_paginas_site": "TRAVA OK"}))
+# Auditoria permanente no build completo (producao/ existe no pages.yml;
+# no patch rapido nao): auditar + curves + topics imprimem padroes p/
+# historico do run; quem trava publicacao e o verificar_paginas acima.
+if (BASE / "producao/dados").is_dir():
+    for _prog in ("auditar.py", "test_curves.py", "test_topics_17.py"):
+        _ra = subprocess.run([sys.executable, f"build/{_prog}", "producao"],
+                             capture_output=True, text=True)
+        print(_prog, "exit", _ra.returncode)
+        print((_ra.stdout or "")[-1500:])
+        if _ra.returncode != 0:
+            print(_prog, "ERRO auditoria (nao trava):", (_ra.stderr or "")[-500:])
