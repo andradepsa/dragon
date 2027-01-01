@@ -80,11 +80,11 @@ def main():
         sec = ""
         for p in body:
             if p.startswith("## "): sec = p[3:].strip(); continue
-            m = re.match(r"\s*\d{4}\s*[-–]\s*\d{4}\s+(.+)$", p)
+            m = re.match(r"\s*(?:•\s*)?\d{4}\s*[-–]\s*\d{4}\s+(.+)$", p)
             tipo = "DATA_NOME"
             if not m:
                 # Paulo 2027-01-01: so um ano na frente, depois nome sem link
-                m = re.match(r"\s*\d{4}\s*[-–:]?\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$", p)
+                m = re.match(r"\s*(?:•\s*)?\d{4}\s*[-–:]?\s+([A-Z][^.,;]{2,59})$", p)
                 tipo = "ANO_NOME"
             if not m:
                 m = re.match(r"\s*\d+\.\s+(.+)$", p); tipo = "NUMERADA"
@@ -102,7 +102,7 @@ def main():
                 else:
                     achados["NUMERADA_BIBLIOGRAFIA" if sec.startswith("References") else "NUMERADA_SEM_DESTINO"].append([it["id"], nome[:80]])
                 continue
-            if nome in titulos_link: continue
+            if nome in titulos_link or any(t and t in nome for t in titulos_link): continue
             tk = [w for w in re.sub(r"[^A-Za-zÀ-ÖØ-öø-ÿ' -]", "", nome).split() if len(w) > 1]
             hit = bio.get((tk[0] + " " + tk[-1]).lower(), []) if len(tk) >= 2 else []
             if len(hit) == 1 and hit[0] != it["id"]:

@@ -3998,7 +3998,7 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   // lista nomes/datas (Paulo 2027-01-01): nome sem link no item, mas com
   // biografia unica primeiro+ultimo no indice, vira link; sem pagina ou
   // ambiguo fica texto (nao inventar). Ex. presidentes AWM.
-  const nm=all&&(txt.trim().match(/^\d{4}\s*[-–]\s*\d{4}\s+(.+)$/)||txt.trim().match(/^\d{4}\s*[-–:]?\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$/)||txt.trim().match(/^\d+\.\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$/));
+  const nm=all&&(txt.trim().match(/^(?:•\s*)?\d{4}\s*[-–]\s*\d{4}\s+(.+)$/)||txt.trim().match(/^(?:•\s*)?\d{4}\s*[-–:]?\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$/)||txt.trim().match(/^\d+\.\s+([A-Z][A-Za-zÀ-ÖØ-öø-ÿ' -]{3,40})$/));
   if(nm&&typeof INDEX!=='undefined'){const name=nm[1].trim();const tk=name.replace(/[^A-Za-zÀ-ÖØ-öø-ÿ' -]/g,'').split(/\s+/).filter(w=>w.length>1);
    if(tk.length>=2){const key=(tk[0]+' '+tk[tk.length-1]).toLowerCase();
     if(!window._bioKey){window._bioKey={};for(const x of INDEX){if(x.section!=='Biographies'||/-(POSTER|PICTDISPLAY|QUOTATIONS)/.test(x.id))continue;
