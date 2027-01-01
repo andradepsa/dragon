@@ -98,6 +98,11 @@ def main():
             _n = len(re.findall(_rx, texto))
             if _n: achados[_k].append([it["id"], _n])
         if texto.count("$") % 2: achados["FORMULA_DOLAR_IMPAR"].append([it["id"], texto.count("$")])
+        if len(re.findall(r"[a-z]\.[A-Z]", texto)): achados["FRASE_COLADA"].append([it["id"], len(re.findall(r"[a-z]\.[A-Z]", texto))])
+        if sum(1 for p in body if " | " in p) >= 3: achados["TABELA_LINHAS"].append([it["id"], sum(1 for p in body if " | " in p)])
+        for l in links:
+            _t = (l.get("title") or "").strip()
+            if _t and _t[0].islower() and " " in _t: achados["TITULO_LINK_FRAGMENTO"].append([it["id"], _t])
         titulos_link = {(l.get("title") or "").strip() for l in links}
         sec = ""
         for p in body:

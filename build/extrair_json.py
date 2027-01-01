@@ -21,6 +21,7 @@ def clean(s):
     s = re.sub(r"<br\s*/?>", " ", s, flags=re.I)
     s = html.unescape(re.sub(r"<[^>]+>", " ", s))
     s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"([a-z0-9])\.([A-Z])", r"\1. \2", s)  # frase colada 1923.The
     # 2027-01-01 (Paulo: paginas erradas): "St Andrews" e lugar/universidade,
     # NUNCA trocar (virava "the source archive", 3.372 ocorrencias); URL/e-mail/
     # arquivo intactos (apagar o dominio quebrava 8.279 URLs p/ https:///).
@@ -136,6 +137,12 @@ def full_body(s, title):
                 emit(n, f"{counters[id(parent)]}. ")
             else:
                 emit(n, "• ")
+            return
+        if n.tag == "tr":
+            cells = [clean(node_text(c)) for c in n.children
+                     if isinstance(c, Node) and c.tag in ("td", "th")]
+            cells = [c for c in cells if c]
+            if cells: blocks.append(" | ".join(cells))
             return
         if n.tag in BLOCK and not has_block_child(n):
             emit(n); return

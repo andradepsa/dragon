@@ -3982,7 +3982,9 @@ const linkFirst=(h,e,u)=>{const word=/[A-Za-zÀ-ÖØ-öø-ÿ]/;
   while(i>=0){const b=i>0?parts[k][i-1]:'',a=parts[k][i+e.length]||'';
    if(!word.test(b)&&!word.test(a)){parts[k]=parts[k].slice(0,i)+`<a href="${esc(u)}">${e}</a>`+parts[k].slice(i+e.length);return parts.join('');}
    i=parts[k].indexOf(e,i+1);}}
- return null;}; // sem quebrar palavra (hyper|elliptic)
+ for(let k=0;k<parts.length;k++){if(parts[k].startsWith('<'))continue;const i=parts[k].indexOf(e);
+  if(i>0&&/[A-Z]/.test(parts[k][i-1])&&/[a-z]/.test(e[0])){parts[k]=parts[k].slice(0,i-1)+`<a href="${esc(u)}">${parts[k][i-1]+e}</a>`+parts[k].slice(i+e.length);return parts.join('');}}
+ return null;}; // sem quebrar palavra; fragmento I|ngrid linka inteiro
 let DATA=null,view='all';
 const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k])=>!['Summary','Born','Died'].includes(k));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false;
@@ -4021,6 +4023,7 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   if(/^References/.test(sec)&&/^\d+\.\s/.test(p)){if(!inRefs){out+='<ol class="refs">';inRefs=true}out+=`<li>${linkify(p.replace(/^\d+\.\s/,''))}</li>`;continue}
   if(/^https?:\/\/\S+$/.test(p.trim())){out+=`<p class="refurl"><a href="${esc(p.trim())}" rel="noopener">${esc(p.trim())}</a></p>`;continue}
   if(inRefs&&!/^References/.test(sec)){out+='</ol>';inRefs=false}
+  if(p.includes(' | ')){const cells=p.split(' | ');out+=`<div class="tablewrap"><table><tr>${cells.map(c=>`<td>${linkify(c,true)}</td>`).join('')}</tr></table></div>`;continue}
   out+=`<p>${linkify(p,/^\s*(•|\d{4}\b|\d+\.)\s/.test(p))}</p>`;}
  if(inRefs)out+='</ol>';
  // pagina vazia na fonte (3: EMS minutes/Parismaps/Search): nunca branco,
