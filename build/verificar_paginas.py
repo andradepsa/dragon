@@ -76,6 +76,16 @@ def main():
         b_this = texto.count("THIS LINK")
         l_this = sum(1 for l in links if (l.get("title") or "").strip() == "THIS LINK")
         if b_this != l_this: achados["THIS_LINK_DESALINHADO"].append([it["id"], b_this, l_this])
+        # outros padroes lista (Paulo: procurar nao vistos) - inventario, sem trava
+        for _k, _rx in (("PADRAO_BULLET_CURTO", r"^•\s+[^.,;]{3,70}$"),
+                        ("PADRAO_ROTULO_DOIS_PONTOS", r"^[A-Z][A-Za-z ]{2,30}:\s+[^.,;]{3,60}$"),
+                        ("PADRAO_LETRA_PARENTESES", r"^\([a-z]\)\s+[^.,;]{3,70}$"),
+                        ("PADRAO_ROMANO", r"^(I|II|III|IV|V|VI|VII|VIII|IX|X)\.\s+[^.,;]{3,70}$"),
+                        ("PADRAO_ANO_DOIS_PONTOS", r"^\d{4}:\s+[^.,;]{3,70}$"),
+                        ("PADRAO_NOME_ANO_PARENTESES", r"^[A-Z][^.,;]{3,50}\s*\(\d{4}\)$"),
+                        ("PADRAO_URL_SOLTA", r"^https?://\S+$")):
+            for _p in body:
+                if re.match(_rx, _p.strip()): achados[_k].append([it["id"], _p.strip()[:80]])
         titulos_link = {(l.get("title") or "").strip() for l in links}
         sec = ""
         for p in body:
