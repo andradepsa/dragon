@@ -86,6 +86,11 @@ def main():
                         ("PADRAO_URL_SOLTA", r"^https?://\S+$")):
             for _p in body:
                 if re.match(_rx, _p.strip()): achados[_k].append([it["id"], _p.strip()[:80]])
+        # titulo duplicado destino diferente (Cardioid Show picture/Evolute)
+        _dup = collections.defaultdict(set)
+        for l in links: _dup[(l.get("title") or "").strip()].add(l.get("href") or "")
+        for _t, _hs in _dup.items():
+            if _t and len(_hs) > 1: achados["PADRAO_TITULO_DUPLICADO"].append([it["id"], _t, len(_hs)])
         titulos_link = {(l.get("title") or "").strip() for l in links}
         sec = ""
         for p in body:

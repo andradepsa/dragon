@@ -3985,16 +3985,16 @@ let DATA=null,view='all';
 const metaBox=it=>{const e=Object.entries(it.meta||{}).filter(([k])=>!['Summary','Born','Died'].includes(k));return e.length?`<div class="meta">${e.map(([k,v])=>`<strong>${esc(k)}:</strong> ${esc(v)}`).join('<br>')}</div>`:''};
 const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false;
  const seen=new Set(),links=[];
- const listTitles=new Set((it.body||[]).map(p=>{const m=String(p).trim().match(/^(?:\d+\.|•)\s+(.+)$/);return m?m[1].trim():''}).filter(Boolean));
+ const listTitles=new Set((it.body||[]).flatMap(p=>{const t=String(p).trim();const m=t.match(/^(?:\d+\.|•)\s+(.+)$/);return m?[m[1].trim()]:[t]}).filter(Boolean));
  for(const l of (it.links||[])){const t=(l.title||'').replace(/\s+/g,' ').trim();
   if(t==='THIS LINK'||t==='View image')continue;
   const u=linkHref(it,l);if(!u||(u.startsWith('http')&&!it.external_links&&!listTitles.has(t)&&!u.includes('/releases/download/pdfs-historicos-v1/')))continue;
-  if(!t||t.length<4||t.length>60||/^\d+$/.test(t)||seen.has(t)||u==='central.html#'+(it.identifier||it.id))continue;
-  seen.add(t);links.push([t,u]);}
+  if(!t||t.length<4||t.length>60||/^\d+$/.test(t)||seen.has(t+'|'+u)||u==='central.html#'+(it.identifier||it.id))continue;
+  seen.add(t+'|'+u);links.push([t,u]);}
  links.sort((a,b)=>b[0].length-a[0].length);const used=new Set();
  const thisQueue=(it.links||[]).filter(l=>(l.title||'').trim()==='THIS LINK');let thisI=0;
- const linkify=(txt,all)=>{let h=esc(txt);for(const [t,u] of links){if(!all&&used.has(t))continue;const e=esc(t);
-   let r=linkFirst(h,e,u);while(r){h=r;used.add(t);if(!all)break;r=linkFirst(h,e,u);}}
+ const linkify=(txt,all)=>{let h=esc(txt);for(const [t,u] of links){if(!all&&used.has(t+'|'+u))continue;const e=esc(t);
+   let r=linkFirst(h,e,u);while(r){h=r;used.add(t+'|'+u);if(!all)break;r=linkFirst(h,e,u);}}
   // lista nomes/datas (Paulo 2027-01-01): nome sem link no item, mas com
   // biografia unica primeiro+ultimo no indice, vira link; sem pagina ou
   // ambiguo fica texto (nao inventar). Ex. presidentes AWM.
