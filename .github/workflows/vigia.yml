@@ -47,8 +47,20 @@ jobs:
           # exit 1 = houve barrado/colisao (nao entra, fica no historico)
           # novos/<id>.json + build/codigos.json commitados abaixo; passo final
           # dispara quick patch (patch_site consome novos/) = publica sozinho
+      - name: Cadastro automatico manual (JSON jogado em novos/ entra sozinho)
+        run: |
+          python3 build/adicionar_novos.py --indice indice-publicado.json \
+            --registrar --historico vigia-historico.jsonl || test $? -eq 1
+          # Paulo 2026-12-31: colocou o JSON em novos/, o site reconhece
+          # automatico (valida, registra identifier real no dgfly, delta
+          # abaixo publica) sem passo manual e sem republicar o site.
+          # Ja conhecidos = repetidos, nao duplicam.
       - name: Foto das paginas novas (baixa arquivo p/ novos-img)
         run: python3 build/baixar_fotos_novos.py || true
+      - name: Delta pequeno (publica so o novo, sem republicar o site)
+        run: |
+          python3 build/test_delta.py
+          python3 build/gerar_delta.py
       - name: Guardar aprovados/historico (artefato, nada some)
         uses: actions/upload-artifact@v4
         with:
@@ -64,14 +76,13 @@ jobs:
         run: |
           git config user.name "Dragon History Vigia"
           git config user.email "andradepsageral@gmail.com"
-          for f in vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos novos-img build/codigos.json; do [ -e "$f" ] && git add "$f" || true; done
+          for f in vigia-status.json vigia-historico.jsonl vigia-estado.json vigia-alerta.json novos novos-img delta build/codigos.json; do [ -e "$f" ] && git add "$f" || true; done
           if git diff --cached --quiet; then echo "sem mudanca"; exit 0; fi
-          NOVOS=$(git diff --cached --name-only -- novos novos-img build/codigos.json | wc -l)
+          NOVOS=$(git diff --cached --name-only -- novos novos-img delta build/codigos.json | wc -l)
           git commit -m "Vigia MacTutor: status/historico/cadastro novos [skip ci]"
           git push
           echo "novos_alterados=$NOVOS" >> "$GITHUB_OUTPUT"
-      - name: Aprovado publica sozinho (quick patch consome novos/, sem autorizacao manual)
+      - name: Publicado pelo delta (sem patch, sem republicar o site)
         if: steps.commit.outputs.novos_alterados != '0' && steps.commit.outputs.novos_alterados != ''
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run patch.yml --ref main
+        run: echo "Delta no commit acima: central/home leem delta/indice.json via raw main; foto nova = so a foto. Patch/Pages so em consolidacao manual."
+
