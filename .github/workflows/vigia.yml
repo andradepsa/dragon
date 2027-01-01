@@ -84,5 +84,5 @@ jobs:
           echo "novos_alterados=$NOVOS" >> "$GITHUB_OUTPUT"
       - name: Publicado pelo delta (sem patch, sem republicar o site)
         if: steps.commit.outputs.novos_alterados != '0' && steps.commit.outputs.novos_alterados != ''
-        run: echo "Delta no commit acima: central/home leem delta/indice.json via raw main; foto nova = so a foto. Patch/Pages so em consolidacao manual."
+        run: echo "Delta no commit acima - central/home leem delta/indice.json via raw main; foto nova = so a foto. Patch/Pages so em consolidacao manual."
 
