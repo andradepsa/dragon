@@ -2,6 +2,7 @@ name: Dragon History - build and deploy Pages
 on:
   push:
     branches: [main]
+    paths-ignore: ['novos/**', 'novos-img/**', 'delta/**', 'erros-corrigidos.md']
   workflow_dispatch:
 permissions:
   contents: read
@@ -9,7 +10,7 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
