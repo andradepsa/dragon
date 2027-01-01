@@ -19,7 +19,8 @@ var GREEK = {pi:'pi',zeta:'zeta',sum:'sum',prod:'product',Delta:'Delta',delta:'d
   sin:'sin ',cos:'cos ',tan:'tan ',log:'log ',ln:'ln ',sqrt:'sqrt',int:'integral '};
 function mathClean(t) {
   return String(t).replace(/\$([^$]+)\$/g, function (_, s) {
-    s = s.replace(/\\(large|Large|normalsize|displaystyle|limits|left|right|quad|qquad|,|;|!)\b/g, ' ');
+    s = s.replace(/\\(mathbb|mathcal|mathbf|mathrm|mathit|boldsymbol)\s*\{?([A-Za-z])\}?/g, '$2')
+         .replace(/\\(large|Large|normalsize|displaystyle|limits|left|right|quad|qquad|,|;|!)\b/g, ' ');
     for (var i = 0; i < 6; i++) {
       var s2 = s.replace(/\\frac\s*\{([^{}]+)\}\s*\{([^{}]+)\}/g, '($1/$2)')
                 .replace(/\\frac\s*(\d)\s*\{([^{}]+)\}/g, '($1/$2)')
@@ -38,7 +39,7 @@ var ENT = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',mdash:'\u2014',ndash
   agrave:'\u00e0',ccedil:'\u00e7',ouml:'\u00f6',uuml:'\u00fc',auml:'\u00e4',szlig:'\u00df',oslash:'\u00f8',aring:'\u00e5'};
 function clean(t) {
   t = mathClean(t == null ? '' : t);
-  t = t.replace(/<[^>]*>/g, ' ');                                   // nunca HTML cru
+  t = t.replace(/\[\[IMG:[^\]]*\]\]/g, ' ').replace(/<[^>]*>/g, ' ');                                   // nunca HTML cru
   t = t.replace(/&(#\d+|[a-zA-Z]+);/g, function (m, e) {
     if (e[0] === '#') { var c = parseInt(e.slice(1), 10);
       return (c >= 32 && c < 127) ? String.fromCharCode(c) : ' '; }

@@ -38,7 +38,7 @@ async function openCategory(id){
      if(!u||!t||seen.has(u))continue;seen.add(u);ls.push([t,u]);}
     ls.sort((a,b)=>a[0].localeCompare(b[0]));
     d.innerHTML='<p class="crumb"><a href="index.html">Home</a> / <a href="topics.html">History Topics</a> / '+esc(label)+'</p><h2>'+esc(it.title||label)+'</h2><p class="idline">Identifier: <code>'+esc(code)+'</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>'+ls.length.toLocaleString()+' pages</p><ul class="cols">'+ls.map(([t,u])=>'<li><a href="'+esc(u)+'">'+esc(t)+'</a></li>').join('')+'</ul>';
-    document.title=label+' — Dragon History';history.replaceState(null,'','#'+encodeURIComponent(code||id));window.scrollTo({top:0});return;}
+    renderMath(d);document.title=label+' — Dragon History';history.replaceState(null,'','#'+encodeURIComponent(code||id));window.scrollTo({top:0});return;}
   }catch(e){}}
  d.innerHTML='<p>Not found: '+esc(id)+'</p>';
 }
@@ -113,6 +113,7 @@ assert s.count("let view=")==1, s.count("let view=")
 for _bad in ('id="tabs"','function tabs','class="badge"','One central page','id="hero"'):
     assert _bad not in s, _bad
 assert "split(/(<[^>]*>)/g)" in s, "linkify so no texto, nunca dentro de href"
+assert "katex.min.css" in s and "renderMath" in s, "formula KaTeX (Paulo 2027-01-01)"
 assert "categoria E item real" in s and "_bioKey" in s, "categoria real + nome lista (Paulo 2027-01-01)"
 assert s.count("it.external_links")==2, "link externo inline/relacionados (Paulo 2026-12-31)"
 assert 'id="sectitle"' in s and "Search Dragon History" in s

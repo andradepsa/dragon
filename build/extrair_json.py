@@ -84,7 +84,12 @@ def node_text(n):
             if isinstance(d, Node) and d.tag == "annotation":
                 return " $" + "".join(c for c in d.children if isinstance(c, str)).strip() + "$ "
         return " "
-    if skipped(n) or n.tag == "img":
+    if n.tag == "img":
+        # exemplo/formula em imagem inline (Glossary matrix Diagrams/matrix.gif)
+        if "diagram" in cls:
+            return " [[IMG:%s|%s]] " % (n.attrs.get("src", ""), n.attrs.get("alt", "diagram"))
+        return " "
+    if skipped(n):
         return " "
     if n.tag == "br":
         return "\n"

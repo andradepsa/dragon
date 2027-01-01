@@ -91,6 +91,13 @@ def main():
         for l in links: _dup[(l.get("title") or "").strip()].add(l.get("href") or "")
         for _t, _hs in _dup.items():
             if _t and len(_hs) > 1: achados["PADRAO_TITULO_DUPLICADO"].append([it["id"], _t, len(_hs)])
+        # formulas (Paulo: site reconhece matematica) inventario + quebrada
+        for _k, _rx in (("FORMULA_DOLAR", r"\$[^$\n]{1,200}\$"), ("FORMULA_FRAC", r"\\frac"),
+                        ("FORMULA_SQRT_TEX", r"\\sqrt"), ("FORMULA_MATHBB", r"\\mathbb"),
+                        ("FORMULA_IMG_DIAGRAM", r"\[\[IMG:")):
+            _n = len(re.findall(_rx, texto))
+            if _n: achados[_k].append([it["id"], _n])
+        if texto.count("$") % 2: achados["FORMULA_DOLAR_IMPAR"].append([it["id"], texto.count("$")])
         titulos_link = {(l.get("title") or "").strip() for l in links}
         sec = ""
         for p in body:
