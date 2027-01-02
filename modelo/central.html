@@ -70,6 +70,12 @@ blockquote.quote footer{background:none;color:var(--mut);padding:8px 0 0;font:60
 .glossentry.hl{background:var(--soft);border-radius:10px;padding-left:12px;padding-right:12px}
 .glossletter>h3{font-size:26px}
 .top-id{color:#4c5a6e;font-size:13px;margin:6px auto 14px}.top-id code{font-family:monospace;color:#16233f;background:#fdf3df;border:1px solid #e8c88f;border-radius:999px;padding:2px 10px}.idlink{font:12px Arial;margin:2px 0 10px}.idlink a{color:#c47b12}
+.jumpyears{font-weight:bold;font-size:19px;line-height:1.7;text-align:left!important}
+.chron-row{display:flex;gap:28px;align-items:flex-start}.chron-col{flex:2;min-width:0}.chron-side{flex:1;min-width:240px}
+.chron-box{background:#fff;border:1px solid var(--line);border-top:3px solid var(--goldline);border-radius:10px;padding:16px;margin-bottom:16px;text-align:center}
+.chron-box h4{margin:0 0 12px;color:var(--navy);font-size:20px}.chron-box ul{text-align:left;margin:0;padding-left:22px;line-height:1.8;font-size:16px}
+.chron-box table{width:100%;border-collapse:collapse;font:600 17px Arial}.chron-box td{border:0;padding:5px;text-align:center;background:#fff}
+@media(max-width:820px){.chron-row{flex-direction:column}.chron-side{width:100%}}
 </style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script></head><body data-dragon-history-id="Dragonfly-4oGbexGM5Mo7">
 <header><div class="top"><div class="logo">DH</div><div class="brand">
 <h1>Dragon History</h1><p class="top-id">Identifier: <code>Dragonfly-4oGbexGM5Mo7</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p>HISTORY OF MATHEMATICS &nbsp;·&nbsp; PART OF THE DRAGONFLY PROJECT</p></div></div>
@@ -4019,17 +4025,19 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   while(h.includes('THIS LINK')){const l=thisQueue[thisI++];
    h=h.replace('THIS LINK',l?`<a href="${esc(resolveThisUrl(it,l))}">this link</a>`:'this link');}
   return imgMark(h,it);};
- const paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}
+ let paras=(it.body||[]).filter(p=>{if(p==='## Quick Info'||p==='## Cross-references'){skip=true;return false}
   // cauda de navegacao da secao (Paulo 2027-01-01 Countries: cada pais
   // repetia os 97 paises no corpo): titulo == secao, item nao e o indice
   if(p.startsWith('## ')&&p.slice(3).trim()===it.section&&(it.identifier||it.id)!=='DH-'+it.section.toUpperCase()){skip=true;return false}
   if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
+ if((it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'){const _ai=paras.indexOf('Alphabetical Index');if(_ai>0)paras=paras.slice(0,_ai);}
  let sec='',out='',inRefs=false,tableRows=[],jumpBuf=[];const flushTable=()=>{if(!tableRows.length)return;const w=Math.max(...tableRows.map(r=>r.length));out+='<div class="tablewrap"><table>'+tableRows.map((r,i)=>'<tr>'+Array.from({length:w},(_,j)=>`<${i?'td':'th'}>${linkify(r[j]||'',true)}</${i?'td':'th'}>`).join('')+'</tr>').join('')+'</table></div>';tableRows=[]};
- const flushJump=()=>{if(jumpBuf.length){out+=`<p class="jumpyears" style="text-align:left;line-height:1.9">${jumpBuf.map(y=>`<a href="#" data-jump="${esc(y)}">${esc(y)}</a>`).join(', ')}</p>`;jumpBuf=[]}}; // Chronological: anos juntos numa linha, nao um por linha (Paulo 2027-01-01)
+ const flushJump=()=>{if(!jumpBuf.length)return;out+='<p class="jumpyears">Jump to year: '+jumpBuf.map(y=>`<a href="#" data-jump="${esc(y)}">${esc(y)}</a>`).join(', ')+'</p>';jumpBuf=[]}; // Chronological igual original MacTutor: anos juntos numa linha (Paulo aprovou 2027-01-01)
  for(const p of paras){
   const jump=p.trim().match(/^([A-Za-z0-9]+),?$/); // Jump to year/section: data/letra sem nada na frente (Paulo 2027-01-01)
   if((it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'&&jump&&/^\d+$/.test(jump[1])&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){jumpBuf.push(jump[1]);continue}
   flushJump();
+  if((it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'&&/^##\s+Jump to year:?\s*$/.test(p.trim()))continue;
   if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} (<a href="#" data-jump="top">Back to top</a>)</h3>`:`<h3>${esc(sec)}</h3>`;continue}
   if(jump&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){out+=`<p><a href="#" data-jump="${esc(jump[1])}">${esc(jump[1])}</a>${p.trim().endsWith(',')?',':''}</p>`;continue}
   if(/^(Written by|Last Update)/.test(p)){if(inRefs){out+='</ol>';inRefs=false}out+=`<p class="byline">${esc(p)}</p>`;continue}
@@ -4237,9 +4245,16 @@ const RENDER={
  obituary:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
  generic:it=>head(it)+metaBox(it)+bodyHtml(it)+gallery(it)+linksHtml(it)+idFoot(it),
 };
+
+// Chronological disposicao original, formato nosso (Paulo aprovou 2027-01-01): barra lateral com links
+const chronSide=()=>{const L='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');const rows=[];for(let i=0;i<L.length;i+=5)rows.push('<tr>'+L.slice(i,i+5).map(x=>`<td><a href="biographies.html#letter-${x}">${x}</a></td>`).join('')+'</tr>');
+ const li=a=>a.map(([t,c])=>`<li><a href="central.html#${c}">${t}</a></li>`).join('');
+ return `<aside class="chron-side"><div class="chron-box"><h4>Alphabetical Index</h4><table>${rows.join('')}</table></div>`
+ +`<div class="chron-box"><h4>Other Indexes</h4><ul>${li([['Chronological','Dragonfly-cL51me9T5JNF'],['Birth Countries','Dragonfly-79Q9QQEdvShE'],['Pictures','Dragonfly-x19gJksrGvBq'],['Recent Changes','Dragonfly-dPmGrxWz9PKF']])}</ul></div>`
+ +`<div class="chron-box"><h4>Categories</h4><ul>${li([['African mathematicians','Dragonfly-YSUNBndB1kP9'],['Ancient Islamic mathematics','Dragonfly-33XCpr9NRzjo'],['Mathematical astronomy','Dragonfly-w2F4n3y4v9Xu'],['Ancient Greek mathematics','Dragonfly-PMjXqKTFfZC5'],['Ancient Indian mathematics','Dragonfly-skJSYBuaywKV'],['Female mathematicians','Dragonfly-QxUXwDHvfKRh'],['African-American mathematicians','Dragonfly-X6qOp55bypCZ'],['Group theorists','Dragonfly-q4usnweVtE41'],['Topologists','Dragonfly-M8nVvF45DRxt']])}</ul></div></aside>`};
 const renderItem=it=>it.section==='Glossary'
  ?`<p class="crumb"><a href="index.html">Home</a> / <a href="sitemap.html">Site Map</a> / Glossary</p><h2>Glossary</h2><p class="idline">Identifier: <code>${esc(it._code||it.code||'')}</code></p><p class="idlink"><a href="https://dgfly.pages.dev/">https://dgfly.pages.dev/</a></p><p class="pdfslot"></p>`+glossaryBody(it)+idFoot(it)
- :(RENDER[it.type]||RENDER.generic)(it);
+ :(it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'?head(it)+`<div class="chron-row"><div class="chron-col">`+bodyHtml(it)+`</div>`+chronSide()+`</div>`+idFoot(it):(RENDER[it.type]||RENDER.generic)(it);
 function card(it){return `<a class="card" href="central.html#${esc(it._code||it.code||it.id)}" data-id="${esc(it.id)}" style="display:block;color:inherit;text-decoration:none">${photo(it)}<span class="tag">${esc(it.type)} · ${esc(it.section)}</span><h3>${esc(displayTitle(it))}</h3><p><code>${esc(it._code||it.code||'')}</code></p><p>${esc((it.subtitle||'').slice(0,180))}</p></a>`}
 function show(){
  const q=document.getElementById('q').value.toLowerCase();
