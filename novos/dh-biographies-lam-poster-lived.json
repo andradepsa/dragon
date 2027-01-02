@@ -10,16 +10,28 @@
   "Poster of Lam Lay Yong",
   "## was born in 1936",
   "Lam Lay Yong is a Singapore born mathematician who wrote on the history of ancient Chinese mathematics.",
-  "Find out more at: https:///Biographies/Lam/"
+  "Find out more in the full biography of Lam Lay Yong."
  ],
  "full_text": true,
  "word_count": 32,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Lam Lay Yong",
+   "href": "/Biographies/Lam/"
+  }
+ ],
  "images": [
   "Biographies/Lam/lam_1.jpg"
  ],
  "source_path": "Biographies/Lam/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-BXXFsrIRegKM",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Lam Lay Yong",
+   "href": "/Biographies/Lam/"
+  }
+ ],
+ "_code": "Dragonfly-BXXFsrIRegKM"
 }

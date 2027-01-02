@@ -10,16 +10,28 @@
   "Poster of Charles Stein",
   "## lived from 1920 to 2016",
   "Charles Stein was an American statistician who is known today for his many remarkable contributions including \"Stein's paradox\", \"Stein's method\", and \"Stein's lemma\".",
-  "Find out more at: https:///Biographies/Stein_Charles/"
+  "Find out more in the full biography of Charles Max Stein."
  ],
  "full_text": true,
  "word_count": 38,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Charles Max Stein",
+   "href": "/Biographies/Stein_Charles/"
+  }
+ ],
  "images": [
   "Biographies/Stein_Charles/stein_charles_1.jpg"
  ],
  "source_path": "Biographies/Stein_Charles/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-N63khi3XSrQe",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Charles Max Stein",
+   "href": "/Biographies/Stein_Charles/"
+  }
+ ],
+ "_code": "Dragonfly-N63khi3XSrQe"
 }

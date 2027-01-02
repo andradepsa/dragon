@@ -10,16 +10,28 @@
   "Poster of Ira West",
   "## lived from 1931 to 2024",
   "Ira West was a mathematician who was the second African-American to he hired by the Dahlgren Naval Proving Ground in 1955. He made many important contributions in the Submarine Launched Ballistic Missile Program, and leading the development of critical software systems in exterior ballistics.",
-  "Find out more at: https:///Biographies/West_Ira/"
+  "Find out more in the full biography of Ira Vivion West."
  ],
  "full_text": true,
  "word_count": 59,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Ira Vivion West",
+   "href": "/Biographies/West_Ira/"
+  }
+ ],
  "images": [
   "Biographies/West_Ira/west_ira_1.jpg"
  ],
  "source_path": "Biographies/West_Ira/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-D3Q4mYLvJIR2",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Ira Vivion West",
+   "href": "/Biographies/West_Ira/"
+  }
+ ],
+ "_code": "Dragonfly-D3Q4mYLvJIR2"
 }

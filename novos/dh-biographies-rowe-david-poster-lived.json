@@ -10,16 +10,28 @@
   "Poster of David Rowe",
   "## was born in 1950",
   "David Rowe is an American historian of mathematics who is one of the leading experts on German mathematics.",
-  "Find out more at: https:///Biographies/Rowe_David/"
+  "Find out more in the full biography of David E Rowe."
  ],
  "full_text": true,
  "word_count": 32,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of David E Rowe",
+   "href": "/Biographies/Rowe_David/"
+  }
+ ],
  "images": [
   "Biographies/Rowe_David/rowe_david_1.jpg"
  ],
  "source_path": "Biographies/Rowe_David/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-b91dKperCk9b",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of David E Rowe",
+   "href": "/Biographies/Rowe_David/"
+  }
+ ],
+ "_code": "Dragonfly-b91dKperCk9b"
 }

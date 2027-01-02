@@ -10,16 +10,28 @@
   "Poster of Stanley Skewes",
   "## lived from 1899 to 1988",
   "Stanley Skewes was born in South Africa and spent most of his career at the University of Cape Town. He is remembered today for his work on the Skewes number, related to the distribution of prime numbers.",
-  "Find out more at: https:///Biographies/Skewes/"
+  "Find out more in the full biography of Stanley Skewes."
  ],
  "full_text": true,
  "word_count": 52,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Stanley Skewes",
+   "href": "/Biographies/Skewes/"
+  }
+ ],
  "images": [
   "Biographies/Skewes/skewes_1.jpg"
  ],
  "source_path": "Biographies/Skewes/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-74vi7lZNEylR",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Stanley Skewes",
+   "href": "/Biographies/Skewes/"
+  }
+ ],
+ "_code": "Dragonfly-74vi7lZNEylR"
 }

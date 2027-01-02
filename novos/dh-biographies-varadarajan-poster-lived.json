@@ -10,16 +10,28 @@
   "Poster of V S Varadarajan",
   "## lived from 1937 to 2019",
   "V S Varadarajan was an Indian born mathematician who spent most of his life in the United States. He did outstanding work on probability, Lie groups and their representations, quantum mechanics, differential equations, and supersymmetry. He wrote many books on these topics which became classics.",
-  "Find out more at: https:///Biographies/Varadarajan/"
+  "Find out more in the full biography of Veeravalli Seshadri Varadarajan."
  ],
  "full_text": true,
  "word_count": 61,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Veeravalli Seshadri Varadarajan",
+   "href": "/Biographies/Varadarajan/"
+  }
+ ],
  "images": [
   "Biographies/Varadarajan/varadarajan_1.jpg"
  ],
  "source_path": "Biographies/Varadarajan/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-3m58LjrXs2WZ",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Veeravalli Seshadri Varadarajan",
+   "href": "/Biographies/Varadarajan/"
+  }
+ ],
+ "_code": "Dragonfly-3m58LjrXs2WZ"
 }

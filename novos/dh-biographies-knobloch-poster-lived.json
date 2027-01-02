@@ -10,16 +10,28 @@
   "Poster of Eberhard Knobloch",
   "## was born in 1943",
   "Eberhard Knobloch is a German historian of science and mathematics who did important work on Euler.",
-  "Find out more at: https:///Biographies/Knobloch/"
+  "Find out more in the full biography of Eberhard Knobloch."
  ],
  "full_text": true,
  "word_count": 30,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Eberhard Knobloch",
+   "href": "/Biographies/Knobloch/"
+  }
+ ],
  "images": [
   "Biographies/Knobloch/knobloch_1.jpg"
  ],
  "source_path": "Biographies/Knobloch/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-TImrKRWfBF4h",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Eberhard Knobloch",
+   "href": "/Biographies/Knobloch/"
+  }
+ ],
+ "_code": "Dragonfly-TImrKRWfBF4h"
 }

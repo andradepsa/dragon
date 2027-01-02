@@ -10,16 +10,28 @@
   "Poster of René Taton",
   "## lived from 1915 to 2004",
   "René Taton was a French mathematician who became a leading figure in the history of science. His work as editor of the Revue d'histoire des sciences, as the director of the Centre Alexandre Koyré, and as the organiser of major history of science works are particularly important.",
-  "Find out more at: https:///Biographies/Taton/"
+  "Find out more in the full biography of René Taton."
  ],
  "full_text": true,
  "word_count": 62,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of René Taton",
+   "href": "/Biographies/Taton/"
+  }
+ ],
  "images": [
   "Biographies/Taton/taton_1.jpg"
  ],
  "source_path": "Biographies/Taton/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-R43s8KIm8gjV",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of René Taton",
+   "href": "/Biographies/Taton/"
+  }
+ ],
+ "_code": "Dragonfly-R43s8KIm8gjV"
 }

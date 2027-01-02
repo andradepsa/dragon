@@ -10,16 +10,28 @@
   "Poster of Thomas Henderson",
   "## lived from 1798 to 1844",
   "Thomas Henderson was an astronomer with considerable mathematical ability. He was the first Royal Astronomer of Scotland and the first to measure the parallax of α Centuri.",
-  "Find out more at: https:///Biographies/Henderson/"
+  "Find out more in the full biography of Thomas Henderson."
  ],
  "full_text": true,
  "word_count": 42,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Thomas Henderson",
+   "href": "/Biographies/Henderson/"
+  }
+ ],
  "images": [
   "Biographies/Henderson/henderson_1.jpg"
  ],
  "source_path": "Biographies/Henderson/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-vJVNZ8tLNwsv",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Thomas Henderson",
+   "href": "/Biographies/Henderson/"
+  }
+ ],
+ "_code": "Dragonfly-vJVNZ8tLNwsv"
 }

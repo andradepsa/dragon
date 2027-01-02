@@ -10,16 +10,28 @@
   "Poster of Robert Steinberg",
   "## lived from 1922 to 2014",
   "Robert Steinberg was a Romanian born mathematician who spent almost all his life in the United States. He made remarkable contributions such as the Steinberg representation, the Lang-Steinberg theorem, and the Steinberg group in algebraic K-theory.",
-  "Find out more at: https:///Biographies/Steinberg/"
+  "Find out more in the full biography of Robert Steinberg."
  ],
  "full_text": true,
  "word_count": 51,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Robert Steinberg",
+   "href": "/Biographies/Steinberg/"
+  }
+ ],
  "images": [
   "Biographies/Steinberg/steinberg_1.jpg"
  ],
  "source_path": "Biographies/Steinberg/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-njvisTJrnUL8",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Robert Steinberg",
+   "href": "/Biographies/Steinberg/"
+  }
+ ],
+ "_code": "Dragonfly-njvisTJrnUL8"
 }

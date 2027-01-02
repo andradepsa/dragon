@@ -10,16 +10,28 @@
   "Poster of K R Parthasarathy",
   "## lived from 1936 to 2023",
   "K R Parthasarathy was an Indian mathematician who made major contributions to a broad range of topics including probability, quantum probability, graph theory, linear algebra, and statistics. He is perhaps best known for the PRV conjecture and for the introduction of the quantum stochastic calculus.",
-  "Find out more at: https:///Biographies/Parthasarathy/"
+  "Find out more in the full biography of Kalyanapuram Rangachari Parthasarathy."
  ],
  "full_text": true,
  "word_count": 61,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Kalyanapuram Rangachari Parthasarathy",
+   "href": "/Biographies/Parthasarathy/"
+  }
+ ],
  "images": [
   "Biographies/Parthasarathy/parthasarathy_1.jpg"
  ],
  "source_path": "Biographies/Parthasarathy/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-R5EXb2yBwn21",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Kalyanapuram Rangachari Parthasarathy",
+   "href": "/Biographies/Parthasarathy/"
+  }
+ ],
+ "_code": "Dragonfly-R5EXb2yBwn21"
 }

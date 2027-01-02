@@ -10,16 +10,28 @@
   "Poster of György Alexits",
   "## lived from 1899 to 1978",
   "György Alexits was a Hungarian mathematician with an outstanding research record on geometry and analysis, mainly orthogonal series. His left-wing views meant he experienced great difficulties in obtaining work from 1920 to 1945 but after the Communists came to power in Hungary in 1947 he had major political and mathematical roles.",
-  "Find out more at: https:///Biographies/Alexits/"
+  "Find out more in the full biography of György Alexits."
  ],
  "full_text": true,
  "word_count": 66,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of György Alexits",
+   "href": "/Biographies/Alexits/"
+  }
+ ],
  "images": [
   "Biographies/Alexits/alexits_1.jpg"
  ],
  "source_path": "Biographies/Alexits/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-RXtPEmqI0aeV",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of György Alexits",
+   "href": "/Biographies/Alexits/"
+  }
+ ],
+ "_code": "Dragonfly-RXtPEmqI0aeV"
 }

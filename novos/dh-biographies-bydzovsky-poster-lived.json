@@ -10,16 +10,28 @@
   "Poster of Bohumil Bydžovský",
   "## lived from 1880 to 1969",
   "Bohumil Bydžovský was a Czech mathematician who wrote research papers on geometry which led to four invitations to lecture to the International Congress of Mathematicians. He also wrote important Czech school and university textbooks on mathematics.",
-  "Find out more at: https:///Biographies/Bydzovsky/"
+  "Find out more in the full biography of Bohumil Bydžovský."
  ],
  "full_text": true,
  "word_count": 51,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Bohumil Bydžovský",
+   "href": "/Biographies/Bydzovsky/"
+  }
+ ],
  "images": [
   "Biographies/Bydzovsky/bydzovsky_1.jpg"
  ],
  "source_path": "Biographies/Bydzovsky/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-qbFYyXTivSvI",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Bohumil Bydžovský",
+   "href": "/Biographies/Bydzovsky/"
+  }
+ ],
+ "_code": "Dragonfly-qbFYyXTivSvI"
 }

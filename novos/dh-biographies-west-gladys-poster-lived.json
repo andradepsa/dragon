@@ -10,16 +10,28 @@
   "Poster of Gladys West",
   "## lived from 1930 to 2026",
   "Gladys West was a mathematician whose work was instrumental in creating the GPS system widely used today. Although unrecognised during her 42 year career, she gained world-wide fame beginning at the age of 87.",
-  "Find out more at: https:///Biographies/West_Gladys/"
+  "Find out more in the full biography of Gladys Mae Brown West."
  ],
  "full_text": true,
  "word_count": 49,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Gladys Mae Brown West",
+   "href": "/Biographies/West_Gladys/"
+  }
+ ],
  "images": [
   "Biographies/West_Gladys/west_gladys_1.jpg"
  ],
  "source_path": "Biographies/West_Gladys/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-z8dOQiw3a6PC",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Gladys Mae Brown West",
+   "href": "/Biographies/West_Gladys/"
+  }
+ ],
+ "_code": "Dragonfly-z8dOQiw3a6PC"
 }

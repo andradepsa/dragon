@@ -10,16 +10,28 @@
   "Poster of Christine Proust",
   "## was born in 1953",
   "Christine Proust is a French historian of mathematics known for her research on Babylonian mathematics.",
-  "Find out more at: https:///Biographies/Proust/"
+  "Find out more in the full biography of Christine Proust."
  ],
  "full_text": true,
  "word_count": 29,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Christine Proust",
+   "href": "/Biographies/Proust/"
+  }
+ ],
  "images": [
   "Biographies/Proust/proust_1.jpg"
  ],
  "source_path": "Biographies/Proust/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-ShniFf8yxwbN",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Christine Proust",
+   "href": "/Biographies/Proust/"
+  }
+ ],
+ "_code": "Dragonfly-ShniFf8yxwbN"
 }

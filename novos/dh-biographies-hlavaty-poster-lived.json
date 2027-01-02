@@ -10,16 +10,28 @@
   "Poster of Václav Hlavatý",
   "## lived from 1894 to 1969",
   "Václav Hlavatý was a Czech mathematician who emigrated to the United States in 1948 after Czechoslovakia became a Communist country. He made major contributions to synthetic geometry, non-Euclidean geometry, classical differential geometry, the geometry of curved spaces, differential line geometry, relativity, and unified field theory.",
-  "Find out more at: https:///Biographies/Hlavaty/"
+  "Find out more in the full biography of Václav Hlavatý."
  ],
  "full_text": true,
  "word_count": 60,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Václav Hlavatý",
+   "href": "/Biographies/Hlavaty/"
+  }
+ ],
  "images": [
   "Biographies/Hlavaty/hlavaty_1.jpg"
  ],
  "source_path": "Biographies/Hlavaty/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-e5sgZLkh5Spb",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Václav Hlavatý",
+   "href": "/Biographies/Hlavaty/"
+  }
+ ],
+ "_code": "Dragonfly-e5sgZLkh5Spb"
 }

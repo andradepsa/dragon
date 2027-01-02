@@ -10,16 +10,28 @@
   "Poster of Banesh Hoffmann",
   "## lived from 1906 to 1986",
   "Banesh Hoffmann was an English born mathematician who worked for most of his career in the United States. He worked on relativity and wrote a paper with Einstein. He wrote some excellent biographies of Einstein, and is also well-known for his criticisms of multiple-choice testing.",
-  "Find out more at: https:///Biographies/Hoffmann/"
+  "Find out more in the full biography of Banesh Hoffmann."
  ],
  "full_text": true,
  "word_count": 60,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of Banesh Hoffmann",
+   "href": "/Biographies/Hoffmann/"
+  }
+ ],
  "images": [
   "Biographies/Hoffmann/hoffmann_1.jpg"
  ],
  "source_path": "Biographies/Hoffmann/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-wZ0c5Qb4cRJn",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of Banesh Hoffmann",
+   "href": "/Biographies/Hoffmann/"
+  }
+ ],
+ "_code": "Dragonfly-wZ0c5Qb4cRJn"
 }

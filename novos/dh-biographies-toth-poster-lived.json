@@ -10,16 +10,28 @@
   "Poster of László Tóth",
   "## lived from 1915 to 2005",
   "László Fejes Tóth was a Hungarian mathematician who made important contributions to geometry, in particular to packings and coverings. He wrote two books which became classics and are still in print.",
-  "Find out more at: https:///Biographies/Toth/"
+  "Find out more in the full biography of László Fejes Tóth."
  ],
  "full_text": true,
  "word_count": 46,
- "links": [],
+ "links": [
+  {
+   "title": "full biography of László Fejes Tóth",
+   "href": "/Biographies/Toth/"
+  }
+ ],
  "images": [
   "Biographies/Toth/toth_1.jpg"
  ],
  "source_path": "Biographies/Toth/poster/lived/index.html",
  "categories": [],
  "code": "Dragonfly-1JBXRHq732x9",
- "image_links": []
+ "image_links": [],
+ "related": [
+  {
+   "title": "Full biography of László Fejes Tóth",
+   "href": "/Biographies/Toth/"
+  }
+ ],
+ "_code": "Dragonfly-1JBXRHq732x9"
 }
