@@ -86,6 +86,19 @@ assert central.count("let view=") == 1 and "view='all'" not in central
 assert "p=p.replace" not in central and 'class="jumpyears"' in central and "SEM-JUMP-YEAR" not in central, "Chronological anos juntos numa linha igual original, sem quebrar carregamento"
 assert "DH-BMC-SPEAKERS-ALL" in central and "DH-BMC-SPEAKERS-SPECIAL" in central and "DH-BMC-SPEAKERS-MORNING" in central and "DH-BMC-SPEAKERS-PLENARY" in central and "Jump to section:" in central, "BMC pagina por pagina jump+anos juntos (Paulo 2027-01-01)"
 assert "chron-side" in central and "Other Indexes" in central and "Dragonfly-M8nVvF45DRxt" in central, "Chronological disposicao original barra lateral com links (Paulo aprovou)"
+# Names pacote de uma vez (Paulo aprovou 2027-01-01): inicial Jump to letter
+# + tabelinha sem Alphabetical Index/cards; letras com barra lateral e Jump
+# junto; link Names na frente do A so no Alphabetical index da pagina
+# inicial Biographies (Paulo 2027-01-01, fora de Other indexes e do
+# Site Map; letras das outras paginas sem alterar; A-Z como estava,
+# sem Ordering Index em nenhuma pagina deste pacote)
+_names=(site/"names.html").read_text(encoding="utf-8")
+assert _names.count("Jump to letter")==1 and "Alphabetical Index" not in _names and "Ordering Index" not in _names, "Names inicial aprovada"
+assert all(f"central.html#" in _names and f'">{_L}</a>' in _names for _L in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"), "Names tabelinha A-Z"
+_bio=(site/"biographies.html").read_text(encoding="utf-8")
+assert '<div class="alpha"><a class="names-link" href="names.html">Names</a> <a href="#letter-A" data-letter="A">A</a>' in _bio and ".alpha a.names-link{display:inline-block;color:var(--teal);border:1px solid var(--teal);border-radius:999px" in _bio and ".alpha{white-space:nowrap;overflow-x:auto}" in _bio and _bio.count('href="names.html"')==1 and "Ordering Index" not in _bio and _bio.count("data-letter=")==26, "Names na frente do A so no Alphabetical index da biographies inicial, fora de Other indexes/Site Map, outras letras intactas"
+assert "DH-BIOGRAPHIES-LETTER-[A-Z]" in central and "chronSide(true)" in central and "Bojarski, Bogdan (1931 - 2018)" in central, "Names letras barra lateral/jump/alias"
+assert "Ordering Index" not in central, "sem Ordering Index no pacote Names"
 assert (site / "contador.html").exists()
 assert len(files) + 2 > 21000, f"counter arquivos {len(files)+2} <= 21000: site incompleto"  # >21000, nunca <21000 invertido
 print(json.dumps({"patched": True, "files": len(files) + 2}))
@@ -145,6 +158,8 @@ for _f in sorted(site.glob("*.html")):
         assert ">Search</a>" not in _nav and ">Upload counter</a>" not in _nav, (_f.name,"Search/Upload counter no menu")
 _sm=(site/"sitemap.html").read_text(encoding="utf-8")
 assert _sm.count("central.html?section=")==41 and "Dragonfly-5ocodAEyzrQd" in _sm
+# Names fora do Site Map (Paulo cancelou 2027-01-01: faz parte de Biographies)
+assert "names.html" not in _sm, "Names nao entra no Site Map"
 # Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so endereco facil
 for _f in sorted(site.glob("*.html")):
     assert "https://andradepsa.github.io/dragon/" in _f.read_text(encoding="utf-8") and "https://fly10.pages.dev/" in _f.read_text(encoding="utf-8"), (_f.name,"Dragon History oficial/facil fora do rodape")

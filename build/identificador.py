@@ -29,6 +29,7 @@ MAIN_PAGES = {
     "search.html": "DH-SEARCH", "sitemap.html": "DH-SITEMAP",
     "central.html": "DH-CENTRAL", "contador.html": "DH-CONTADOR",
     "biography.html": "DH-BIOGRAPHIES-EULER",
+    "names.html": "DH-NAMES",
 }
 MAIN_CODES = {code_for_page(p): p for p in MAIN_PAGES}
 # biography.html is Euler's page: its identifier is Euler's archive code.
