@@ -44,6 +44,22 @@ def _abs(rel):
 
 def gerar(root=ROOT):
     root = pathlib.Path(root)
+    # Correcao permanente junto do Vigia (Paulo 2027-01-02): antes do
+    # delta, detecta pagina sem conteudo/curta em novos/ e completa o
+    # que der (citacao Kenneth O May Prize). Falha aqui nao derruba o
+    # delta: fica no relatorio impresso, pagina curta nao some calada.
+    try:
+        sys.path.insert(0, str(root / "build"))
+        import completar_sem_conteudo as C
+        rel = C.completar_novos(root / "novos",
+                                historico=root / "vigia-historico.jsonl")
+        print(json.dumps({"sem_conteudo": {
+            "detectadas": len(rel["detectadas"]),
+            "completadas": [c["id"] for c in rel["completadas"]],
+            "restantes": [r.get("id") for r in rel["restantes"]]}},
+            ensure_ascii=False))
+    except Exception as e:
+        print(json.dumps({"sem_conteudo_erro": repr(e)[:200]}, ensure_ascii=False))
     codigos = {}
     cf = root / "build/codigos.json"
     if cf.exists():

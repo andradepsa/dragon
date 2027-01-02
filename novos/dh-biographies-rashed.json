@@ -16,8 +16,18 @@
   "Summary",
   "Roshdi Rashed is a mathematician and historian of science who specialises the medieval Arab world.",
   "## Biography",
-  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
-  "To see them press THIS LINK.",
+  "Roshdi Rashed studied at Cairo University where he obtained the bachelor degree in philosophy 1956. He then moved to France where he studied at the University of Paris for a diploma in mathematics. He was awarded his \"Doctorat d'Etat\" in the history and philosophy of mathematics from Paris University. Since 1965 he has worked at the French National Centre for Scientific Research. He was a pioneer in the field of the history of Arab sciences.",
+  "Citation for the 2017 Kenneth O May Prize and Medal.",
+  "Roshdi Rashed is an eminent historian of mathematics specialising in Islamic mathematics and its relation with Greek mathematics on the one hand, and influence on modern mathematics on the other hand. He has shed considerable light on the work of several important Islamic mathematicians, including Banu Musa, Ibn Qurra, Ibn Sinan, al-Khazin, al-Quhi, Ibn al-Samh, Ibn Hud, and especially Ibn al-Haytham, who stands out as a towering figure of medieval Islamic mathematics. Rashed discovered, edited and translated a large number of manuscripts and through insightful analysis of their contents, has brought out their importance from the point of view of development of mathematics, their intricate relation with the Greek antecedents, and their influence and impact on the later European mathematics. The work has led to a sea change in our understanding of the significance of Islamic contributions, especially from what has now come to be viewed as the golden era of Islamic mathematics. It has also thrown new light on various aspects of Greek mathematics, especially of Apollonius and Diophantus, and their interrelation.",
+  "Born in 1936, Roshdi Rashed has spent the most part of his career affiliated with Paris Diderot University (Paris 7), as a researcher sponsored by the French CNRS. Among his several distinctions one may mention the CNRS Bronze Medal (1977), the distinction of Chevalier de la Légion d'Honneur (1989) awarded by the President of the French Republic, the Alexandre Koyré Medal (1990), the Prize and Medal from the Kuwait Foundation for the Advancement of Sciences (1999), and the King Faisal International Prize (2007). He has also received several honours from Arabic countries. He has about 40 books and more than 100 papers to his credit. He is a member of several academies, the chief editor of the journal Arabic Sciences and Philosophy: a Historical Journal (Cambridge University Press), and of the collections Histoire des Sciences Arabes (Beyrouth) and Sciences dans l'histoire (Blanchard, Paris). He is a member of scientific committees of the journals Revue de Synthèse (France), Bollettino di storia delle scienze matematiche (Italy), Istoriko-Matematicheskie Issledovaniya (Moscow), Islamic Studies (Pakistan) and Le Journal Scientifique Libanais (Beyrouth).",
+  "Extract from A Papadopoulos, Roshdi Rashed, Historian of Greek and Arabic mathematics.",
+  "The Kenneth O May Prize in history of mathematics is awarded every four years by the International Commission on the History of Mathematics (ICHM). It was awarded in 2017 to Roshdi Rashed, the Egyptian-French historian of mathematics.",
+  "Roshdi Rashed has brought about, through his work, a transformation of the landscape of our understanding of the history of Greek mathematics transmitted in Arabic, and of Arabic mathematics. He discovered, edited, translated, compared and published an incredibly large number of manuscripts, shedding new light on major classical Greek texts such as Diophantus's Arithmetica and Apollonius's Conics, and bringing to the forefront of the mathematical-historical scene a number of Arabic mathematicians whose names had been forgotten despite the fact that they produced remarkable pieces of work.",
+  "Rashed is the author of nearly 40 books, covering, from a historical perspective, the fields of algebra, geometry, arithmetic, analysis, trigonometry (spherical and Euclidean), optics, astronomy, epistemology, and philosophy of mathematics. Bringing new elements in the complex relationship between these subjects has been one of his other important achievements. The extent and the diversity of his contribution manifest his very broad vision.",
+  "Most of Rashed's books concern Arabic mathematics from its golden era (IXth-XIIIth century), or Greek mathematics transmitted through Arabic translations. His writings provide new insight on the intricate relation between Greek and Arabic mathematics as well as on the impact of translation of mathematical texts on research, and vice versa. The Arabs were not mere translators, as is often thought, but there were great mathematicians among them, and their translation effort was inspired by the realisation that mathematics is a science in which every generation builds on the works of the earlier ones, and where reading the old masters is a ferment for the new achievements. The translations they made were aimed at providing convenient access to the research groups to these texts. A translation and edition of difficult mathematical Greek texts by the Arabs which would be just for the purpose of learning or teaching is just inconceivable. This is one of the important outcomes of Rashed's industrious work.",
+  "Rashed also wrote books on mathematics from recent times (of Descartes, Fermat, etc.) establishing some fascinating connections with Arabic mathematics, some of which are found difficult by many to accept, on account of certain stereotypical beliefs.",
+  "As a general scheme, Rashed's publications on each subject he tackled include critical editions of texts originally written in Arabic often appearing for the first time with an extensive historical commentary, accompanied by interesting and compelling mathematical and philosophical commentaries, relating, on the one hand, Greek and Arabic mathematics, and on the other hand, later mathematics, generally from the European Renaissance period and sometimes from the modern times. This openness to and awareness of modern mathematics is another exceptional feature of Rashed's historical insight. His books are complemented by papers; he published about 100 of them.",
+  "Rashed's first publication dates from 1968, and his output went constantly on the ascendant from then on. He is still very active today (at the age of 80), working and publishing on various subjects. It is simply impossible to do justice within a short report to the totality of this work, even the most important part of it. On each topic, he published several monographs, articles and critical editions. It is worth noting that Rashed's writings on each topic that he dealt with are substantial in volume and depth.",
   "Other Mathematicians born in Egypt A Poster of Roshdi Rashed",
   "## Additional Resources",
   "Other websites about Roshdi Rashed:",
@@ -33,7 +43,7 @@
   "Last Update October 2026"
  ],
  "full_text": true,
- "word_count": 115,
+ "word_count": 1106,
  "links": [
   {
    "title": "Cairo, Egypt",
@@ -46,10 +56,6 @@
   {
    "title": "Kenneth O May",
    "href": "../May/"
-  },
-  {
-   "title": "THIS LINK",
-   "href": "../../Honours/May_Prize/#Rashed"
   },
   {
    "title": "Other Mathematicians born in Egypt",

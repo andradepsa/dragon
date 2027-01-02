@@ -9,7 +9,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import adicionar_novos as A
 import vigia_mactutor as V
 
-def item(src, titulo, n=40):
+def item(src, titulo, n=400):
     return {"title": titulo, "source_path": src,
             "body": [" ".join(["matematica"] * n)], "links": [], "images": []}
 
@@ -29,7 +29,7 @@ def main():
                 item("HistTopics/TemaNovo/index.html", "Tema Novo"),       # novo outra secao
                 {"title": "", "body": [], "links": [], "images": []},      # barrado infiltrado
                 item("Biographies/Euler/index.html", "Euler"),             # repetido arquivo
-                item("Biographies/JaNovo/index.html", "Ja Novo Mudou", 60),# atualizado chunk
+                item("Biographies/JaNovo/index.html", "Ja Novo Mudou", 500),# atualizado chunk
                 item("Biographies/NovoUm/index.html", "Novo Um")]          # duplicado no lote
         hist = td / "h.jsonl"
         resumo, chunk2, indice2, cod2 = A.cadastrar(cand, indice, chunk, codigos, hist)

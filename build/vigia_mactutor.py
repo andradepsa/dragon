@@ -207,6 +207,21 @@ def autocorrigir(it, correcoes):
             if sobra and l["title"] == "THIS LINK": sobra -= 1; continue
             novos.append(l)
         links = list(reversed(novos)); correcoes.append("THIS LINK link sobrando removido")
+    # poster lived: fonte traz "Find out more at: https://.../Biographies/X/"
+    # sem link estruturado; vira frase + link interno p/ biografia completa
+    # (padrao dos 49 posteres corrigidos; sem isto o poster e detectado
+    # sem conteudo/sem link e nao entra)
+    if "/poster/" in src:
+        for i, p in enumerate(it["body"]):
+            m = re.search(r"https?://\S*?(/Biographies/[^/\s]+/)", p)
+            if m and not any("/Biographies/" in str(l.get("href", ""))
+                             and "/poster/" not in str(l.get("href", ""))
+                             for l in links):
+                nome = str(it.get("title", "")).strip()
+                it["body"][i] = f"Find out more in the full biography of {nome}."
+                links.append({"title": f"full biography of {nome}",
+                              "href": m.group(1)})
+                correcoes.append("poster: link p/ biografia completa derivado")
     it["links"] = links
     imgs = []
     for im in it.get("images") or []:
@@ -220,11 +235,56 @@ def autocorrigir(it, correcoes):
     it["word_count"] = sum(len(p.split()) for p in it["body"])
     return it
 
+ENCAMINHAMENTO = ("Details for this mathematician are given in the citations",
+                  "Details are given in the citations")
+
+def _poster(it):
+    src = str(it.get("source_path") or "")
+    return "/poster/" in src or str(it.get("identifier") or "").endswith("POSTER-LIVED")
+
+def _subpagina_bio(it):
+    # quotations/pictdisplay/poster e subpaginas (Plancherel/Societies):
+    # curtas por desenho, nao sao a biografia principal
+    src = str(it.get("source_path") or "")
+    partes = [p for p in src.split("/") if p and p != "index.html"]
+    return it.get("section") == "Biographies" and len(partes) != 2
+
+def sem_conteudo(it):
+    """Paulo 2027-01-02: programa DETECTA pagina sem conteudo/curta e nao
+    aceita baixar/publicar assim. Retorna lista de erros (vazia = ok).
+    Biografia principal <300 palavras ou so encaminhamento = erro;
+    generica <150 = erro; poster curto isento SE tiver link p/ biografia;
+    quotations/pictdisplay/subpagina curtos por desenho, isentos."""
+    erros = []
+    palavras = sum(len(p.split()) for p in it.get("body") or [])
+    corpo = " ".join(it.get("body") or [])
+    if _poster(it):
+        tem_link_bio = any("/Biographies/" in str(l.get("href", ""))
+                           and "/poster/" not in str(l.get("href", ""))
+                           for l in it.get("links") or [])
+        if palavras < 10 or not tem_link_bio:
+            erros.append(f"sem conteudo: poster {palavras} palavras"
+                         + ("" if tem_link_bio else " sem link para a biografia"))
+        return erros
+    if _subpagina_bio(it):
+        return erros
+    if any(f in corpo for f in ENCAMINHAMENTO):
+        erros.append("sem conteudo: pagina so de encaminhamento "
+                     "(detalhes nas citacoes, sem texto proprio)")
+    if it.get("section") == "Biographies" and palavras < 300:
+        erros.append(f"sem conteudo: biografia principal curta "
+                     f"({palavras} palavras, minimo 300)")
+    elif it.get("section") != "Biographies" and palavras < 150:
+        erros.append(f"sem conteudo: pagina curta "
+                     f"({palavras} palavras, minimo 150)")
+    return erros
+
 def qualidade(it):
     erros, avisos = [], []
     if not str(it.get("title", "")).strip(): erros.append("sem titulo")
     palavras = sum(len(p.split()) for p in it.get("body") or [])
-    if palavras < 20:
+    erros += sem_conteudo(it)
+    if palavras < 20 and not erros:
         if it.get("images") or it.get("links"):
             avisos.append("texto curto com imagem/link (poster/indice)")
         else:
@@ -277,6 +337,14 @@ def avaliar(candidatos, indice, hashes_existentes=None, historico=None):
                                       "tentativa": tentativa, "correcoes": novas, "erros": erros})
             if not erros: break
         ident, src = it.get("identifier"), it.get("source_path")
+        if erros and all(e.startswith("sem conteudo") for e in erros) \
+                and (ident in ids or (src and src in srcs)):
+            # ja publicado e INALTERADO: nao re-barra o legado a cada rodada
+            # (quem completa e build/completar_sem_conteudo.py); se a fonte
+            # MUDOU para versao curta, barra abaixo normalmente
+            antigo = hashes_existentes.get(src) or hashes_existentes.get(ident)
+            if not antigo or antigo == hash_conteudo(it):
+                repetidos.append(ident); continue
         if erros:
             barrados.append({"id": ident, "src": src, "erros": erros, "correcoes": correcoes}); continue
         h = hash_conteudo(it)
@@ -474,7 +542,7 @@ def scan_crawl(url_base, indice, max_fetch=200, historico=None):
 def _item_teste(secao, n=1, **kw):
     it = {"title": f"Teste {secao} {n}", "section": secao,
           "source_path": f"{secao}/Teste{n}/index.html",
-          "body": [" ".join(["palavra"] * 30)], "links": [], "images": []}
+          "body": [" ".join(["palavra"] * 400)], "links": [], "images": []}
     it.update(kw); return it
 
 def health(historico=None):
@@ -486,9 +554,9 @@ def health(historico=None):
     cand = [_item_teste(s, 99) for s in SECOES]                       # 41 secoes
     cand.append(_item_teste("CategoriaNovaXYZ", 1))                   # categoria nova
     cand.append(_item_teste("Biographies", 1))                        # repetido
-    cand.append(_item_teste("Biographies", 1, body=[" ".join(["novo"] * 40)]))  # atualizado
+    cand.append(_item_teste("Biographies", 1, body=[" ".join(["novo"] * 500)]))  # atualizado
     cand.append({"source_path": "Curves/SemTitulo/index.html",         # autocorrigivel
-                 "body": "MacTutor THIS LINK " + " ".join(["x"] * 30),
+                 "body": "MacTutor THIS LINK " + " ".join(["x"] * 200),
                  "links": [{"title": "THIS LINK", "href": "https://example.org/"}]})
     cand.append({"title": "", "body": [], "links": [], "images": []})  # barrado
     ap, at, ba, re_ = avaliar(cand, indice, hashes, historico)
@@ -498,6 +566,19 @@ def health(historico=None):
     testes["atualizado_detectado"] = len(at) == 1
     testes["autocorrecao"] = any(i["section"] == "Curves" for i in ap)
     testes["barrado_nao_entra"] = len(ba) == 1
+    curta = autocorrigir({"title": "Curta", "section": "Biographies",
+        "source_path": "Biographies/Curta/index.html",
+        "body": ["Details for this mathematician are given in the citations "
+                 "for the Kenneth O May Prize. To see them press THIS LINK."],
+        "links": [{"title": "THIS LINK", "href": "../../Honours/May_Prize/#Curta"}],
+        "images": ["x.jpg"]}, [])
+    testes["sem_conteudo_detectado"] = bool(sem_conteudo(curta)) and bool(qualidade(curta)[0])
+    poster = autocorrigir({"title": "Poster", "section": "Biographies",
+        "source_path": "Biographies/Curta/poster/lived/index.html",
+        "body": ["Poster of Curta was born in 1950. Find out more in the full biography."],
+        "links": [{"title": "full biography", "href": "/Biographies/Curta/"}],
+        "images": ["x.jpg"]}, [])
+    testes["poster_curto_isento"] = not sem_conteudo(poster)
     with tempfile.TemporaryDirectory() as td:
         est = pathlib.Path(td) / "estado.json"
         salvar_estado(est, {"versao": 1, "paginas": {"a": "1"}, "arquivos": {}})

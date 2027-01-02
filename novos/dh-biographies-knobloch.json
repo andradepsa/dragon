@@ -16,8 +16,10 @@
   "Summary",
   "Eberhard Knobloch is a German historian of science and mathematics who did important work on Euler.",
   "## Biography",
-  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
-  "To see them press THIS LINK.",
+  "Eberhard Knobloch studied classics and mathematics at the University of Berlin and the Technical University of Berlin from 1962 to 1967. He qualified as a high school teacher and taught ancient languages at Goethe-Gymnasium in Berlin. He studied under Christoph Scriba for his doctorate at the Technische Universität Berlin which was awarded in 1972. From 1973 he taught mathematics at the College of Education in Berlin becoming a professor in 1976. From 1981 until he retired in 2009 he was professor of history of science at the Technical University of Berlin. His studies of mathematical work of Gottfried Wilhelm Leibniz are particularly significant.",
+  "Citation for the 2017 Kenneth O May Prize and Medal.",
+  "Born in 1943, Eberhard Knobloch studied mathematics, classical philology, philosophy, and history of science and technology. In 1972 he completed his PhD in history of science and technology, and in 1976 he passed the habilitation in this subject. Since 1981 he has been Professor of History of Science and Technology at the Technical University of Berlin, since 2002 Academy Professor at the University and at the Berlin-Brandenburg Academy of Sciences and Humanities (the former Prussian Academy of Sciences). He has promoted the history of mathematics as head of its most important societies, including the ICHM, and as editor of its publication series and journals including Historia Mathematica. Knobloch was President of the International Academy of the History of Science from 2005 to 2007 and President of the European Society for the History of Science from 2006 to 2008. His written record is truly impressive, amounting to some 300 books or papers on history or philosophy of science and technology",
+  "Knobloch started his career as a historian of mathematics and science with his pioneering studies on the mathematical work of Gottfried Wilhelm Leibniz. The latter has remained a central point of reference for his scholarly research. He has carried out a series of studies of Leibniz's theory of determinants and contributions to actuarial mathematics, as well as an impressive number of ground-breaking articles on several aspects of the mathematical work of Leibniz. Particularly notable is his critical edition with commentary of Leibniz's \"De quadratura arithmetica circuii ellipseos et hyperbolae cujus corollarium est trigonometria sine tabulis,\" published in 1993 (Göttingen: Vandenhoeck & Ruprecht). Some of Knobloch's insights into Leibniz's analysis are presented at a more general level in his article \"Galileo and Leibniz: Different Approaches to Infinity\" (Archive for History of Exact Sciences 54 (1999), 87-99). Knobloch established series 7 and 8 of the Leibniz-Edition and served as its editor for many years. It is no exaggeration to say that he has gained an international reputation as a leading expert for the edition of works of scientists in the period from 1600 to the present. Besides the edition of Leibniz's works he was involved in the edition of the works of the astronomer Johannes Kepler and in the edition of the letters of the German natural scientist Alexander von Humboldt. As a historian of mathematics Knobloch has not only published on a broad range of topics and figures in the seventeenth and eighteenth centuries, but also made important contributions to the history of probability theory, error theory, determinant theory and to measurement and integration theory in the nineteenth and twentieth centuries.",
   "Other Mathematicians born in Germany A Poster of Eberhard Knobloch",
   "## Additional Resources",
   "Other websites about Eberhard Knobloch:",
@@ -33,7 +35,7 @@
   "Last Update October 2026"
  ],
  "full_text": true,
- "word_count": 117,
+ "word_count": 638,
  "links": [
   {
    "title": "Görlitz, Saxony, Germany",
@@ -46,10 +48,6 @@
   {
    "title": "Kenneth O May",
    "href": "../May/"
-  },
-  {
-   "title": "THIS LINK",
-   "href": "../../Honours/May_Prize/#Knobloch"
   },
   {
    "title": "Other Mathematicians born in Germany",

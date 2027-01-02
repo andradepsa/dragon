@@ -19,7 +19,7 @@ Uso:
 
 Responsavel: andradepsageral@gmail.com. Ganho R$ 0.
 """
-import argparse, copy, json, pathlib, re, sys, urllib.request
+import argparse, copy, json, pathlib, re, sys, time, urllib.error, urllib.request
 
 for _d in (pathlib.Path(__file__).parent, pathlib.Path.cwd() / "build", pathlib.Path.cwd()):
     if str(_d) not in sys.path:
@@ -40,15 +40,36 @@ def _ler(path, padrao):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def registrar_codigo(alias):
-    """Codigo real no resolvedor dgfly (idempotente por URL canonica)."""
-    req = urllib.request.Request(
-        RESOLVER, data=json.dumps({"url": SITE + "central.html#" + alias}).encode(),
-        headers={"content-type": "application/json", "User-Agent": "Mozilla/5.0"})
-    d = json.load(urllib.request.urlopen(req, timeout=60))
-    if not CODE_RE.fullmatch(str(d.get("code", ""))):
-        raise RuntimeError(f"resolvedor sem codigo valido p/ {alias}: {d}")
-    return d["code"]
+def registrar_codigo(alias, tentativas=7, dormir=time.sleep):
+    """Codigo real no resolvedor dgfly (idempotente por URL canonica).
+
+    Paulo 2027-01-02: HTTP 429 NAO e barrado definitivo (9 posteres da
+    primeira rodada se perderam assim). Retry com espera crescente,
+    respeitando Retry-After; so desiste apos todas as tentativas e ai
+    vira pendente_registro, nunca barrado."""
+    ultimo = None
+    for t in range(1, tentativas + 1):
+        try:
+            req = urllib.request.Request(
+                RESOLVER, data=json.dumps({"url": SITE + "central.html#" + alias}).encode(),
+                headers={"content-type": "application/json", "User-Agent": "Mozilla/5.0"})
+            d = json.load(urllib.request.urlopen(req, timeout=60))
+            if not CODE_RE.fullmatch(str(d.get("code", ""))):
+                raise RuntimeError(f"resolvedor sem codigo valido p/ {alias}: {d}")
+            return d["code"]
+        except urllib.error.HTTPError as e:
+            ultimo = e
+            if e.code not in (429, 500, 502, 503, 504) or t == tentativas:
+                raise
+            espera = e.headers.get("Retry-After") if e.headers else None
+            dormir(min(float(espera), 120) if espera and str(espera).isdigit()
+                   else min(5 * 2 ** (t - 1), 120))
+        except Exception as e:
+            ultimo = e
+            if t == tentativas:
+                raise
+            dormir(min(5 * 2 ** (t - 1), 120))
+    raise ultimo
 
 
 def candidatos_manual(novos_dir):
@@ -95,7 +116,7 @@ def cadastrar(candidatos, indice_items, chunk_items, codigos, historico=None,
     usados.update({i["code"]: i["id"] for i in indice_items if i.get("code")})
     chunk = {i["id"]: i for i in chunk_items}
     indice = {i["id"]: i for i in indice_items}
-    cadastrados, pendentes = [], []
+    cadastrados, pendentes, pendentes_retry = [], [], []
     for tipo, it in entrar:
         alias = it["id"]
         code = mapa.get(alias) or (indice.get(alias) or {}).get("code")
@@ -106,8 +127,14 @@ def cadastrar(candidatos, indice_items, chunk_items, codigos, historico=None,
                     code = registrar_fn(alias)
                     mapa[alias] = code
                     registrado = True
-                except Exception as e:  # sem codigo real nao entra
-                    barrados.append({"id": alias, "erros": [f"registro dgfly falhou: {e}"]})
+                except Exception as e:  # sem codigo real nao entra AGORA,
+                    # mas 429/rede nao e barrado definitivo: pendente p/
+                    # proxima rodada tentar de novo (Paulo 2027-01-02)
+                    pendentes_retry.append({"id": alias,
+                                            "erro": f"registro dgfly pendente: {e}"})
+                    if historico:
+                        V.registrar(historico, {"evento": "registro_pendente",
+                                                "id": alias, "erro": str(e)[:200]})
                     continue
             else:
                 code = code_for_alias(alias)
@@ -136,6 +163,7 @@ def cadastrar(candidatos, indice_items, chunk_items, codigos, historico=None,
     resumo = {"candidatos": len(candidatos), "cadastrados": cadastrados,
               "atualizados_fora_do_chunk": fora, "barrados": barrados,
               "repetidos": repetidos, "pendente_registro": pendentes,
+              "pendente_registro_retry": pendentes_retry,
               "chunk_total": len(chunk), "indice_total": len(indice)}
     if historico:
         V.registrar(historico, {"evento": "cadastro_resumo",

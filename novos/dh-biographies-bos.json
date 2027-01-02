@@ -19,8 +19,14 @@
   "Summary",
   "Henk Bos was a Dutch historian of mathematics who contributed to the study of René Descartes.",
   "## Biography",
-  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
-  "To see them press THIS LINK.",
+  "Henk Bos was a student of Hans Freudenthal and Jerome Ravetz at Utrecht University and received his doctorate in 1973. He worked at Utrecht University for most of his career being promoted to professor of history of mathematics in 1985. He retired in 2005 and received an honorary appointment as professor of the history of mathematics at the University of Aarhus. He had an innovative approach to the history of mathematics and his historical methodology is important.",
+  "Citation for the 2005 Kenneth O May Prize and Medal.",
+  "On behalf of the International Commission for the History of Mathematics, it is my great pleasure to present the 2005 Kenneth O May Prize and Medal to Henk Bos (The Netherlands).",
+  "Henk Bos earned his Ph.D. from Utrecht University in 1973 for a dissertation entitled \"Differentials, Higher Order Differentials and the Derivative in the Leibnizian Calculus.\" This major study, which appeared in the Archive for History of Exact Sciences under that same title in 1974, was the first to draw attention to, and explain, what Leibniz's differentials actually are and how they were used; in so doing, it illuminated several otherwise puzzling features of the Leibnizian calculus.",
+  "By 1981, Bos's research interests had shifted to the roles of geometry and algebra in the work of Descartes. In that year, he published another major work \"On the Representation of Curves in Descartes' Géométrie\" and then three years later yet another fundamental study on \"Arguments on Motivation in the Rise and Decline of a Mathematical Theory: The 'Construction of Equations,' 1637-ca. 1750,\" both again in the Archive for History of Exact Sciences. It is not, however, the careful reading of all of Descartes's relevant writings that makes these works stand out (although selective readings are the norm). Nor is it the attention to the decline of a mathematical theory that is particularly noteworthy in Bos's research, although that too is unusual in a field often given over to the celebration of accomplishment. Rather, it is the steady force of his critical intellect that makes his research exceptional. He took a subject - the invention of Cartesian geometry, which most historians of mathematics thought they knew - and showed that they did not know it. He accomplished this in the best historical tradition, namely, by reading the historical texts carefully on their own terms. He examined Descartes' conceptions both of a curve and of how properly to answer geometrical questions. He then showed how these conceptions governed the formation of Descartes' remarkable work and how they shaped considerations of such questions for a century. Finally, he documented how these ideas waned as the original rationale behind them ceased to convince.",
+  "This body of work earned Henk Bos a professorship of the history of mathematics in 1985 at Utrecht University where he has, indeed, spent his entire career. The very next year, in 1986, his work was again recognised when he was honoured as an invited speaker at the International Congress of Mathematicians held in Berkeley, California. Many of the historical issues that he had addressed up to this point were collected in a book of essays, entitled Lectures in the History of Mathematics, which was published in 1993 and reprinted in 1997 in the HMATH series of the American Mathematical Society and the London Mathematical Society. A volume well regarded by mathematicians, who find in him a trustworthy writer of mathematics, it has effectively extended Bos's audience beyond the community of historians of mathematics to the international mathematical community as a whole. These essays document a further feature of his work: the enormous pleasure he takes in what he writes about, and which he invariably conveys.",
+  "In 2001, Bos's long-awaited book, Redefining Geometrical Exactness: Descartes' Transformation of the Early Modern Concept of Construction, was published by Springer-Verlag. A work of exceptional distinction, it greatly extends and refines his earlier analysis of Descartes, in addition to considering seriously the responses that other scholars have made to his historical research. It looks at Descartes's contemporaries and immediate predecessors: Clavius, Viète, Kepler, and Fermat; it is deeply versed in the sources, as good history should be; yet, its most profound characteristic is its thoughtfulness. Bos gives to this seventeenth-century material the kind of careful attention it was given by the experts when it was new. It is an exploration of what counted as good mathematics in a particular period and is crafted, as its title suggests, around the concept of exactness. When is a mathematical description exact? What sorts of constructions are to be allowed? This is, dare one say, \"exactly\" the right question to ask. The result is a book that not only recaptures a major aspect of the mathematics of its time but also strongly suggests how much more good work can be done elsewhere in the history of mathematics provided the historian has the ability to ask such a good question and to pursue its answers so sensitively.",
+  "Henk Bos has, through his deep and insightful research, fundamentally shaped present-day understanding of the mathematics of the seventeenth century. It is for this accomplishment that the International Commission for the History of Mathematics is proud to present to him the 2005 Kenneth O May Prize and Medal.",
   "Other Mathematicians born in Netherlands A Poster of Henk Bos",
   "## Additional Resources",
   "Other websites about Henk Bos:",
@@ -36,7 +42,7 @@
   "Last Update October 2026"
  ],
  "full_text": true,
- "word_count": 124,
+ "word_count": 973,
  "links": [
   {
    "title": "Enschede, The Netherlands",
@@ -49,10 +55,6 @@
   {
    "title": "Kenneth O May",
    "href": "../May/"
-  },
-  {
-   "title": "THIS LINK",
-   "href": "../../Honours/May_Prize/#Bos"
   },
   {
    "title": "Other Mathematicians born in Netherlands",

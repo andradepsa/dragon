@@ -9,7 +9,7 @@ import vigia_mactutor as V
 
 def pagina(titulo, extra=""):
     return (f"<html><body><main><h1>{titulo}</h1><p>"
-            + " ".join(["matematica"] * 40) + f" {extra}</p></main></body></html>")
+            + " ".join(["matematica"] * 400) + f" {extra}</p></main></body></html>")
 
 def main():
     with tempfile.TemporaryDirectory() as td:
@@ -34,7 +34,7 @@ def main():
         ap2, at2, ba2, re2 = V.avaliar(cand, indice2, hashes)
         assert not ap2 and not at2 and len(re2) == 2, (ap2, at2, re2)
         # conteudo mudou = atualizado, nao repetido nem duplicado
-        cand[0] = dict(cand[0], body=[" ".join(["mudou"] * 50)])
+        cand[0] = dict(cand[0], body=[" ".join(["mudou"] * 500)])
         ap3, at3, ba3, re3 = V.avaliar(cand[:1], indice2, hashes)
         assert len(at3) == 1 and not ap3, (ap3, at3)
         # aprovado entra em chunk+indice e auditoria enxerga (ponta a ponta)

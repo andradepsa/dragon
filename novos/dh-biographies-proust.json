@@ -16,8 +16,13 @@
   "Summary",
   "Christine Proust is a French historian of mathematics known for her research on Babylonian mathematics.",
   "## Biography",
-  "Details for this mathematician are given in the citations for the Kenneth O May Prize.",
-  "To see them press THIS LINK.",
+  "Christine Proust worked as a secondary school mathematics teacher for twenty years before she began her studies of epistemology and history of science at Paris Diderot University. She was awarded her diploma in 1999 and doctorate in 2004. She became a professor at Paris Diderot University in 2010, and became a director of research in the SPHERE (Sciences, Philosophie, Histoire) laboratory in 2011.",
+  "Citation for the 2021 Kenneth O May Prize and Medal.",
+  "Christine Proust is professor emeritus and senior researcher at the SPHERE laboratory, CNRS, and Université de Paris. Proust's work on calculation techniques, such as her work on a Mesopotamian abacus, elucidated basic mathematical practice and enables us to understand this mathematical culture as distinct from our own. Her work on mathematics at Old Babylonian Nippur changed how we view Babylonian mathematics, affording a better understanding of how numbers, metrology, and calculation were learned and exploited in this distant and unique mathematical culture. Her research on numbers and metrology, produced a more transparent methodology than seen previously, which in turn fosters greater access to Babylonian mathematics by both Assyriologists and by historians of mathematics. Her work on scholars and scholarship in the Mesopotamian city of Uruk, helps us understand how knowledge was produced, circulated, and preserved within an ancient society. Finally, her research into historiography helps us better understand the impact and shortcomings of past research into the history of mathematics.",
+  "Proust has developed numerous partnerships to promote research into the history of Babylonian mathematics. She has collaborated to produce new tools to research Babylonian mathematics, and worked closely with researchers from all over the world going beyond her own academic environments to support less experienced researchers and researchers from outside her own academic community. Since the 2000's Proust has worked with the Cuneiform Digital Library Initiative to provide open-access images and editions of cuneiform texts and in the process has pioneered how numbers and metrological systems can be digitalised.",
+  "As a teacher, Proust has and will have a lasting impact on both Assyriology and the history of mathematics. She has taken students in ancient geometry, ancient algebra, historiography, education, and much more. She has for years now presided over a group interested in the history of mathematics from all across the globe - from Brazil to Germany, the US to the UK - that meets regularly in person and online to better understand Babylonian mathematics and exchange ideas on this subject.",
+  "Abstract of the May Prize lecture given by Christine Proust (11 July 2022).",
+  "Mathematical cuneiform sources are extremely fragmented. Thousands of pieces of clay tablets are scattered in numerous museums in the Near East, Europe and the United States or in private collections. The material history of these documents is mostly unknown due to the destruction of the ancient archives during illegal excavations and their dispersion on the antiquities market. However, countless mathematical, philological, textual and archaeological information can be extracted from these documents. Each of these clues, however tenuous, is valuable and deserves to be meticulously observed, analysed and connected to others. My first researches were on school tablets. At first sight, there was little chance that these fragments, generally in rather poor condition, would deliver any sensational mathematical revelation. What interest could a historian have in these repetitive school drafts, generally considered to be of very low level? The reconstruction of the mathematics curriculum that was implemented in scribal schools was one of the main goals of my first studies. Understanding the way in which young scribes were trained in mathematics allowed me to penetrate some of the genuine ideas of ancient scribes concerning numbers, quantification, operations, and reasoning. In this presentation, we will move from some seemingly innocuous observations on very basic texts to the discovery of unexpectedly deep mathematical concepts.",
   "Other Mathematicians born in France A Poster of Christine Proust",
   "## Additional Resources",
   "Other websites about Christine Proust:",
@@ -32,7 +37,7 @@
   "Last Update October 2026"
  ],
  "full_text": true,
- "word_count": 108,
+ "word_count": 715,
  "links": [
   {
    "title": "View three larger pictures",
@@ -41,10 +46,6 @@
   {
    "title": "Kenneth O May",
    "href": "../May/"
-  },
-  {
-   "title": "THIS LINK",
-   "href": "../../Honours/May_Prize/#Proust"
   },
   {
    "title": "Other Mathematicians born in France",
