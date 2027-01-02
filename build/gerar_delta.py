@@ -39,7 +39,8 @@ RAW = "https://raw.githubusercontent.com/andradepsa/dragon/main/"
 CHUNK_URL = RAW + "delta/Novos-001.json"
 
 def _abs(rel):
-    return rel if rel.startswith(("http://", "https://")) else RAW + "novos-img/" + rel.lstrip("/")
+    # data: ja e a foto embutida; prefixar RAW quebra a imagem (Paulo 2027-01-02)
+    return rel if rel.startswith(("http://", "https://", "data:")) else RAW + "novos-img/" + rel.lstrip("/")
 
 def gerar(root=ROOT):
     root = pathlib.Path(root)
@@ -61,7 +62,7 @@ def gerar(root=ROOT):
         it["images"] = [_abs(r) for r in it.get("images") or []]
         for p in it.get("image_links") or []:
             for k in ("thumb", "href"):
-                if p.get(k) and not p[k].startswith(("http", "#")) and "." in p[k].rsplit("/", 1)[-1]:
+                if p.get(k) and not p[k].startswith(("http", "#", "data:")) and "." in p[k].rsplit("/", 1)[-1]:
                     p[k] = _abs(p[k])
         chunk.append(it)
         indice.append({"id": alias, "code": it["code"], "title": it["title"],

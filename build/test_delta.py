@@ -13,7 +13,8 @@ with tempfile.TemporaryDirectory() as td:
         {"items": {"DH-BIOGRAPHIES-TESTE": "Dragonfly-AAAAAAAAAAAA"}}))
     item = {"id": "DH-BIOGRAPHIES-TESTE", "title": "Teste", "section": "Biographies",
             "type": "biography", "word_count": 10, "source_path": "Biographies/Teste/index.html",
-            "body": "x", "images": ["Biographies/Teste/teste.jpg"],
+            "body": "x", "images": ["Biographies/Teste/teste.jpg",
+                                      "data:image/jpeg;base64,/9j/abc"],
             "image_links": [{"thumb": "Biographies/Teste/thumb.jpg",
                              "href": "Biographies/Teste/teste.jpg"}]}
     (r / "novos/dh-biographies-teste.json").write_text(json.dumps(item))
@@ -24,7 +25,8 @@ with tempfile.TemporaryDirectory() as td:
     assert all(v["mudou"] for v in res["arquivos"].values())
     delta_bytes = sum(v["bytes"] for v in res["arquivos"].values())
     chunk = json.loads((r / "delta/Novos-001.json").read_text())["items"][0]
-    assert chunk["images"] == [RAW + "novos-img/Biographies/Teste/teste.jpg"]
+    assert chunk["images"] == [RAW + "novos-img/Biographies/Teste/teste.jpg",
+                                "data:image/jpeg;base64,/9j/abc"]
     assert chunk["code"] == "Dragonfly-AAAAAAAAAAAA"
     ind = json.loads((r / "delta/indice.json").read_text())["items"][0]
     assert ind["chunk"] == RAW + "delta/Novos-001.json"
