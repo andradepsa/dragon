@@ -4037,7 +4037,7 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
  // BMC All speakers, pagina por pagina (Paulo 2027-01-01): Jump to section
  // a-z juntos numa linha e anos do palestrante na mesma linha do nome,
  // disposicao original, formato nosso. Escopado SO nesta pagina.
- const isBmcAll=['DH-BMC-SPEAKERS-ALL','DH-BMC-SPEAKERS-SPECIAL','DH-BMC-SPEAKERS-MORNING'].includes(it.identifier||it.id);let bmcJump=[],bmcSpeaker='',bmcYears=[];
+ const isBmcAll=['DH-BMC-SPEAKERS-ALL','DH-BMC-SPEAKERS-SPECIAL','DH-BMC-SPEAKERS-MORNING','DH-BMC-SPEAKERS-PLENARY'].includes(it.identifier||it.id);let bmcJump=[],bmcSpeaker='',bmcYears=[];
  const flushBmc=()=>{if(bmcJump.length){out+='<p class="jumpyears">Jump to section: '+bmcJump.map(y=>`<a href="#" data-jump="${esc(y)}">${esc(y)}</a>`).join(', ')+'</p>';bmcJump=[]}
   if(bmcSpeaker){out+=`<p>${linkify(bmcSpeaker,true)} ${bmcYears.map(y=>linkify(y,true)).join(' ')}</p>`;bmcSpeaker='';bmcYears=[]}};
  for(const p of paras){
