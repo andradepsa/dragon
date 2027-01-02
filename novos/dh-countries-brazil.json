@@ -1,0 +1,636 @@
+{
+ "id": "DH-COUNTRIES-BRAZIL",
+ "identifier": "DH-COUNTRIES-BRAZIL",
+ "section": "Countries",
+ "type": "generic",
+ "title": "Brazil",
+ "subtitle": "",
+ "meta": {},
+ "body": [
+  "## Mathematicians Born In Brazil",
+  "• Ávila, Artur (1979 -)",
+  "• Andrade, Paulo Sérgio de (1982 -)",
+  "• Catunda, Omar (1906 - 1986)",
+  "• Chaves, Marília Peixoto (1921 - 1961)",
+  "• de Melo, Welington (1946 - 2016)",
+  "• Dias, Cândido da Silva (1913 - 1998)",
+  "• Franca, Leopoldo (1959 - 2012)",
+  "• Gomes de Souza, Joaquim (1829 - 1864)",
+  "• Gomide, Elza Furtado (1925 - 2013)",
+  "• Lima, Elon (1929 - 2017)",
+  "• Loibel, Gilberto (1932 - 2013)",
+  "• Lyra, Carlos (1927 - 1974)",
+  "• Mello e Souza, Júlio (1895 - 1974)",
+  "• Melo, Welington de (1946 - 2016)",
+  "• Monteiro, Jacy (1918 - 1975)",
+  "• Nachbin, Leopoldo (1922 - 1993)",
+  "• Palis, Jacob (1940 -)",
+  "• Peixoto, Marília (1921 - 1961)",
+  "• Peixoto, Maurício (1921 - 2019)",
+  "• Ribenboim, Paulo (1928 -)",
+  "• Schenberg, Mário (1914 - 1990)",
+  "• Silva Dias, Cândido da (1913 - 1998)",
+  "• Souza, Joaquim Gomes de (1829 - 1864)",
+  "• Souza, Júlio Mello e (1895 - 1974)",
+  "• Souzinha (1829 - 1864)",
+  "• Tahan, Malba (1895 - 1974)",
+  "## Countries",
+  "• Algeria",
+  "• Argentina",
+  "• Armenia",
+  "• Australia",
+  "• Austria",
+  "• Azerbaijan",
+  "• Bangladesh",
+  "• Barbados",
+  "• Belarus",
+  "• Belgium",
+  "• Bolivia",
+  "• Bosnia",
+  "• Bulgaria",
+  "• Burkina Faso",
+  "• Cameroon",
+  "• Canada",
+  "• Channel Islands",
+  "• Chile",
+  "• China",
+  "• Colombia",
+  "• Croatia",
+  "• Cuba",
+  "• Czech Republic",
+  "• Denmark",
+  "• Egypt",
+  "• England",
+  "• Estonia",
+  "• Finland",
+  "• France",
+  "• Georgia",
+  "• Germany",
+  "• Ghana",
+  "• Gibraltar",
+  "• Greece",
+  "• Haiti",
+  "• Hungary",
+  "• Iceland",
+  "• India",
+  "• Indonesia",
+  "• Iran",
+  "• Iraq",
+  "• Ireland",
+  "• Israel",
+  "• Italy",
+  "• Jamaica",
+  "• Japan",
+  "• Jordan",
+  "• Kazakhstan",
+  "• Kenya",
+  "• Kosovo",
+  "• Latvia",
+  "• Lebanon",
+  "• Lesotho",
+  "• Libya",
+  "• Lithuania",
+  "• Luxembourg",
+  "• Macedonia",
+  "• Malta",
+  "• Mexico",
+  "• Moldova",
+  "• Montenegro",
+  "• Morocco",
+  "• Netherlands",
+  "• New Caledonia",
+  "• New Zealand",
+  "• Nigeria",
+  "• North Korea",
+  "• Norway",
+  "• Pakistan",
+  "• Poland",
+  "• Portugal",
+  "• Romania",
+  "• Russia",
+  "• Scotland",
+  "• Serbia",
+  "• Slovakia",
+  "• Slovenia",
+  "• South Africa",
+  "• South Korea",
+  "• Spain",
+  "• Sweden",
+  "• Switzerland",
+  "• Syria",
+  "• Taiwan",
+  "• Tajikistan",
+  "• Tanzania",
+  "• Tunisia",
+  "• Turkey",
+  "• Ukraine",
+  "• Uruguay",
+  "• USA",
+  "• Uzbekistan",
+  "• Venezuela",
+  "• Vietnam",
+  "• Wales",
+  "• Zimbabwe"
+ ],
+ "full_text": true,
+ "word_count": 376,
+ "links": [
+  {
+   "title": "Ávila, Artur",
+   "href": "../../Biographies/Avila/index.html"
+  },
+  {
+   "title": "Andrade, Paulo Sérgio de",
+   "href": "../../Biographies/Andrade_Paulo/index.html"
+  },
+  {
+   "title": "Catunda, Omar",
+   "href": "../../Biographies/Catunda/index.html"
+  },
+  {
+   "title": "Chaves, Marília Peixoto",
+   "href": "../../Biographies/Peixoto_Marilia/index.html"
+  },
+  {
+   "title": "de Melo, Welington",
+   "href": "../../Biographies/De_Melo/index.html"
+  },
+  {
+   "title": "Dias, Cândido da Silva",
+   "href": "../../Biographies/Silva_Dias/index.html"
+  },
+  {
+   "title": "Franca, Leopoldo",
+   "href": "../../Biographies/Franca/index.html"
+  },
+  {
+   "title": "Gomes de Souza, Joaquim",
+   "href": "../../Biographies/Souza_Gomes/index.html"
+  },
+  {
+   "title": "Gomide, Elza Furtado",
+   "href": "../../Biographies/Gomide/index.html"
+  },
+  {
+   "title": "Lima, Elon",
+   "href": "../../Biographies/Lima/index.html"
+  },
+  {
+   "title": "Loibel, Gilberto",
+   "href": "../../Biographies/Loibel/index.html"
+  },
+  {
+   "title": "Lyra, Carlos",
+   "href": "../../Biographies/Lyra/index.html"
+  },
+  {
+   "title": "Mello e Souza, Júlio",
+   "href": "../../Biographies/Souza/index.html"
+  },
+  {
+   "title": "Melo, Welington de",
+   "href": "../../Biographies/De_Melo/index.html"
+  },
+  {
+   "title": "Monteiro, Jacy",
+   "href": "../../Biographies/Monteiro/index.html"
+  },
+  {
+   "title": "Nachbin, Leopoldo",
+   "href": "../../Biographies/Nachbin/index.html"
+  },
+  {
+   "title": "Palis, Jacob",
+   "href": "../../Biographies/Palis/index.html"
+  },
+  {
+   "title": "Peixoto, Marília",
+   "href": "../../Biographies/Peixoto_Marilia/index.html"
+  },
+  {
+   "title": "Peixoto, Maurício",
+   "href": "../../Biographies/Peixoto/index.html"
+  },
+  {
+   "title": "Ribenboim, Paulo",
+   "href": "../../Biographies/Ribenboim/index.html"
+  },
+  {
+   "title": "Schenberg, Mário",
+   "href": "../../Biographies/Schenberg/index.html"
+  },
+  {
+   "title": "Silva Dias, Cândido da",
+   "href": "../../Biographies/Silva_Dias/index.html"
+  },
+  {
+   "title": "Souza, Joaquim Gomes de",
+   "href": "../../Biographies/Souza_Gomes/index.html"
+  },
+  {
+   "title": "Souza, Júlio Mello e",
+   "href": "../../Biographies/Souza/index.html"
+  },
+  {
+   "title": "Souzinha",
+   "href": "../../Biographies/Souza_Gomes/index.html"
+  },
+  {
+   "title": "Tahan, Malba",
+   "href": "../../Biographies/Souza/index.html"
+  },
+  {
+   "title": "Algeria",
+   "href": "../Algeria/index.html"
+  },
+  {
+   "title": "Argentina",
+   "href": "../Argentina/index.html"
+  },
+  {
+   "title": "Armenia",
+   "href": "../Armenia/index.html"
+  },
+  {
+   "title": "Australia",
+   "href": "../Australia/index.html"
+  },
+  {
+   "title": "Austria",
+   "href": "../Austria/index.html"
+  },
+  {
+   "title": "Azerbaijan",
+   "href": "../Azerbaijan/index.html"
+  },
+  {
+   "title": "Bangladesh",
+   "href": "../Bangladesh/index.html"
+  },
+  {
+   "title": "Barbados",
+   "href": "../Barbados/index.html"
+  },
+  {
+   "title": "Belarus",
+   "href": "../Belarus/index.html"
+  },
+  {
+   "title": "Belgium",
+   "href": "../Belgium/index.html"
+  },
+  {
+   "title": "Bolivia",
+   "href": "../Bolivia/index.html"
+  },
+  {
+   "title": "Bosnia",
+   "href": "../Bosnia/index.html"
+  },
+  {
+   "title": "Brazil",
+   "href": "index.html"
+  },
+  {
+   "title": "Bulgaria",
+   "href": "../Bulgaria/index.html"
+  },
+  {
+   "title": "Burkina Faso",
+   "href": "../Burkina%20Faso/index.html"
+  },
+  {
+   "title": "Cameroon",
+   "href": "../Cameroon/index.html"
+  },
+  {
+   "title": "Canada",
+   "href": "../Canada/index.html"
+  },
+  {
+   "title": "Channel Islands",
+   "href": "../Channel_Islands/index.html"
+  },
+  {
+   "title": "Chile",
+   "href": "../Chile/index.html"
+  },
+  {
+   "title": "China",
+   "href": "../China/index.html"
+  },
+  {
+   "title": "Colombia",
+   "href": "../Colombia/index.html"
+  },
+  {
+   "title": "Croatia",
+   "href": "../Croatia/index.html"
+  },
+  {
+   "title": "Cuba",
+   "href": "../Cuba/index.html"
+  },
+  {
+   "title": "Czech Republic",
+   "href": "../Czech%20Republic/index.html"
+  },
+  {
+   "title": "Denmark",
+   "href": "../Denmark/index.html"
+  },
+  {
+   "title": "Egypt",
+   "href": "../Egypt/index.html"
+  },
+  {
+   "title": "England",
+   "href": "../England/index.html"
+  },
+  {
+   "title": "Estonia",
+   "href": "../Estonia/index.html"
+  },
+  {
+   "title": "Finland",
+   "href": "../Finland/index.html"
+  },
+  {
+   "title": "France",
+   "href": "../France/index.html"
+  },
+  {
+   "title": "Georgia",
+   "href": "../Georgia/index.html"
+  },
+  {
+   "title": "Germany",
+   "href": "../Germany/index.html"
+  },
+  {
+   "title": "Ghana",
+   "href": "../Ghana/index.html"
+  },
+  {
+   "title": "Gibraltar",
+   "href": "../Gibraltar/index.html"
+  },
+  {
+   "title": "Greece",
+   "href": "../Greece/index.html"
+  },
+  {
+   "title": "Haiti",
+   "href": "../Haiti/index.html"
+  },
+  {
+   "title": "Hungary",
+   "href": "../Hungary/index.html"
+  },
+  {
+   "title": "Iceland",
+   "href": "../Iceland/index.html"
+  },
+  {
+   "title": "India",
+   "href": "../India/index.html"
+  },
+  {
+   "title": "Indonesia",
+   "href": "../Indonesia/index.html"
+  },
+  {
+   "title": "Iran",
+   "href": "../Iran/index.html"
+  },
+  {
+   "title": "Iraq",
+   "href": "../Iraq/index.html"
+  },
+  {
+   "title": "Ireland",
+   "href": "../Ireland/index.html"
+  },
+  {
+   "title": "Israel",
+   "href": "../Israel/index.html"
+  },
+  {
+   "title": "Italy",
+   "href": "../Italy/index.html"
+  },
+  {
+   "title": "Jamaica",
+   "href": "../Jamaica/index.html"
+  },
+  {
+   "title": "Japan",
+   "href": "../Japan/index.html"
+  },
+  {
+   "title": "Jordan",
+   "href": "../Jordan/index.html"
+  },
+  {
+   "title": "Kazakhstan",
+   "href": "../Kazakhstan/index.html"
+  },
+  {
+   "title": "Kenya",
+   "href": "../Kenya/index.html"
+  },
+  {
+   "title": "Kosovo",
+   "href": "../Kosovo/index.html"
+  },
+  {
+   "title": "Latvia",
+   "href": "../Latvia/index.html"
+  },
+  {
+   "title": "Lebanon",
+   "href": "../Lebanon/index.html"
+  },
+  {
+   "title": "Lesotho",
+   "href": "../Lesotho/index.html"
+  },
+  {
+   "title": "Libya",
+   "href": "../Libya/index.html"
+  },
+  {
+   "title": "Lithuania",
+   "href": "../Lithuania/index.html"
+  },
+  {
+   "title": "Luxembourg",
+   "href": "../Luxembourg/index.html"
+  },
+  {
+   "title": "Macedonia",
+   "href": "../Macedonia/index.html"
+  },
+  {
+   "title": "Malta",
+   "href": "../Malta/index.html"
+  },
+  {
+   "title": "Mexico",
+   "href": "../Mexico/index.html"
+  },
+  {
+   "title": "Moldova",
+   "href": "../Moldova/index.html"
+  },
+  {
+   "title": "Montenegro",
+   "href": "../Montenegro/index.html"
+  },
+  {
+   "title": "Morocco",
+   "href": "../Morocco/index.html"
+  },
+  {
+   "title": "Netherlands",
+   "href": "../Netherlands/index.html"
+  },
+  {
+   "title": "New Caledonia",
+   "href": "../New-Caledonia/index.html"
+  },
+  {
+   "title": "New Zealand",
+   "href": "../New%20Zealand/index.html"
+  },
+  {
+   "title": "Nigeria",
+   "href": "../Nigeria/index.html"
+  },
+  {
+   "title": "North Korea",
+   "href": "../North%20Korea/index.html"
+  },
+  {
+   "title": "Norway",
+   "href": "../Norway/index.html"
+  },
+  {
+   "title": "Pakistan",
+   "href": "../Pakistan/index.html"
+  },
+  {
+   "title": "Poland",
+   "href": "../Poland/index.html"
+  },
+  {
+   "title": "Portugal",
+   "href": "../Portugal/index.html"
+  },
+  {
+   "title": "Romania",
+   "href": "../Romania/index.html"
+  },
+  {
+   "title": "Russia",
+   "href": "../Russia/index.html"
+  },
+  {
+   "title": "Scotland",
+   "href": "../Scotland/index.html"
+  },
+  {
+   "title": "Serbia",
+   "href": "../Serbia/index.html"
+  },
+  {
+   "title": "Slovakia",
+   "href": "../Slovakia/index.html"
+  },
+  {
+   "title": "Slovenia",
+   "href": "../Slovenia/index.html"
+  },
+  {
+   "title": "South Africa",
+   "href": "../South%20Africa/index.html"
+  },
+  {
+   "title": "South Korea",
+   "href": "../South_Korea/index.html"
+  },
+  {
+   "title": "Spain",
+   "href": "../Spain/index.html"
+  },
+  {
+   "title": "Sweden",
+   "href": "../Sweden/index.html"
+  },
+  {
+   "title": "Switzerland",
+   "href": "../Switzerland/index.html"
+  },
+  {
+   "title": "Syria",
+   "href": "../Syria/index.html"
+  },
+  {
+   "title": "Taiwan",
+   "href": "../Taiwan/index.html"
+  },
+  {
+   "title": "Tajikistan",
+   "href": "../Tajikistan/index.html"
+  },
+  {
+   "title": "Tanzania",
+   "href": "../Tanzania/index.html"
+  },
+  {
+   "title": "Tunisia",
+   "href": "../Tunisia/index.html"
+  },
+  {
+   "title": "Turkey",
+   "href": "../Turkey/index.html"
+  },
+  {
+   "title": "Ukraine",
+   "href": "../Ukraine/index.html"
+  },
+  {
+   "title": "Uruguay",
+   "href": "../Uruguay/index.html"
+  },
+  {
+   "title": "USA",
+   "href": "../USA/index.html"
+  },
+  {
+   "title": "Uzbekistan",
+   "href": "../Uzbekistan/index.html"
+  },
+  {
+   "title": "Venezuela",
+   "href": "../Venezuela/index.html"
+  },
+  {
+   "title": "Vietnam",
+   "href": "../Vietnam/index.html"
+  },
+  {
+   "title": "Wales",
+   "href": "../Wales/index.html"
+  },
+  {
+   "title": "Zimbabwe",
+   "href": "../Zimbabwe/index.html"
+  }
+ ],
+ "images": [],
+ "image_links": [],
+ "source_path": "Countries/Brazil/index.html",
+ "code": "Dragonfly-57YDABiy2pSC",
+ "categories": []
+}
