@@ -7,7 +7,7 @@ BASE = pathlib.Path.cwd()
 site = BASE / "_site"
 assert (site / "index.html").exists(), "_site nao encontrado"
 for f in sorted((BASE / "modelo").glob("*.html")):
-    if f.name in ("central.html", "cadastro.html"):
+    if f.name in ("central.html", "cadastro.html", "projects.html"):  # central antiga fora: All Projects separado
         continue
     shutil.copy2(f, site / f.name)
 (BASE / "producao/volumes/vol-01").mkdir(parents=True, exist_ok=True)
@@ -16,6 +16,7 @@ shutil.copy2(BASE / "producao/central.html", site / "central.html")
 shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
 shutil.copy2(BASE / "modelo/all-projects.js", site / "all-projects.js")
 (site / "cadastro.html").unlink(missing_ok=True)
+(site / "projects.html").unlink(missing_ok=True)
 _cad = BASE / "cadastro/index.html"
 if _cad.exists():
     (site / "cadastro").mkdir(exist_ok=True); shutil.copy2(_cad, site / "cadastro/index.html")
