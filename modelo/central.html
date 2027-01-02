@@ -4030,12 +4030,24 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
   // repetia os 97 paises no corpo): titulo == secao, item nao e o indice
   if(p.startsWith('## ')&&p.slice(3).trim()===it.section&&(it.identifier||it.id)!=='DH-'+it.section.toUpperCase()){skip=true;return false}
   if(skip&&p.startsWith('## '))skip=false;if(skip&&/^(Written by|Last Update)/.test(p))skip=false;return !skip});
+ if((it.identifier||it.id)==='DH-BMC-SPEAKERS-ALL'&&paras[0]==='A list of all 1620'&&paras[1]&&paras[1].startsWith('speakers is below'))paras=['A list of all 1620 '+paras[1],...paras.slice(2)];
  if((it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'){const _ai=paras.indexOf('Alphabetical Index');if(_ai>0)paras=paras.slice(0,_ai);}
  let sec='',out='',inRefs=false,tableRows=[],jumpBuf=[];const flushTable=()=>{if(!tableRows.length)return;const w=Math.max(...tableRows.map(r=>r.length));out+='<div class="tablewrap"><table>'+tableRows.map((r,i)=>'<tr>'+Array.from({length:w},(_,j)=>`<${i?'td':'th'}>${linkify(r[j]||'',true)}</${i?'td':'th'}>`).join('')+'</tr>').join('')+'</table></div>';tableRows=[]};
  const flushJump=()=>{if(!jumpBuf.length)return;out+='<p class="jumpyears">Jump to year: '+jumpBuf.map(y=>`<a href="#" data-jump="${esc(y)}">${esc(y)}</a>`).join(', ')+'</p>';jumpBuf=[]}; // Chronological igual original MacTutor: anos juntos numa linha (Paulo aprovou 2027-01-01)
+ // BMC All speakers, pagina por pagina (Paulo 2027-01-01): Jump to section
+ // a-z juntos numa linha e anos do palestrante na mesma linha do nome,
+ // disposicao original, formato nosso. Escopado SO nesta pagina.
+ const isBmcAll=(it.identifier||it.id)==='DH-BMC-SPEAKERS-ALL';let bmcJump=[],bmcSpeaker='',bmcYears=[];
+ const flushBmc=()=>{if(bmcJump.length){out+='<p class="jumpyears">Jump to section: '+bmcJump.map(y=>`<a href="#" data-jump="${esc(y)}">${esc(y)}</a>`).join(', ')+'</p>';bmcJump=[]}
+  if(bmcSpeaker){out+=`<p>${linkify(bmcSpeaker,true)} ${bmcYears.map(y=>linkify(y,true)).join(' ')}</p>`;bmcSpeaker='';bmcYears=[]}};
  for(const p of paras){
   const jump=p.trim().match(/^([A-Za-z0-9]+),?$/); // Jump to year/section: data/letra sem nada na frente (Paulo 2027-01-01)
   if((it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'&&jump&&/^\d+$/.test(jump[1])&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){jumpBuf.push(jump[1]);continue}
+  if(isBmcAll&&/^##\s+Jump to section:?\s*$/.test(p.trim()))continue;
+  if(isBmcAll&&jump&&/^[a-z]$/.test(jump[1])&&(it.links||[]).some(l=>(l.href||'').endsWith('#jump-'+jump[1]))){bmcJump.push(jump[1]);continue}
+  if(isBmcAll&&bmcSpeaker&&/^\d{4},?$/.test(p.trim())){bmcYears.push(p.trim());continue}
+  if(isBmcAll&&/^•\s+.+:\s*$/.test(p.trim())){flushBmc();bmcSpeaker=p.trim();continue}
+  flushBmc();
   flushJump();
   if((it.identifier||it.id)==='DH-BIOGRAPHIES-CHRONOLOGICAL'&&/^##\s+Jump to year:?\s*$/.test(p.trim()))continue;
   if(p.startsWith('## ')){if(inRefs){out+='</ol>';inRefs=false}sec=p.slice(3);const jm=sec.match(/^([A-Za-z0-9]+)\s+\(Back to top\)$/);out+=jm?`<h3 id="jump-${esc(jm[1])}">${esc(jm[1])} (<a href="#" data-jump="top">Back to top</a>)</h3>`:`<h3>${esc(sec)}</h3>`;continue}
@@ -4049,7 +4061,7 @@ const bodyHtml=it=>{if(it.section==='OfTheDay')return ofdBody(it);let skip=false
    out+=`<p class="alphabet">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L=>lm[L]?`<a href="${esc(lm[L])}">${L}</a>`:(L===self?`<strong>${L}</strong>`:L)).join(' - ')}</p>`;continue}
   if(p.includes(' | ')){tableRows.push(p.split(' | '));continue} flushTable();
   out+=`<p>${linkify(p,/^\s*(•|\d{4}\b|\d+\.)\s/.test(p))}</p>`;}
- flushJump();flushTable();
+ flushBmc();flushJump();flushTable();
  if(inRefs)out+='</ol>';
  // pagina vazia na fonte (3: EMS minutes/Parismaps/Search): nunca branco,
  // mostra caminho clicavel p/ secao (Paulo 2027-01-01 verificador vazias)
