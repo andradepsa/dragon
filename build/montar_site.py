@@ -46,6 +46,7 @@ if _cad.exists():
     (site/"cadastro").mkdir(exist_ok=True); shutil.copy2(_cad,site/"cadastro/index.html")
 # botao Download PDF: sem isto attachButton quebra no build completo
 shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
+shutil.copy2(BASE / "modelo/all-projects.js", site / "all-projects.js")
 # contador: quanto subiu / quanto falta (contador.html + contador.json)
 man={}
 try: man=json.loads((site/"manifesto.json").read_text(encoding="utf-8")).get("totals",{})

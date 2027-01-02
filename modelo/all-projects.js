@@ -1,0 +1,3 @@
+// Botao unico All Projects: um arquivinho so, usado na home de cada projeto.
+// Uso: <script src="https://andradepsa.github.io/dragon/all-projects.js"></script>
+(function(){var a=document.createElement('a');a.href='https://andradepsa.github.io/dragon/projects.html';a.textContent='\u25a6 All Projects';a.style.cssText='position:fixed;top:14px;right:16px;z-index:9999;background:linear-gradient(135deg,#e8c88f,#c47b12);color:#16233f;border:1px solid #e8c88f;border-radius:999px;padding:10px 20px;font:700 15px Arial;text-decoration:none;box-shadow:0 4px 14px rgba(196,123,18,.35)';document.body.appendChild(a);})();

@@ -14,6 +14,7 @@ for f in sorted((BASE / "modelo").glob("*.html")):
 subprocess.run([sys.executable, "build/gerar_central.py"], check=True)
 shutil.copy2(BASE / "producao/central.html", site / "central.html")
 shutil.copy2(BASE / "modelo/dragon-pdf.js", site / "dragon-pdf.js")
+shutil.copy2(BASE / "modelo/all-projects.js", site / "all-projects.js")
 (site / "cadastro.html").unlink(missing_ok=True)
 _cad = BASE / "cadastro/index.html"
 if _cad.exists():
