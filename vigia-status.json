@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-02T07:00:43.510120+00:00",
+ "quando": "2027-01-02T13:46:25.629912+00:00",
  "vigia_mactutor": "ok",
  "ok": true,
  "itens": 22700,
@@ -57,6 +57,8 @@
    "atualizado_detectado": true,
    "autocorrecao": true,
    "barrado_nao_entra": true,
+   "sem_conteudo_detectado": true,
+   "poster_curto_isento": true,
    "estado_corrompido_recupera_bak": true,
    "historico_grava": true
   },
