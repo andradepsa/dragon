@@ -84,7 +84,7 @@ assert central.count("let view=") == 1 and "view='all'" not in central
 # TypeError, renderItem morria e a central mostrava "Could not load chunk"
 # (commit 97928a3, revertido). Nunca atribuir a variavel const do loop.
 assert "p=p.replace" not in central and 'class="jumpyears"' in central and "SEM-JUMP-YEAR" not in central, "Chronological anos juntos numa linha igual original, sem quebrar carregamento"
-assert "DH-BMC-SPEAKERS-ALL" in central and "Jump to section:" in central, "BMC All pagina por pagina jump+anos juntos (Paulo 2027-01-01)"
+assert "DH-BMC-SPEAKERS-ALL" in central and "DH-BMC-SPEAKERS-SPECIAL" in central and "Jump to section:" in central, "BMC All pagina por pagina jump+anos juntos (Paulo 2027-01-01)"
 assert "chron-side" in central and "Other Indexes" in central and "Dragonfly-M8nVvF45DRxt" in central, "Chronological disposicao original barra lateral com links (Paulo aprovou)"
 assert (site / "contador.html").exists()
 assert len(files) + 2 > 21000, f"counter arquivos {len(files)+2} <= 21000: site incompleto"  # >21000, nunca <21000 invertido
