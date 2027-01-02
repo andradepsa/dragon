@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T07:02:15.534032+00:00",
+ "quando": "2027-01-02T03:20:06.049321+00:00",
  "vigia_mactutor": "ok",
  "ok": true,
  "itens": 22700,
@@ -67,7 +67,5 @@
   "secoes": 41
  },
  "problemas": [],
- "avisos": [
-  "src faltando em 22216 itens"
- ]
+ "avisos": []
 }
